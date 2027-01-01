@@ -12,6 +12,7 @@ on:
   push:
     branches: [main]
     paths:
+      - index.html
       - site/index.html
       - web/**
       - results/s2s/**
@@ -82,7 +83,10 @@ jobs:
               raise SystemExit("Expected a regular site/index.html file")
           output = Path(os.environ["RUNNER_TEMP"]) / "leaderboard"
           output.mkdir()
-          (output / "index.html").write_bytes(page.read_bytes())
+          data = page.read_bytes()
+          (output / "index.html").write_bytes(data)
+          (output / "site").mkdir()
+          (output / "site/index.html").write_bytes(data)
       - name: Upload the reviewed page
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:

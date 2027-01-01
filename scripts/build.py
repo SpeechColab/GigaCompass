@@ -144,13 +144,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="check generated files without writing")
     args = parser.parse_args()
-    require(leaderboard.render(FROZEN, ROOT / "web").encode() == (FROZEN / "index.html").read_bytes(),
+    dashboard = leaderboard.render(FROZEN, ROOT / "web")
+    require(dashboard.encode() == (FROZEN / "index.html").read_bytes(),
             "Offline leaderboard is stale. Preview with python3 scripts/leaderboard.py before sealing the snapshot.")
     outputs = [
         (TASK / "README.md", catalog_page()),
         *snapshot.pages(FROZEN, table),
         (RESULTS / "README.md", release_index()),
-        (ROOT / "site/index.html", (FROZEN / "index.html").read_text(encoding="utf-8")),
+        (ROOT / "index.html", dashboard),
+        (ROOT / "site/index.html", dashboard),
     ]
     for path, body in outputs:
         if args.check:

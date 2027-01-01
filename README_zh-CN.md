@@ -6,7 +6,9 @@
 
 **音频智能统一评测套件**
 
-🏆&nbsp;**[S2S 榜单](results/s2s/snapshots/2027-01-01/README.md)**　｜　📊&nbsp;**[S2S 评测数据](results/s2s/README.md)**　｜　📖&nbsp;**[评测文档](docs/README_zh-CN.md)**
+### [🏆 查看 S2S 在线交互榜单 ↗](https://speechcolab.github.io/GigaCompass/)
+
+📊&nbsp;**[S2S 评测数据](results/s2s/README.md)**　｜　📖&nbsp;**[评测文档](docs/README_zh-CN.md)**
 
 🚀&nbsp;[快速开始](#catalog)　·　🗂️&nbsp;[S2S 基准目录](tasks/s2s/README.md)　·　🔌&nbsp;[模型接入](#services)　·　🧭&nbsp;[仓库结构](#layout)　·　🤝&nbsp;[贡献指南](CONTRIBUTING.md)
 
@@ -71,7 +73,7 @@ GigaCompass 是面向社区的多任务音频评测框架。**首期开源语音
 
 ## 查看评测结果
 
-下载[离线榜单](site/index.html)并用浏览器打开，即可在英文界面依次查看**综合排名 → 单项排名 → 榜单明细 → 测试覆盖**。点击总分或能力分可选择计分组，点击基准成绩或指标值可直接查看模型配置、已记录的子集样本量和评分参数。筛选模型时保留发布名次。各表支持导出 CSV 或 JSON，也可单独保存配置 JSON。无需服务器或模型密钥。
+[在线查看交互榜单](https://speechcolab.github.io/GigaCompass/)，或下载[离线榜单](site/index.html)并用浏览器打开。英文界面依次展示**综合排名 → 单项排名 → 榜单明细 → 测试覆盖**。点击总分或能力分可选择计分组，点击基准成绩或指标值可直接查看模型配置、已记录的子集样本量和评分参数。筛选模型时保留发布名次。各表支持导出 CSV 或 JSON，也可单独保存配置 JSON。无需服务器或模型密钥。
 
 用 `list models --task s2s --details` 对照配置 ID、别名、服务模型与接口。ID 和别名选择当前运行配置。查询已发布成绩的实测设置，请从配置矩阵进入对应详情。详见[配置 ID 和别名](docs/providers.md#profile-ids-and-aliases)。
 
