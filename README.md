@@ -6,7 +6,9 @@
 
 **A Unified Evaluation Suite for Audio Intelligence**
 
-🏆&nbsp;**[S2S Leaderboard](results/s2s/snapshots/2027-01-01/README.md)**　｜　📊&nbsp;**[S2S Results](results/s2s/README.md)**　｜　📖&nbsp;**[Documentation](docs/README.md)**
+### [🏆 Open the interactive S2S leaderboard ↗](https://speechcolab.github.io/GigaCompass/)
+
+📊&nbsp;**[S2S Results](results/s2s/README.md)**　｜　📖&nbsp;**[Documentation](docs/README.md)**
 
 🚀&nbsp;[Quickstart](#catalog) · 🗂️&nbsp;[S2S Benchmarks](tasks/s2s/README.md) · 🔌&nbsp;[Model&nbsp;Setup](#services) · 🧭&nbsp;[Repository&nbsp;Map](#layout) · 🤝&nbsp;[Contribute](CONTRIBUTING.md)
 
@@ -71,7 +73,7 @@ You can [add a benchmark](#new-benchmark), [connect a model](#new-model) or [sub
 
 ## Explore the results
 
-Download [the offline leaderboard](site/index.html) and open it in a browser. Explore **Overall Ranking → Capability Rankings → Leaderboard Details → Test Coverage**. Select a total or capability score to choose a scored group, or select a benchmark score or metric to open its model configuration directly. The page includes subset counts and judge settings where available. Filtering preserves published ranks. Export tables as CSV or JSON, or save an individual configuration as JSON. No server or API key is required.
+[Explore the leaderboard online](https://speechcolab.github.io/GigaCompass/) or download [the offline leaderboard](site/index.html) and open it in a browser. Explore **Overall Ranking → Capability Rankings → Leaderboard Details → Test Coverage**. Select a total or capability score to choose a scored group, or select a benchmark score or metric to open its model configuration directly. The page includes subset counts and judge settings where available. Filtering preserves published ranks. Export tables as CSV or JSON, or save an individual configuration as JSON. No server or API key is required.
 
 Use `list models --task s2s --details` to match a profile to the service model and provider. The profile ID or its alias selects the current runner settings. For a published score, use the matrix and the linked configuration. See [profile IDs and aliases](docs/providers.md#profile-ids-and-aliases).
 

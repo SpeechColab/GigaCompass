@@ -104,7 +104,16 @@ class Snapshot(unittest.TestCase):
 
     def test_generated_views(self):
         self.assertEqual((build.RESULTS / "README.md").read_text(encoding="utf-8"), build.release_index())
-        self.assertEqual((build.ROOT / "site/index.html").read_bytes(), (build.FROZEN / "index.html").read_bytes())
+        dashboard = (build.FROZEN / "index.html").read_bytes()
+        for path in ("index.html", "site/index.html"):
+            self.assertEqual((build.ROOT / path).read_bytes(), dashboard, path)
+
+    def test_online_leaderboard_links(self):
+        for name in ("README.md", "README_zh-CN.md"):
+            text = (build.ROOT / name).read_text(encoding="utf-8")
+            header = text.split("</div>", 1)[0]
+            self.assertIn("](https://speechcolab.github.io/GigaCompass/)", header, name)
+            self.assertIn("](site/index.html)", text, name)
 
     def test_install_links(self):
         for name in ("README.md", "README_zh-CN.md"):
