@@ -1,0 +1,38 @@
+{
+  "available": 5,
+  "benchmark": "open-audio-bench",
+  "collected": 5,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "open-audio-bench": 100
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 5,
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "alpaca_eval": 0,
+      "llama_questions": 1,
+      "reasoning_qa": 1,
+      "trivia_qa": 1,
+      "web_questions": 1
+    },
+    "oab4": 1,
+    "oab5": 0.8,
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 5,
+  "run_id": "demo",
+  "scorer": "open-audio-bench-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 5
+  },
+  "valid": 5
+}

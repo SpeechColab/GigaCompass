@@ -1,0 +1,278 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau-voice",
+  "model": "seeduplex-1.2.6.1",
+  "model_id": "seeduplex",
+  "groups": {
+    "tau-voice": {
+      "score": "31.88405797101449",
+      "result_id": "2027-01-01-tau-voice-seeduplex",
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "seeduplex-dfd95caa434e",
+      "evaluation": {
+        "planned": 278,
+        "collected_valid": 276,
+        "scored": 276,
+        "unit": "questions",
+        "scoring_input": "Trajectory and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native task reward",
+        "source": "Per-example traces, Collection code, Run settings and protocol",
+        "subsets": {
+          "Airline": {
+            "planned": 50,
+            "collected_valid": 50,
+            "scored": 50,
+            "unit": "questions",
+            "score_100": 54.0,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 7.02,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 114,
+            "collected_valid": 112,
+            "scored": 112,
+            "unit": "questions",
+            "score_100": 47.32,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "tasks",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the version 1.0 task completion rate over scored tasks. Keep failed valid tasks. Other trial or version summaries are diagnostic.",
+        "ranked_subsets": [
+          "Completion · 1.0"
+        ],
+        "scored": 276,
+        "planned": 278,
+        "unscored": 2,
+        "coverage_percent": 99.28,
+        "collected_valid": 276
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        75
+      ],
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "seeduplex-dfd95caa434e",
+      "configuration": {
+        "model_id": "seeduplex",
+        "label": "seeduplex-1.2.6.1",
+        "settings": {
+          "model": "seeduplex",
+          "requested_model": "1.2.6.1",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Full duplex (VAD not sent)",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.2.6.1",
+          "input_audio": {
+            "sample_rate": 16000,
+            "type": "pcm"
+          },
+          "output_audio": {
+            "sample_rate": 24000,
+            "type": "pcm_s16le"
+          },
+          "request_scope": "scored trial session files"
+        }
+      },
+      "collection": {
+        "planned": 278,
+        "valid": 276,
+        "recorded_mode": "S2S with tools"
+      },
+      "requests": {
+        "scope": "scored trial session files",
+        "records": 276,
+        "variants": [
+          {
+            "count": 276,
+            "settings": {
+              "input_audio": {
+                "sample_rate": 16000,
+                "type": "pcm"
+              },
+              "output_audio": {
+                "sample_rate": 24000,
+                "type": "pcm_s16le"
+              },
+              "session_model": "1.2.6.1",
+              "voice": "zh_female_vv_jupiter_bigtts"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau-voice",
+    "metric_rule": "Version 1.0 task completion rate × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Tau2Bench · Base 278",
+        "count": 278,
+        "sha256": "383cf6f2f8ce24c1be180c39aff51226c4b8176b2094ac0329c149158ae31ed4"
+      }
+    ]
+  },
+  "inference": {
+    "model": "seeduplex",
+    "requested_model": "1.2.6.1",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Full duplex (VAD not sent)",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.2.6.1",
+    "input_audio": {
+      "sample_rate": 16000,
+      "type": "pcm"
+    },
+    "output_audio": {
+      "sample_rate": 24000,
+      "type": "pcm_s16le"
+    },
+    "request_scope": "scored trial session files"
+  },
+  "scoring": {
+    "rule": "Version 1.0 task completion rate × 100.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Native task reward",
+    "answer_source": "Trajectory and environment state"
+  },
+  "subsets": {
+    "Completion · 1.0": {
+      "rows": [
+        75
+      ],
+      "planned": 278,
+      "scored": 276,
+      "coverage_percent": 99.28
+    },
+    "Airline": {
+      "rows": [
+        76
+      ],
+      "planned": 50,
+      "scored": 50,
+      "coverage_percent": 100.0
+    },
+    "Retail": {
+      "rows": [
+        77
+      ],
+      "planned": 114,
+      "scored": 114,
+      "coverage_percent": 100.0
+    },
+    "Telecom": {
+      "rows": [
+        78
+      ],
+      "planned": 114,
+      "scored": 112,
+      "coverage_percent": 98.25
+    },
+    "Overall": {
+      "rows": [
+        79,
+        80
+      ],
+      "planned": 278,
+      "scored": 276,
+      "coverage_percent": 99.28
+    }
+  },
+  "metrics": {
+    "75": {
+      "subset": "Completion · 1.0",
+      "metric": "Task Success Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.3188405797101449",
+      "component": 1,
+      "section": "Metric 75"
+    },
+    "76": {
+      "subset": "Airline",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.54",
+      "component": null,
+      "section": "Metric 76"
+    },
+    "77": {
+      "subset": "Retail",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.07017543859649122",
+      "component": null,
+      "section": "Metric 77"
+    },
+    "78": {
+      "subset": "Telecom",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.4732142857142857",
+      "component": null,
+      "section": "Metric 78"
+    },
+    "79": {
+      "subset": "Overall",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "88",
+      "component": null,
+      "section": "Metric 79"
+    },
+    "80": {
+      "subset": "Overall",
+      "metric": "Valid items",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "276",
+      "component": null,
+      "section": "Metric 80"
+    }
+  },
+  "record_bundle": "tau-voice/v4.json"
+}

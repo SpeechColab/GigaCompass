@@ -1,0 +1,5 @@
+metric,value
+group_scores_100.speech-fc,50.0
+metrics.distinct_accuracy,0.5
+metrics.groups.parallel,0.5
+metrics.mean,0.5

@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "bba",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "bba": {
+      "score": "88.88888888888889",
+      "result_id": "2027-01-01-bba-gpt-live-1.2-astra-high",
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 999,
+        "scored": 999,
+        "unit": "items",
+        "scoring_input": "Whisper transcripts of all 999 spoken answers",
+        "asr": "Whisper large-v3",
+        "evaluator": "gpt-4o-mini-2024-07-18",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "Formal logic": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 81.6,
+            "routing": {
+              "basis": "collected",
+              "delegated": 250,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 250
+            }
+          },
+          "Navigation": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 81.6,
+            "routing": {
+              "basis": "collected",
+              "delegated": 250,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 250
+            }
+          },
+          "Object counting": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 97.2,
+            "routing": {
+              "basis": "collected",
+              "delegated": 247,
+              "not_delegated": 3,
+              "confirmed_by_receipt": 247
+            }
+          },
+          "Truth evaluation": {
+            "planned": 250,
+            "collected_valid": 249,
+            "scored": 249,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 95.18072289156626,
+            "routing": {
+              "basis": "collected",
+              "delegated": 249,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 249
+            }
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 996,
+          "not_delegated": 3,
+          "confirmed_by_receipt": 996
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Correct answers out of eligible BBA speech questions. Each profile starts with 1,000. GPT Live 1.2 scored 999 after one filtered response. All profiles use Whisper large-v3 transcripts.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 999,
+        "scored": 999,
+        "planned": 1000,
+        "unscored": 1,
+        "coverage_percent": 99.9,
+        "judged": 999,
+        "numerator": 888,
+        "denominator": 999,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "888 correct among 999 eligible spoken responses. The filtered item is excluded.",
+    "Excluded at collection: 1. Excluded after collection: 0."
+  ],
+  "subsets": {
+    "Overall": {
+      "rows": [
+        17
+      ],
+      "planned": 1000,
+      "scored": 999,
+      "coverage_percent": 99.9
+    }
+  },
+  "metrics": {
+    "17": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "88.88888888888889",
+      "component": 1,
+      "section": "Metric 17"
+    }
+  },
+  "record_bundle": "bba/v6.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "bba",
+    "metric_rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "BigBenchAudio-AA",
+        "count": 1000,
+        "sha256": "f663714af1eafcf319abae349aa0688f230c56ad73e0fcbabaeeaa540afed679"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "method": "gpt-4o-mini-2024-07-18",
+    "asr": "Whisper large-v3",
+    "answer_source": "Whisper transcripts of all 999 spoken answers",
+    "judge_model": "gpt-4o-mini-2024-07-18",
+    "judged": 999,
+    "numerator": 888,
+    "denominator": 999,
+    "denominator_unit": "questions"
+  },
+  "components": [
+    {
+      "inputs": [
+        17
+      ],
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 999,
+        "recorded_mode": "S2S"
+      }
+    }
+  ]
+}

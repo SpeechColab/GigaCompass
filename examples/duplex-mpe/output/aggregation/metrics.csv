@@ -1,0 +1,15 @@
+metric,value
+group_scores_100.duplex-mpe,50.0
+metrics.complete_pairs,1
+metrics.counts.conditional.correct,2
+metrics.counts.conditional.total,4
+metrics.counts.initiation.correct,2
+metrics.counts.initiation.total,4
+metrics.counts.silence.correct,2
+metrics.counts.silence.total,4
+metrics.counts.yield.correct,2
+metrics.counts.yield.total,4
+metrics.ratios.conditional,0.5
+metrics.ratios.initiation,0.5
+metrics.ratios.silence,0.5
+metrics.ratios.yield,0.5

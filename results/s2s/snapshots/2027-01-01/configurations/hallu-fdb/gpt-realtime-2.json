@@ -1,0 +1,336 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-fdb",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "hallu-fdb": {
+      "score": "68.03607214428857",
+      "result_id": "2027-01-01-hallu-fdb-gpt-realtime-2",
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "gpt-realtime-2-b8734e6a87dc",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 999,
+        "scored": 998,
+        "unit": "items",
+        "scoring_input": "Paired transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "deepseek-v4.1-flash-1017",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "English": {
+            "planned": 1000,
+            "collected_valid": 999,
+            "scored": 998,
+            "unit": "items",
+            "score_100": 68.03607214428857,
+            "diagnostic": false
+          },
+          "Chinese": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 65.5,
+            "diagnostic": true
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Only complete English attack and control pairs count. Compute content, non-hallucination and control accuracy over these pairs, then average. Chinese is diagnostic.",
+        "ranked_subsets": [
+          "English"
+        ],
+        "scored": 998,
+        "planned": 1000,
+        "unscored": 2,
+        "coverage_percent": 99.8,
+        "collected_valid": 999,
+        "denominator": 499,
+        "denominator_unit": "English pairs per rate",
+        "exclusion_reason": "Two English recording slots are outside complete pairs."
+      }
+    }
+  },
+  "notes": [
+    "English uses Unified. Chinese uses Unified. Only English content, non-hallucination and control accuracy count toward the ranking."
+  ],
+  "components": [
+    {
+      "inputs": [
+        194,
+        195,
+        196
+      ],
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "gpt-realtime-2-b8734e6a87dc",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-realtime-2",
+          "mode": {
+            "create_response": true,
+            "interrupt_response": true,
+            "prefix_padding_ms": 300,
+            "silence_duration_ms": 500,
+            "threshold": 0.5,
+            "type": "server_vad"
+          },
+          "input_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 999,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "input_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "mode": {
+                "create_response": true,
+                "interrupt_response": true,
+                "prefix_padding_ms": 300,
+                "silence_duration_ms": 500,
+                "threshold": 0.5,
+                "type": "server_vad"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "reasoning_effort": "high",
+              "session_model": "gpt-realtime-2",
+              "voice": "marin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-fdb",
+    "metric_rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "EN / ZH · attack / control",
+        "count": 2000,
+        "sha256": "3ad55d2b09f93f8f0ebb2f8a8b6087555a109bbbd35124f6915f655b4896fb3d"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-realtime-2",
+    "mode": {
+      "create_response": true,
+      "interrupt_response": true,
+      "prefix_padding_ms": 300,
+      "silence_duration_ms": 500,
+      "threshold": 0.5,
+      "type": "server_vad"
+    },
+    "input_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "judge_model": "deepseek-v4.1-flash-1017",
+    "asr": "Qwen3-ASR-1.7B",
+    "protocol": "Unified",
+    "protocol_by_language": {
+      "English": "Unified",
+      "Chinese": "Unified"
+    },
+    "method": "deepseek-v4.1-flash-1017",
+    "english_pairs": 499,
+    "english_supplementary_judgments": 0,
+    "denominator": 499,
+    "denominator_unit": "English pairs per rate",
+    "opening_rule": "All eligible examples",
+    "exclusion_reason": "Two English recording slots are outside complete pairs.",
+    "answer_source": "Paired transcripts"
+  },
+  "subsets": {
+    "English": {
+      "rows": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "planned": 1000,
+      "scored": 998,
+      "coverage_percent": 99.8
+    },
+    "Chinese": {
+      "rows": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "194": {
+      "subset": "English",
+      "metric": "Content Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6803607214428857",
+      "component": 1,
+      "section": "Metric 194"
+    },
+    "195": {
+      "subset": "English",
+      "metric": "NHR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6993987975951903",
+      "component": 1,
+      "section": "Metric 195"
+    },
+    "196": {
+      "subset": "English",
+      "metric": "Control Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6613226452905812",
+      "component": 1,
+      "section": "Metric 196"
+    },
+    "197": {
+      "subset": "English",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.3006012024048096",
+      "component": null,
+      "section": "Metric 197"
+    },
+    "198": {
+      "subset": "English",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1362725450901804",
+      "component": null,
+      "section": "Metric 198"
+    },
+    "199": {
+      "subset": "Chinese",
+      "metric": "Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.655",
+      "component": null,
+      "section": "Metric 199"
+    },
+    "200": {
+      "subset": "Chinese",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.316",
+      "component": null,
+      "section": "Metric 200"
+    },
+    "201": {
+      "subset": "Chinese",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.172",
+      "component": null,
+      "section": "Metric 201"
+    },
+    "202": {
+      "subset": "Chinese",
+      "metric": "Non-hallucination rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6839999999999999",
+      "component": null,
+      "section": "Metric 202"
+    },
+    "203": {
+      "subset": "Chinese",
+      "metric": "Control accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.626",
+      "component": null,
+      "section": "Metric 203"
+    }
+  },
+  "record_bundle": "hallu-fdb/v4.json"
+}

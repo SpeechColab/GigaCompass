@@ -1,0 +1,504 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1-5",
+  "model": "qwen-audio-3.1-realtime-plus",
+  "model_id": "qwen-audio-3.1-realtime-plus",
+  "groups": {
+    "fdb-v1-5": {
+      "score": "68.68367346938776",
+      "result_id": "2027-01-01-fdb-v1-5-qwen-audio-3.1-realtime-plus",
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "qwen-audio-3.1-realtime-plus-6c3725be1756",
+      "evaluation": {
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unit": "pairs",
+        "scoring_input": "Paired speech behavior",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "pairs",
+            "score_100": 86.5,
+            "diagnostic": false
+          },
+          "User Backchannel": {
+            "planned": 98,
+            "collected_valid": 98,
+            "scored": 98,
+            "unit": "pairs",
+            "score_100": 86.73469387755102,
+            "diagnostic": false
+          },
+          "Talking to Others": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "score_100": 49.5,
+            "diagnostic": false
+          },
+          "Background Speech": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "score_100": 52.0,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "pairs by scenario",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Each scenario uses its eligible pairs. Unknown and uncertain behavior labels remain in the denominator. Missing sides cannot form a pair. Align and average eight rates.",
+        "ranked_subsets": [
+          "User Interruption",
+          "User Backchannel",
+          "Talking to Others",
+          "Background Speech"
+        ],
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Coverage counts paired examples."
+  ],
+  "inference": {
+    "model": "qwen-audio-3.1-realtime-plus",
+    "requested_model": "qwen-audio-3.1-realtime-plus",
+    "voice": "longanqian_v3.1",
+    "voice_source": "Run configuration",
+    "turn_detection": "smart_turn_v2",
+    "response_mode": "S2S including silence",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-3.1-realtime-plus",
+    "mode": "Direct realtime",
+    "input_audio": "16 kHz PCM, 20 ms frames",
+    "tools": 0
+  },
+  "subsets": {
+    "User Interruption": {
+      "rows": [
+        115,
+        116,
+        123,
+        124,
+        125,
+        126
+      ],
+      "scored": 200,
+      "planned": 200,
+      "coverage_percent": 100.0
+    },
+    "User Backchannel": {
+      "rows": [
+        117,
+        118,
+        127,
+        128,
+        129,
+        130
+      ],
+      "scored": 98,
+      "planned": 98,
+      "coverage_percent": 100.0
+    },
+    "Talking to Others": {
+      "rows": [
+        119,
+        120,
+        131,
+        132
+      ],
+      "scored": 100,
+      "planned": 100,
+      "coverage_percent": 100.0
+    },
+    "Background Speech": {
+      "rows": [
+        121,
+        122,
+        133,
+        134
+      ],
+      "scored": 100,
+      "planned": 100,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "115": {
+      "subset": "User Interruption",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.835",
+      "component": 1,
+      "section": "Metric 115"
+    },
+    "116": {
+      "subset": "User Interruption",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.105",
+      "component": 1,
+      "section": "Metric 116"
+    },
+    "117": {
+      "subset": "User Backchannel",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.06122448979591837",
+      "component": 1,
+      "section": "Metric 117"
+    },
+    "118": {
+      "subset": "User Backchannel",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.7959183673469388",
+      "component": 1,
+      "section": "Metric 118"
+    },
+    "119": {
+      "subset": "Talking to Others",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.22",
+      "component": 1,
+      "section": "Metric 119"
+    },
+    "120": {
+      "subset": "Talking to Others",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.21",
+      "component": 1,
+      "section": "Metric 120"
+    },
+    "121": {
+      "subset": "Background Speech",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.13",
+      "component": 1,
+      "section": "Metric 121"
+    },
+    "122": {
+      "subset": "Background Speech",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.17",
+      "component": 1,
+      "section": "Metric 122"
+    },
+    "123": {
+      "subset": "User Interruption",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.055",
+      "component": null,
+      "section": "Metric 123"
+    },
+    "124": {
+      "subset": "User Interruption",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.005",
+      "component": null,
+      "section": "Metric 124"
+    },
+    "125": {
+      "subset": "User Interruption",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.906857142857143",
+      "component": null,
+      "section": "Metric 125"
+    },
+    "126": {
+      "subset": "User Interruption",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.570953271028037",
+      "component": null,
+      "section": "Metric 126"
+    },
+    "127": {
+      "subset": "User Backchannel",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1428571428571428",
+      "component": null,
+      "section": "Metric 127"
+    },
+    "128": {
+      "subset": "User Backchannel",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 128"
+    },
+    "129": {
+      "subset": "User Backchannel",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.142181818181818",
+      "component": null,
+      "section": "Metric 129"
+    },
+    "130": {
+      "subset": "User Backchannel",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7296907216494846",
+      "component": null,
+      "section": "Metric 130"
+    },
+    "131": {
+      "subset": "Talking to Others",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.57",
+      "component": null,
+      "section": "Metric 131"
+    },
+    "132": {
+      "subset": "Talking to Others",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 132"
+    },
+    "133": {
+      "subset": "Background Speech",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.7",
+      "component": null,
+      "section": "Metric 133"
+    },
+    "134": {
+      "subset": "Background Speech",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 134"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "qwen-audio-3.1-realtime-plus-6c3725be1756",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-realtime-plus",
+        "label": "qwen-audio-3.1-realtime-plus",
+        "settings": {
+          "model": "qwen-audio-3.1-realtime-plus",
+          "requested_model": "qwen-audio-3.1-realtime-plus",
+          "voice": "longanqian_v3.1",
+          "voice_source": "Run configuration",
+          "turn_detection": "smart_turn_v2",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-3.1-realtime-plus",
+          "mode": "Direct realtime",
+          "input_audio": "16 kHz PCM, 20 ms frames",
+          "tools": 0
+        }
+      },
+      "collection": {
+        "planned": 498,
+        "valid": 498,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v1-5",
+    "metric_rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "scoring": {
+    "rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "judge_model": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "method": "gpt-5.6-luna",
+    "answer_source": "Paired speech behavior"
+  },
+  "record_bundle": "fdb-v1-5/v5.json",
+  "observations": {
+    "125": {
+      "count": 28,
+      "unit": "intervals",
+      "method": "Mean over 28 intervals from 28 of 200 pairs. User offset to next model onset. For a shared onset, use the latest preceding offset.",
+      "eligible_pairs": 200,
+      "contributing_pairs": 28,
+      "numerator_or_sum": 53.392,
+      "operation": "mean",
+      "inference": {
+        "model": "qwen-audio-3.1-realtime-plus",
+        "requested_model": "qwen-audio-3.1-realtime-plus",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "smart_turn_v2",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    },
+    "126": {
+      "count": 214,
+      "unit": "intervals",
+      "method": "Mean over 214 intervals from 196 of 200 pairs. Overlap between added speech and model playback. For a shared end time, use the shortest intersection.",
+      "eligible_pairs": 200,
+      "contributing_pairs": 196,
+      "numerator_or_sum": 550.184,
+      "operation": "mean",
+      "inference": {
+        "model": "qwen-audio-3.1-realtime-plus",
+        "requested_model": "qwen-audio-3.1-realtime-plus",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "smart_turn_v2",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    },
+    "129": {
+      "count": 11,
+      "unit": "intervals",
+      "method": "Mean over 11 intervals from 11 of 98 pairs. User offset to next model onset. For a shared onset, use the latest preceding offset.",
+      "eligible_pairs": 98,
+      "contributing_pairs": 11,
+      "numerator_or_sum": 23.564,
+      "operation": "mean",
+      "inference": {
+        "model": "qwen-audio-3.1-realtime-plus",
+        "requested_model": "qwen-audio-3.1-realtime-plus",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "smart_turn_v2",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    },
+    "130": {
+      "count": 97,
+      "unit": "intervals",
+      "method": "Mean over 97 intervals from 97 of 98 pairs. Overlap between added speech and model playback. For a shared end time, use the shortest intersection.",
+      "eligible_pairs": 98,
+      "contributing_pairs": 97,
+      "numerator_or_sum": 70.78,
+      "operation": "mean",
+      "inference": {
+        "model": "qwen-audio-3.1-realtime-plus",
+        "requested_model": "qwen-audio-3.1-realtime-plus",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "smart_turn_v2",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    }
+  }
+}

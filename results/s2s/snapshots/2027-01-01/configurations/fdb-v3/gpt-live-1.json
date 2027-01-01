@@ -1,0 +1,406 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v3",
+  "model": "gpt-live-1 (sol, low)",
+  "model_id": "gpt-live-1",
+  "groups": {
+    "fdb-v3": {
+      "score": "56.00000000000001",
+      "result_id": "2027-01-01-fdb-v3-gpt-live-1",
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "gpt-live-1-0651ea55bc73",
+      "evaluation": {
+        "planned": 100,
+        "collected_valid": 100,
+        "scored": 100,
+        "unit": "questions",
+        "scoring_input": "Native tool events",
+        "asr": "No ASR for ranking. Parakeet for diagnostics",
+        "evaluator": "gpt-4o-2024-11-20",
+        "source": "Per-example traces, Collection code, Request settings, Run settings and protocol",
+        "subsets": {
+          "E-commerce": {
+            "planned": 29,
+            "collected_valid": 29,
+            "scored": 29,
+            "unit": "questions",
+            "score_100": 48.275862068965516,
+            "delegated": 28,
+            "direct": 1,
+            "diagnostic": false
+          },
+          "Finance": {
+            "planned": 25,
+            "collected_valid": 25,
+            "scored": 25,
+            "unit": "questions",
+            "score_100": 88.0,
+            "delegated": 25,
+            "direct": 0,
+            "diagnostic": false
+          },
+          "Housing": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 30.76923076923077,
+            "delegated": 26,
+            "direct": 0,
+            "diagnostic": false
+          },
+          "Travel": {
+            "planned": 20,
+            "collected_valid": 20,
+            "scored": 20,
+            "unit": "questions",
+            "score_100": 60.0,
+            "delegated": 20,
+            "direct": 0,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 99,
+          "direct": 1,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Pass@1 uses first-attempt tool success over eligible recordings. Count wrong or missing calls on valid turns as failures. Quality, timing and latency are diagnostics.",
+        "ranked_subsets": [
+          "Tool Use"
+        ],
+        "collected_valid": 100,
+        "scored": 100,
+        "planned": 100,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        61
+      ],
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "gpt-live-1-0651ea55bc73",
+      "configuration": {
+        "model_id": "gpt-live-1",
+        "label": "gpt-live-1 (sol, low)",
+        "settings": {
+          "model": "gpt-live-1",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S with tools",
+          "delegation": "Responses",
+          "backend": "gpt-6.1-sol",
+          "reasoning_effort": "low",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 100,
+        "valid": 100,
+        "recorded_mode": "S2S with tools"
+      },
+      "statistics": {
+        "scored": 100,
+        "judge": "gpt-4o-2024-11-20",
+        "asr": "Parakeet"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v3",
+    "metric_rule": "Tool call Pass@1 × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "inference": {
+    "model": "gpt-live-1",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S with tools",
+    "delegation": "Responses",
+    "backend": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Tool call Pass@1 × 100.",
+    "judge_model": "gpt-4o-2024-11-20",
+    "asr": "No ASR for ranking. Parakeet for diagnostics",
+    "method": "gpt-4o-2024-11-20",
+    "answer_source": "Native tool events"
+  },
+  "subsets": {
+    "Tool Use": {
+      "rows": [
+        61,
+        62,
+        63
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Response Quality": {
+      "rows": [
+        64
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Turn-Taking Dynamics": {
+      "rows": [
+        65,
+        66,
+        67
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Full duplex overall": {
+      "rows": [
+        68
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Tool use": {
+      "rows": [
+        69,
+        70
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "E-commerce": {
+      "rows": [
+        71
+      ],
+      "planned": 29,
+      "scored": 29,
+      "coverage_percent": 100.0
+    },
+    "Finance": {
+      "rows": [
+        72
+      ],
+      "planned": 25,
+      "scored": 25,
+      "coverage_percent": 100.0
+    },
+    "Housing": {
+      "rows": [
+        73
+      ],
+      "planned": 26,
+      "scored": 26,
+      "coverage_percent": 100.0
+    },
+    "Travel": {
+      "rows": [
+        74
+      ],
+      "planned": 20,
+      "scored": 20,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "61": {
+      "subset": "Tool Use",
+      "metric": "Tool-Use Success Rate (Pass@1)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.56",
+      "component": 1,
+      "section": "Metric 61"
+    },
+    "62": {
+      "subset": "Tool Use",
+      "metric": "Tool Selection F1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9017000000000001",
+      "component": null,
+      "section": "Metric 62"
+    },
+    "63": {
+      "subset": "Tool Use",
+      "metric": "Argument Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.66168",
+      "component": null,
+      "section": "Metric 63"
+    },
+    "64": {
+      "subset": "Response Quality",
+      "metric": "Post-Tool Response Quality",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.75",
+      "component": null,
+      "section": "Metric 64"
+    },
+    "65": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Filler Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "100",
+      "component": null,
+      "section": "Metric 65"
+    },
+    "66": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Interruption Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "35",
+      "component": null,
+      "section": "Metric 66"
+    },
+    "67": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Turn-Taking Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "100",
+      "component": null,
+      "section": "Metric 67"
+    },
+    "68": {
+      "subset": "Full duplex overall",
+      "metric": "Completion latency (s)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "11.68861538461539",
+      "component": null,
+      "section": "Metric 68"
+    },
+    "69": {
+      "subset": "Tool use",
+      "metric": "Strict pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.49",
+      "component": null,
+      "section": "Metric 69"
+    },
+    "70": {
+      "subset": "Tool use",
+      "metric": "Exact argument precision",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.56166",
+      "component": null,
+      "section": "Metric 70"
+    },
+    "71": {
+      "subset": "E-commerce",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.4827586206896552",
+      "component": null,
+      "section": "Metric 71"
+    },
+    "72": {
+      "subset": "Finance",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.88",
+      "component": null,
+      "section": "Metric 72"
+    },
+    "73": {
+      "subset": "Housing",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3076923076923077",
+      "component": null,
+      "section": "Metric 73"
+    },
+    "74": {
+      "subset": "Travel",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6",
+      "component": null,
+      "section": "Metric 74"
+    }
+  },
+  "observations": {
+    "69": {
+      "count": 100,
+      "unit": "tool traces",
+      "method": "Strict success without semantic matching."
+    },
+    "70": {
+      "count": 100,
+      "unit": "tool traces",
+      "method": "Exact argument matching."
+    },
+    "71": {
+      "count": 29,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    },
+    "72": {
+      "count": 25,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    },
+    "73": {
+      "count": 26,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    },
+    "74": {
+      "count": 20,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    }
+  },
+  "record_bundle": "fdb-v3/v5.json"
+}

@@ -1,0 +1,3 @@
+{"group":"airline","groups":{"domain":"airline"},"id":"case-1","input_sha256":"b2a80bffe33cf0a7e1cc0a63f88d22b1780818aefaf19f745546436d42635df6","sample_sha256":"b2a80bffe33cf0a7e1cc0a63f88d22b1780818aefaf19f745546436d42635df6","status":"valid","value":1}
+{"group":"retail","groups":{"domain":"retail"},"id":"case-2","input_sha256":"3ad8ebf7ffefe6bcaa328f8db20947ccfb2ecae59e1a496297a074d63fa00e75","sample_sha256":"3ad8ebf7ffefe6bcaa328f8db20947ccfb2ecae59e1a496297a074d63fa00e75","status":"valid","value":1}
+{"group":"telecom","groups":{"domain":"telecom"},"id":"case-3","input_sha256":"82ee332751d56ec2ca0fc0b03d5db66cf52435fbad0db026a774cb4118dc63ac","sample_sha256":"82ee332751d56ec2ca0fc0b03d5db66cf52435fbad0db026a774cb4118dc63ac","status":"valid","value":1}

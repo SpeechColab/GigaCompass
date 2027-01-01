@@ -1,0 +1,220 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau2-bench",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "tau2-bench": {
+      "score": "55.11111111111111",
+      "result_id": "2027-01-01-tau2-bench-gpt-realtime-2",
+      "protocol_id": "tau2-bench-e53deeef550f",
+      "config_id": "gpt-realtime-2-d54346e99ccc",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 450,
+        "scored": 450,
+        "unit": "calls",
+        "scoring_input": "Trajectory and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native task reward",
+        "source": "Session receipts, Collection code",
+        "subsets": {
+          "Airline": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 68.0,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 54.0,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 43.33,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "task attempts",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the reported audio success rate. When trial counts are available, average domain-by-trial rates equally. A planned trial is distinct from a transport retry.",
+        "ranked_subsets": [
+          "Audio Overall"
+        ],
+        "collected_valid": 450,
+        "scored": 450,
+        "planned": 450,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        46
+      ],
+      "protocol_id": "tau2-bench-e53deeef550f",
+      "config_id": "gpt-realtime-2-d54346e99ccc",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms (script default)",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 450,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau2-bench",
+    "metric_rule": "Audio overall task success rate.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms (script default)",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Audio overall task success rate.",
+    "method": "Native task reward",
+    "asr": "No external ASR",
+    "answer_source": "Trajectory and environment state",
+    "trials": 3
+  },
+  "subsets": {
+    "Audio Overall": {
+      "rows": [
+        46
+      ],
+      "planned": 450,
+      "scored": 450,
+      "coverage_percent": 100.0
+    },
+    "Audio / Airline": {
+      "rows": [
+        47
+      ],
+      "planned": 150,
+      "scored": 150,
+      "coverage_percent": 100.0
+    },
+    "Audio / Retail": {
+      "rows": [
+        48
+      ],
+      "planned": 150,
+      "scored": 150,
+      "coverage_percent": 100.0
+    },
+    "Audio / Telecom": {
+      "rows": [
+        49
+      ],
+      "planned": 150,
+      "scored": 150,
+      "coverage_percent": 100.0
+    },
+    "τ-Voice 2.0 · 3 domains × 3 trials": {
+      "rows": [
+        50
+      ],
+      "planned": 450,
+      "scored": 450,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "46": {
+      "subset": "Audio Overall",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "55.11111111111111",
+      "component": 1,
+      "section": "Metric 46"
+    },
+    "47": {
+      "subset": "Audio / Airline",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "68",
+      "component": null,
+      "section": "Metric 47"
+    },
+    "48": {
+      "subset": "Audio / Retail",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "54",
+      "component": null,
+      "section": "Metric 48"
+    },
+    "49": {
+      "subset": "Audio / Telecom",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "43.33333333333334",
+      "component": null,
+      "section": "Metric 49"
+    },
+    "50": {
+      "subset": "τ-Voice 2.0 · 3 domains × 3 trials",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "248",
+      "component": null,
+      "section": "Metric 50"
+    }
+  },
+  "record_bundle": "tau2-bench/v5.json"
+}

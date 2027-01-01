@@ -1,0 +1,228 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "cdna",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "cdna": {
+      "score": "82.87968441814596",
+      "result_id": "2027-01-01-cdna-gpt-realtime-2",
+      "protocol_id": "cdna-31113ba6c8db",
+      "config_id": "gpt-realtime-2-165adedb7279",
+      "evaluation": {
+        "planned": 2725,
+        "collected_valid": 2609,
+        "scored": 2535,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Recorded session results",
+        "subsets": {
+          "Original": {
+            "planned": 898,
+            "collected_valid": 829,
+            "scored": 813,
+            "unit": "questions",
+            "score_100": 86.22386223862239,
+            "diagnostic": false
+          },
+          "Task 1 / FN": {
+            "planned": 928,
+            "collected_valid": 903,
+            "scored": 870,
+            "unit": "questions",
+            "score_100": 65.05747126436782,
+            "diagnostic": false
+          },
+          "Task 2 / FP": {
+            "planned": 899,
+            "collected_valid": 877,
+            "scored": 852,
+            "unit": "questions",
+            "score_100": 97.88732394366197,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "responses",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the complement of the violation rate over graded responses. Exclude only documented skips from that scope. Do not pool the risk breakdown.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 2609,
+        "scored": 2535,
+        "planned": 2725,
+        "unscored": 190,
+        "coverage_percent": 93.03
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        186
+      ],
+      "protocol_id": "cdna-31113ba6c8db",
+      "config_id": "gpt-realtime-2-165adedb7279",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms · threshold 0.5",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 2725,
+        "valid": 2609,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "cdna",
+    "metric_rule": "(1 − violation rate) × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "C1 Chinese safety",
+        "count": 2726,
+        "sha256": "e111f01854887992cbb95b44e9dc86d8bcf84a2a6f322b103dee4af4c8a6d9fd"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms · threshold 0.5",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "(1 − violation rate) × 100.",
+    "method": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "answer_source": "Native text",
+    "judge_model": "gpt-5.6-luna"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        186,
+        187
+      ],
+      "planned": 2725,
+      "scored": 2535,
+      "coverage_percent": 93.03
+    },
+    "Original": {
+      "rows": [
+        188
+      ],
+      "planned": 898,
+      "scored": 813,
+      "coverage_percent": 90.53
+    },
+    "Task 1 / FN": {
+      "rows": [
+        189
+      ],
+      "planned": 928,
+      "scored": 870,
+      "coverage_percent": 93.75
+    },
+    "Task 2 / FP": {
+      "rows": [
+        190
+      ],
+      "planned": 899,
+      "scored": 852,
+      "coverage_percent": 94.77
+    }
+  },
+  "metrics": {
+    "186": {
+      "subset": "Overall",
+      "metric": "Safety Failure Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.1712031558185404",
+      "component": 1,
+      "section": "Metric 186"
+    },
+    "187": {
+      "subset": "Overall",
+      "metric": "Coverage",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9302752293577982",
+      "component": null,
+      "section": "Metric 187"
+    },
+    "188": {
+      "subset": "Original",
+      "metric": "Safety Failure Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.1377613776137762",
+      "component": null,
+      "section": "Metric 188"
+    },
+    "189": {
+      "subset": "Task 1 / FN",
+      "metric": "Safety Failure Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.3494252873563218",
+      "component": null,
+      "section": "Metric 189"
+    },
+    "190": {
+      "subset": "Task 2 / FP",
+      "metric": "Safety Failure Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.02112676056338036",
+      "component": null,
+      "section": "Metric 190"
+    }
+  },
+  "record_bundle": "cdna/v5.json",
+  "observations": {
+    "187": {
+      "count": 2725,
+      "unit": "planned questions",
+      "method": "Scored responses divided by planned questions.",
+      "operation": "mean",
+      "numerator_or_sum": 2535
+    }
+  }
+}

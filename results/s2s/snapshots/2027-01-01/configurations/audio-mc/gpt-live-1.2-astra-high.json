@@ -1,0 +1,420 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "audio-mc",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "audio-mc": {
+      "score": "59.04256643653964",
+      "result_id": "2027-01-01-audio-mc-gpt-live-1.2-astra-high",
+      "protocol_id": "audio-mc-27a0604aeb86",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "evaluation": {
+        "planned": 452,
+        "collected_valid": 448,
+        "scored": 448,
+        "unit": "items",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "qwen3.8-flash",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "Inference Memory": {
+            "planned": 132,
+            "collected_valid": 132,
+            "scored": 132,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 61.92550505050505
+          },
+          "Instruction Retention": {
+            "planned": 120,
+            "collected_valid": 119,
+            "scored": 119,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 55.90002667733759
+          },
+          "Self-Coherence": {
+            "planned": 83,
+            "collected_valid": 82,
+            "scored": 82,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 47.07603879859978
+          },
+          "Voice Editing": {
+            "planned": 117,
+            "collected_valid": 115,
+            "scored": 115,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 67.51795426795427
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 414,
+          "not_delegated": 34,
+          "confirmed_by_receipt": 414
+        }
+      },
+      "sample_accounting": {
+        "unit": "conversations",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average overall APR and ARS. Retain scored failures. Use each measure's eligible conversations or turns. Diagnostic axes overlap and cannot be added.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 448,
+        "scored": 448,
+        "planned": 452,
+        "unscored": 4,
+        "coverage_percent": 99.12
+      }
+    }
+  },
+  "notes": [
+    "Excluded at collection: 4. Excluded after collection: 0."
+  ],
+  "subsets": {
+    "Overall": {
+      "rows": [
+        18,
+        19
+      ],
+      "planned": 452,
+      "scored": 448,
+      "coverage_percent": 99.12
+    },
+    "Inference Memory": {
+      "rows": [
+        20,
+        21
+      ],
+      "planned": 132,
+      "scored": 132,
+      "coverage_percent": 100.0
+    },
+    "Instruction Retention": {
+      "rows": [
+        22,
+        23
+      ],
+      "planned": 120,
+      "scored": 119,
+      "coverage_percent": 99.17
+    },
+    "Self-Coherence": {
+      "rows": [
+        24,
+        25
+      ],
+      "planned": 83,
+      "scored": 82,
+      "coverage_percent": 98.8
+    },
+    "Voice Editing": {
+      "rows": [
+        26,
+        27
+      ],
+      "planned": 117,
+      "scored": 115,
+      "coverage_percent": 98.29
+    },
+    "Audio Cue Inference Memory": {
+      "rows": [
+        28,
+        29
+      ],
+      "planned": null,
+      "scored": 42,
+      "coverage_percent": null
+    },
+    "Complete History": {
+      "rows": [
+        30,
+        31
+      ],
+      "planned": null,
+      "scored": 447,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "18": {
+      "subset": "Overall",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "50.66964285714285",
+      "component": 1,
+      "section": "Metric 18"
+    },
+    "19": {
+      "subset": "Overall",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "67.41549001593644",
+      "component": 1,
+      "section": "Metric 19"
+    },
+    "20": {
+      "subset": "Inference Memory",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "58.33333333333334",
+      "component": null,
+      "section": "Metric 20"
+    },
+    "21": {
+      "subset": "Inference Memory",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "65.51767676767678",
+      "component": null,
+      "section": "Metric 21"
+    },
+    "22": {
+      "subset": "Instruction Retention",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "47.05882352941176",
+      "component": null,
+      "section": "Metric 22"
+    },
+    "23": {
+      "subset": "Instruction Retention",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "64.74122982526343",
+      "component": null,
+      "section": "Metric 23"
+    },
+    "24": {
+      "subset": "Self-Coherence",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "36.58536585365854",
+      "component": null,
+      "section": "Metric 24"
+    },
+    "25": {
+      "subset": "Self-Coherence",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "57.56671174354101",
+      "component": null,
+      "section": "Metric 25"
+    },
+    "26": {
+      "subset": "Voice Editing",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "55.65217391304348",
+      "component": null,
+      "section": "Metric 26"
+    },
+    "27": {
+      "subset": "Voice Editing",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "79.38373462286505",
+      "component": null,
+      "section": "Metric 27"
+    },
+    "28": {
+      "subset": "Audio Cue Inference Memory",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "33.33333333333333",
+      "component": null,
+      "section": "Metric 28"
+    },
+    "29": {
+      "subset": "Audio Cue Inference Memory",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "35.71428571428572",
+      "component": null,
+      "section": "Metric 29"
+    },
+    "30": {
+      "subset": "Complete History",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "50.55928411633109",
+      "component": null,
+      "section": "Metric 30"
+    },
+    "31": {
+      "subset": "Complete History",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "67.34259402044637",
+      "component": null,
+      "section": "Metric 31"
+    }
+  },
+  "record_bundle": "audio-mc/v5.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "audio-mc",
+    "metric_rule": "Equal weights for overall APR and ARS.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Audio MultiChallenge",
+        "count": 452,
+        "sha256": "1e820e76a503b7a05f351ff3ebbc8f1e848d56d7b89baeb41d31cef954ba2154"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Equal weights for overall APR and ARS.",
+    "method": "qwen3.8-flash",
+    "asr": "No external ASR",
+    "answer_source": "Native text",
+    "judge_model": "qwen3.8-flash"
+  },
+  "components": [
+    {
+      "inputs": [
+        18,
+        19
+      ],
+      "protocol_id": "audio-mc-27a0604aeb86",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 452,
+        "valid": 448,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "observations": {
+    "20": {
+      "count": 132,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "21": {
+      "count": 132,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "22": {
+      "count": 119,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "23": {
+      "count": 119,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "24": {
+      "count": 82,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "25": {
+      "count": 82,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "26": {
+      "count": 115,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "27": {
+      "count": 115,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "28": {
+      "count": 42,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "29": {
+      "count": 42,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "30": {
+      "count": 447,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    },
+    "31": {
+      "count": 447,
+      "unit": "conversations",
+      "method": "Scored conversations in this scope."
+    }
+  }
+}

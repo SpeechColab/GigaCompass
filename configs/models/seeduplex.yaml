@@ -1,0 +1,18 @@
+{
+  "id": "seeduplex",
+  "model": "1.2.6.1",
+  "provider": "seed-duplex",
+  "provider_version": "1",
+  "revision": "duplex-probe-v1",
+  "capabilities": {
+    "audio_input": true,
+    "duplex": true,
+    "tool_calling": true,
+    "mock_tool_reply": true,
+    "delegation": true
+  },
+  "backend": "doubao-seed-2-1-pro-260915",
+  "aliases": [
+    "seeduplex-1.2.6.1"
+  ]
+}

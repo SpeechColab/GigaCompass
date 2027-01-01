@@ -1,0 +1,2 @@
+{"distinct":1,"group":"parallel","groups":{"category":"parallel"},"id":"case-1","input_sha256":"667f330b6a3650ab7e2863bd0e7d83d216ea98b102e93e1b1ee6913488f34c9c","sample_sha256":"667f330b6a3650ab7e2863bd0e7d83d216ea98b102e93e1b1ee6913488f34c9c","status":"valid","value":1}
+{"distinct":0,"group":"parallel","groups":{"category":"parallel"},"id":"case-2","input_sha256":"6e39238cb1371d9ccff71e23635af383fe881f75047230f5d727045f66dbacff","sample_sha256":"6e39238cb1371d9ccff71e23635af383fe881f75047230f5d727045f66dbacff","status":"valid","value":0}

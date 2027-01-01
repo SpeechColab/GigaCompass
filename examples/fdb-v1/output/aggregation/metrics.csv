@@ -1,0 +1,7 @@
+metric,value
+group_scores_100.fdb-v1,33.33333333333333
+metrics.groups.candor_pause_handling,0
+metrics.groups.candor_turn_taking,0
+metrics.groups.icc_backchannel,0
+metrics.groups.synthetic_user_interruption,0
+metrics.tor,0.3333333333333333

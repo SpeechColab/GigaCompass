@@ -1,0 +1,96 @@
+{
+  "adjustments": {},
+  "benchmark": "fdb-v3",
+  "cases": [
+    {
+      "first_call_ms": 0.455,
+      "id": "4e40087843ab66349b2c93ba1199a43d33fd7c72b70534cded5a684ef7d1e205",
+      "input_sha256": "c7b860bce5d3cf996a9974b59f4f19dbda2e4c4da89cd8a36511a93fddc21de6",
+      "reference_warnings": false,
+      "semantic": {
+        "judge": "2c7b234a4f9de99c6492abd753504d0060e461d48d2fb5244700694012e36066",
+        "passed": true,
+        "rubric": "e2af7958ee614fcbb743821bacf12f770f8080c8093d226039c1fe5af42438f7",
+        "version": "404a3f9a6ae6c7064ef362d5cd93c4f4a5bfa0bd9cba486bcb5bffaa6f18e5cd"
+      },
+      "status": "valid",
+      "strict": true,
+      "tool_f1": 1.0
+    },
+    {
+      "first_call_ms": 0.47,
+      "id": "057a483887f4046f45a4b0d35ec9dd58e489d8007b6a11973dea34baa90a1108",
+      "input_sha256": "e15f0513c45fcb6d51862f9d2d924f57ba68d405c8c71ee0d6c229466ce2fa33",
+      "reference_warnings": false,
+      "semantic": {
+        "judge": "2c7b234a4f9de99c6492abd753504d0060e461d48d2fb5244700694012e36066",
+        "passed": false,
+        "rubric": "e2af7958ee614fcbb743821bacf12f770f8080c8093d226039c1fe5af42438f7",
+        "version": "404a3f9a6ae6c7064ef362d5cd93c4f4a5bfa0bd9cba486bcb5bffaa6f18e5cd"
+      },
+      "status": "valid",
+      "strict": false,
+      "tool_f1": 0.6666666666666666
+    }
+  ],
+  "configuration": "214a55aff4cd29a97557e620594aaaa9d4fa4b7d61f2f59ea7cdd31715db508f",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 2,
+    "valid": 2
+  },
+  "eligible_for_leaderboard": false,
+  "manifest_sha256": "65266e0185fa503dd9cfefae6bd989b06e0dc6dbfb412858cf7c9c4fdd50ec34",
+  "metrics": {
+    "first_call_ms": 0.4625,
+    "judged": 2,
+    "reference_alerts": 0,
+    "semantic_pass_at_1": null,
+    "simulated_pass_at_1": 0.5,
+    "strict_accuracy": 0.5,
+    "timed": 2,
+    "tool_selection_f1": 0.8333333333333333
+  },
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "758ccc16fa6b1174ae3d0d24ac21157b1da0c2662581ba2764c8253ae2f7f105",
+  "protocol": "fdb-v3-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "available": 2,
+    "dataset_sha256": "65266e0185fa503dd9cfefae6bd989b06e0dc6dbfb412858cf7c9c4fdd50ec34",
+    "delegate": false,
+    "judge": "offline-exact",
+    "judge_max_tokens": 200,
+    "judge_temperature": 0,
+    "judge_version": "fdb-args-v1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "89597ab701c7e10a207255fd97d156d39701b8c66455a894021f14ffb9606038",
+    "scorer": "fdb-pass-callback-v1",
+    "tools": "fdb-local-tools-v1"
+  },
+  "source_sha256": "84c01e6f601044bfc7ee52005af0118004458756c1dc23fef7a078d03f5db4d5"
+}

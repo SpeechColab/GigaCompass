@@ -1,0 +1,21 @@
+{
+  "id": "seed-duplex",
+  "version": "1",
+  "entrypoint": "gigacompass.duplex:DuplexProvider",
+  "capabilities": {
+    "audio_input": true,
+    "duplex": true,
+    "tool_calling": true,
+    "mock_tool_reply": true,
+    "delegation": true
+  },
+  "auth": {
+    "api_key_env": "VOLCENGINE_SPEECH_API_KEY"
+  },
+  "input_rate": 16000,
+  "output_rate": 24000,
+  "runners": [
+    "fdb-v3-probe"
+  ],
+  "adapter_revision": "duplex-probe-v1"
+}

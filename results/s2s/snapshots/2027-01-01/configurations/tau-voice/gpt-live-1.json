@@ -1,0 +1,292 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau-voice",
+  "model": "gpt-live-1 (sol, low)",
+  "model_id": "gpt-live-1",
+  "groups": {
+    "tau-voice": {
+      "score": "58.27338129496403",
+      "result_id": "2027-01-01-tau-voice-gpt-live-1",
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "gpt-live-1-57baa10d9177",
+      "evaluation": {
+        "planned": 278,
+        "collected_valid": 278,
+        "scored": 278,
+        "unit": "questions",
+        "scoring_input": "Trajectory and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native task reward",
+        "source": "Per-example traces, Collection code, Run settings and protocol",
+        "subsets": {
+          "Airline": {
+            "planned": 50,
+            "collected_valid": 50,
+            "scored": 50,
+            "unit": "questions",
+            "score_100": 72.0,
+            "delegated": 50,
+            "direct": 0,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 64.04,
+            "delegated": 114,
+            "direct": 0,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 46.49,
+            "delegated": 114,
+            "direct": 0,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 278,
+          "direct": 0,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "tasks",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the version 1.0 task completion rate over scored tasks. Keep failed valid tasks. Other trial or version summaries are diagnostic.",
+        "ranked_subsets": [
+          "Completion · 1.0"
+        ],
+        "scored": 278,
+        "planned": 278,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 278
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        75
+      ],
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "gpt-live-1-57baa10d9177",
+      "configuration": {
+        "model_id": "gpt-live-1",
+        "label": "gpt-live-1 (sol, low)",
+        "settings": {
+          "model": "gpt-live-1",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S with tools",
+          "delegation": "Responses",
+          "backend": "gpt-6.1-sol",
+          "reasoning_effort": "low",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "input_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "request_scope": "scored trial session files"
+        }
+      },
+      "collection": {
+        "planned": 278,
+        "valid": 278,
+        "recorded_mode": "S2S with tools"
+      },
+      "requests": {
+        "scope": "scored trial session files",
+        "records": 278,
+        "variants": [
+          {
+            "count": 278,
+            "settings": {
+              "backend": "gpt-6.1-sol",
+              "input_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "reasoning_effort": "low",
+              "session_model": "gpt-live-1",
+              "voice": "marin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau-voice",
+    "metric_rule": "Version 1.0 task completion rate × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Tau2Bench · Base 278",
+        "count": 278,
+        "sha256": "383cf6f2f8ce24c1be180c39aff51226c4b8176b2094ac0329c149158ae31ed4"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-live-1",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S with tools",
+    "delegation": "Responses",
+    "backend": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "input_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "request_scope": "scored trial session files"
+  },
+  "scoring": {
+    "rule": "Version 1.0 task completion rate × 100.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Native task reward",
+    "answer_source": "Trajectory and environment state"
+  },
+  "subsets": {
+    "Completion · 1.0": {
+      "rows": [
+        75
+      ],
+      "planned": 278,
+      "scored": 278,
+      "coverage_percent": 100.0
+    },
+    "Airline": {
+      "rows": [
+        76
+      ],
+      "planned": 50,
+      "scored": 50,
+      "coverage_percent": 100.0
+    },
+    "Retail": {
+      "rows": [
+        77
+      ],
+      "planned": 114,
+      "scored": 114,
+      "coverage_percent": 100.0
+    },
+    "Telecom": {
+      "rows": [
+        78
+      ],
+      "planned": 114,
+      "scored": 114,
+      "coverage_percent": 100.0
+    },
+    "Overall": {
+      "rows": [
+        79,
+        80
+      ],
+      "planned": 278,
+      "scored": 278,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "75": {
+      "subset": "Completion · 1.0",
+      "metric": "Task Success Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.5827338129496403",
+      "component": 1,
+      "section": "Metric 75"
+    },
+    "76": {
+      "subset": "Airline",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.72",
+      "component": null,
+      "section": "Metric 76"
+    },
+    "77": {
+      "subset": "Retail",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6403508771929824",
+      "component": null,
+      "section": "Metric 77"
+    },
+    "78": {
+      "subset": "Telecom",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.4649122807017544",
+      "component": null,
+      "section": "Metric 78"
+    },
+    "79": {
+      "subset": "Overall",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "162",
+      "component": null,
+      "section": "Metric 79"
+    },
+    "80": {
+      "subset": "Overall",
+      "metric": "Valid items",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "278",
+      "component": null,
+      "section": "Metric 80"
+    }
+  },
+  "record_bundle": "tau-voice/v4.json"
+}

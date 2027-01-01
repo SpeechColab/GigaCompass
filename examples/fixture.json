@@ -1,0 +1,47 @@
+{
+  "id": "tool-call-smoke-v1",
+  "sample_rate_hz": 16000,
+  "tools": [
+    {
+      "name": "clock",
+      "description": "Look up the local time.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-1",
+      "prompt": "What time is it in Tokyo?",
+      "expected": [
+        {
+          "name": "clock",
+          "arguments": {
+            "city": "Tokyo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-2",
+      "prompt": "What time is it in Paris?",
+      "expected": [
+        {
+          "name": "clock",
+          "arguments": {
+            "city": "Paris"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "offline",
+  "provider": "offline",
+  "provider_version": "1",
+  "model": "fixed-response",
+  "revision": "1",
+  "capabilities": {"audio_input": true, "text_input": true, "text_output": true}
+}

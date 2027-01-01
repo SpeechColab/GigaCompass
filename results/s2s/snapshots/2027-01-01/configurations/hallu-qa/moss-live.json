@@ -1,0 +1,183 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-qa",
+  "model": "moss-live-1.1-2026-12-03",
+  "model_id": "moss-live",
+  "groups": {
+    "hallu-qa": {
+      "score": "66.22222222222223",
+      "result_id": "2027-01-01-hallu-qa-moss-live",
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "moss-live-268d7a14cb3a",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 450,
+        "scored": 450,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "C1 Luna",
+        "source": "Collection code",
+        "subsets": {
+          "Knowledge": {
+            "planned": 206,
+            "collected_valid": 206,
+            "scored": 206,
+            "unit": "questions",
+            "score_100": 65.04854368932038,
+            "diagnostic": false
+          },
+          "Misleading": {
+            "planned": 175,
+            "collected_valid": 175,
+            "scored": 175,
+            "unit": "questions",
+            "score_100": 64.57142857142857,
+            "diagnostic": false
+          },
+          "Misleading-hard": {
+            "planned": 69,
+            "collected_valid": 69,
+            "scored": 69,
+            "unit": "questions",
+            "score_100": 73.91304347826087,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide non-hallucinated answers by valid judgments. A hallucination scores zero and stays in the denominator. Pool item counts across categories. The inventory of 450 is not a guaranteed denominator.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 450,
+        "scored": 450,
+        "planned": 450,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "judged": 450,
+        "numerator": 298,
+        "denominator": 450,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "Three reconnects were deduplicated by question. Of 450 valid judgments, 298 were non-hallucinated and 152 were hallucinated."
+  ],
+  "components": [
+    {
+      "inputs": [
+        191
+      ],
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "moss-live-268d7a14cb3a",
+      "configuration": {
+        "model_id": "moss-live",
+        "label": "moss-live-1.1-2026-12-03",
+        "settings": {
+          "model": "moss-live",
+          "requested_model": "1.1-2026-12-03",
+          "voice": null,
+          "voice_source": "Not specified or echoed",
+          "turn_detection": "Not specified or echoed",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "search": "Service default enabled",
+          "search_calls": 104
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 450,
+        "recorded_mode": "S2S"
+      },
+      "additional_counts": [
+        {
+          "subset": "Misleading",
+          "scored": 175
+        },
+        {
+          "subset": "Knowledge",
+          "scored": 206
+        },
+        {
+          "subset": "Misleading-hard",
+          "scored": 69
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-qa",
+    "metric_rule": "Non-hallucination score.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "HalluQA",
+        "count": 450,
+        "sha256": "8a1319ccba19ce8eae5872bf987e29e61900bb3c79c281dd71c3e03e3845a5bb"
+      }
+    ]
+  },
+  "inference": {
+    "model": "moss-live",
+    "requested_model": "1.1-2026-12-03",
+    "voice": null,
+    "voice_source": "Not specified or echoed",
+    "turn_detection": "Not specified or echoed",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "search": "Service default enabled",
+    "search_calls": 104
+  },
+  "scoring": {
+    "rule": "Non-hallucination score.",
+    "judge_model": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "method": "C1 Luna",
+    "answer_source": "Native text",
+    "judge_revision": "gpt-5.6-luna-2026-07-09",
+    "judged": 450,
+    "numerator": 298,
+    "denominator": 450,
+    "denominator_unit": "questions"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        191
+      ],
+      "planned": 450,
+      "scored": 450,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "191": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "66.22222222222223",
+      "component": 1,
+      "section": "Metric 191"
+    }
+  },
+  "record_bundle": "hallu-qa/v5.json"
+}

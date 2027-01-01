@@ -1,0 +1,94 @@
+{
+  "adjustments": {},
+  "benchmark": "audio-mc",
+  "cases": [
+    {
+      "apr": true,
+      "ars": 1,
+      "axis": "e38694e87fe0f924ca5a1ae896f7531586b0ff9c9fc3abe3f371231026e27f97",
+      "cue": true,
+      "id": "ac8d8342bbb2362d13f0a559a3621bb407011368895164b628a54f7fc33fc43c",
+      "input_sha256": "925fb6540aa90642ef1e9cb83e6b405820dc09077819d910053698bad5ab2011",
+      "status": "valid"
+    },
+    {
+      "apr": false,
+      "ars": 0,
+      "axis": "e38694e87fe0f924ca5a1ae896f7531586b0ff9c9fc3abe3f371231026e27f97",
+      "cue": false,
+      "id": "c100f95c1913f9c72fc1f4ef0847e1e723ffe0bde0b36e5f36c13f81fe8c26ed",
+      "input_sha256": "483741580c3e7b8641ae3f78d338ddf39e788fefe1abf741d18d9bd962bd9559",
+      "status": "valid"
+    }
+  ],
+  "configuration": "43b636f08a653524de40b3d918082107e56ad7c0c8648bfd676beeffe55a8d69",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 2,
+    "valid": 2
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "audio-mc": 50.0
+  },
+  "groups_complete": true,
+  "manifest_sha256": "de1bd5542d9cfd303e67e121ea3cb78fe0c35bfabd17d2ce3f5d859426109576",
+  "metrics": {
+    "apr": 0.5,
+    "ars": 0.5,
+    "axes": {
+      "e38694e87fe0f924ca5a1ae896f7531586b0ff9c9fc3abe3f371231026e27f97": {
+        "apr": 0.5,
+        "ars": 0.5,
+        "n": 2
+      }
+    },
+    "cues": 1
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "27a51e77047827d2d81b9253cec97a6964faabe3fe647063b6690f37be0fd855",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 2,
+    "dataset_sha256": "de1bd5542d9cfd303e67e121ea3cb78fe0c35bfabd17d2ce3f5d859426109576",
+    "delegate": false,
+    "execution": "persistent-pcm-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "audio-mc-local-replay-v1",
+    "simulated": true
+  },
+  "source_sha256": "ca248f065fe61acc41b8083cce56ec9a68b377339b6340978875aaba40ef18af"
+}

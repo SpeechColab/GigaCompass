@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "task_id": "s2s",
+  "benchmark_id": "fdb-v1",
+  "verified_run": null,
+  "configurations": [
+    {
+      "id": "gpt-realtime-2-original",
+      "version": "1",
+      "model_id": "gpt-realtime-2"
+    },
+    {
+      "id": "gpt-realtime-2-high",
+      "version": "1",
+      "model_id": "gpt-realtime-2"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "fdb-v1-tor",
+      "version": "1"
+    }
+  ],
+  "runs": [
+    {
+      "id": "original",
+      "version": "1",
+      "config_id": "gpt-realtime-2-original",
+      "protocol_id": "fdb-v1-tor",
+      "metrics": [
+        {
+          "legacy_row": 95,
+          "pause": 0.037
+        },
+        {
+          "legacy_row": 96,
+          "turn": 1
+        }
+      ]
+    },
+    {
+      "id": "high",
+      "version": "1",
+      "config_id": "gpt-realtime-2-high",
+      "protocol_id": "fdb-v1-tor",
+      "metrics": [
+        {
+          "legacy_row": 97,
+          "interruption": 1
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "fdb-v1-primary",
+      "version": "1",
+      "model_id": "gpt-realtime-2",
+      "release_id": "contract-example-v1",
+      "mode": "system",
+      "role": "primary",
+      "comparison_group": "mixed-configuration",
+      "eligibility": "provisional",
+      "verification": "recorded",
+      "flags": [
+        "*"
+      ],
+      "components": [
+        {
+          "run_id": "original",
+          "scope": [
+            "pause",
+            "turn"
+          ]
+        },
+        {
+          "run_id": "high",
+          "scope": [
+            "interruption"
+          ]
+        }
+      ],
+      "value": 98.76666666666667,
+      "rule": "100 * ((1 - pause) + turn + interruption) / 3"
+    }
+  ],
+  "releases": [
+    {
+      "id": "contract-example-v1",
+      "version": "1",
+      "example_only": true
+    }
+  ],
+  "gaps": [
+    "Missing single-configuration confirmation. The frozen leaderboard remains unchanged."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "bba",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "bba": {
+      "score": "91.5",
+      "result_id": "2027-01-01-bba-gpt-realtime-2",
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "gpt-realtime-2-165adedb7279",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "questions",
+        "scoring_input": "Speech transcript",
+        "asr": "Whisper large-v3",
+        "evaluator": "gpt-4o-mini-2024-07-18",
+        "source": "Recorded session results",
+        "subsets": {
+          "formal_fallacies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 96,
+            "diagnostic": false
+          },
+          "navigate": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 98.4,
+            "diagnostic": false
+          },
+          "object_counting": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 96.4,
+            "diagnostic": false
+          },
+          "web_of_lies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 75.2,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Correct answers out of eligible BBA speech questions. Each profile starts with 1,000. GPT Live 1.2 scored 999 after one filtered response. All profiles use Whisper large-v3 transcripts.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 1000,
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "judged": 1000,
+        "numerator": 915,
+        "denominator": 1000,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "Spoken input and output. The judge uses Whisper large-v3 transcripts of speech."
+  ],
+  "components": [
+    {
+      "inputs": [
+        17
+      ],
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "gpt-realtime-2-165adedb7279",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms · threshold 0.5",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "bba",
+    "metric_rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "BigBenchAudio-AA",
+        "count": 1000,
+        "sha256": "f663714af1eafcf319abae349aa0688f230c56ad73e0fcbabaeeaa540afed679"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms · threshold 0.5",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "method": "gpt-4o-mini-2024-07-18",
+    "asr": "Whisper large-v3",
+    "answer_source": "Speech transcript",
+    "judge_model": "gpt-4o-mini-2024-07-18",
+    "judged": 1000,
+    "numerator": 915,
+    "denominator": 1000,
+    "denominator_unit": "questions",
+    "judge_revision": "gpt-4o-mini-2024-07-18"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        17
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "17": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "91.5",
+      "component": 1,
+      "section": "Metric 17"
+    }
+  },
+  "record_bundle": "bba/v6.json"
+}

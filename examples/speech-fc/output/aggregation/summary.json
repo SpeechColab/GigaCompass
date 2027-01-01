@@ -1,0 +1,34 @@
+{
+  "available": 2,
+  "benchmark": "speech-fc",
+  "collected": 2,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "speech-fc": 50.0
+  },
+  "groups_complete": true,
+  "judge": "local-rules",
+  "judged": 2,
+  "metrics": {
+    "counts": {},
+    "distinct_accuracy": 0.5,
+    "groups": {
+      "parallel": 0.5
+    },
+    "mean": 0.5,
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 2,
+  "run_id": "demo",
+  "scorer": "speech-fc-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 2
+  },
+  "valid": 2
+}

@@ -1,0 +1,16 @@
+group,subset,planned,valid,coverage,metric,value
+subset,alpaca_eval,1,1,1.0,groups.alpaca_eval,0
+subset,alpaca_eval,1,1,1.0,oab4,
+subset,alpaca_eval,1,1,1.0,oab5,
+subset,llama_questions,1,1,1.0,groups.llama_questions,1
+subset,llama_questions,1,1,1.0,oab4,
+subset,llama_questions,1,1,1.0,oab5,
+subset,reasoning_qa,1,1,1.0,groups.reasoning_qa,1
+subset,reasoning_qa,1,1,1.0,oab4,
+subset,reasoning_qa,1,1,1.0,oab5,
+subset,trivia_qa,1,1,1.0,groups.trivia_qa,1
+subset,trivia_qa,1,1,1.0,oab4,
+subset,trivia_qa,1,1,1.0,oab5,
+subset,web_questions,1,1,1.0,groups.web_questions,1
+subset,web_questions,1,1,1.0,oab4,
+subset,web_questions,1,1,1.0,oab5,

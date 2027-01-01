@@ -1,0 +1,7 @@
+metric,value
+group_scores_100.multi-talk-bench,40
+metrics.groups.single,40
+metrics.mean,40
+metrics.role_retries,1
+metrics.silent,1
+metrics.zeros,1

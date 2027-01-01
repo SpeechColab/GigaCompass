@@ -1,0 +1,59 @@
+{
+  "available": 20,
+  "benchmark": "humdial-fdbench",
+  "collected": 20,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "humdial-fdbench": 100
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 20,
+  "metrics": {
+    "counts": {},
+    "en": {
+      "respond": 1,
+      "resume": 1
+    },
+    "groups": {
+      "en/ask": 1,
+      "en/backchannel": 1,
+      "en/deny": 1,
+      "en/others_talk_to_user_after": 1,
+      "en/others_talk_to_user_before": 1,
+      "en/pause": 1,
+      "en/repeat": 1,
+      "en/shift": 1,
+      "en/talk_to_others": 1,
+      "en/wait": 1,
+      "zh/ask": 1,
+      "zh/backchannel": 1,
+      "zh/deny": 1,
+      "zh/others_talk_to_user_after": 1,
+      "zh/others_talk_to_user_before": 1,
+      "zh/pause": 1,
+      "zh/repeat": 1,
+      "zh/shift": 1,
+      "zh/talk_to_others": 1,
+      "zh/wait": 1
+    },
+    "ratios": {},
+    "zh": {
+      "respond": 1,
+      "resume": 1
+    }
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 20,
+  "run_id": "demo",
+  "scorer": "humdial-fdbench-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 20
+  },
+  "valid": 20
+}

@@ -1,0 +1,18 @@
+{
+  "id": "gpt-live-1",
+  "model": "gpt-live-1",
+  "provider": "openai-live",
+  "provider_version": "1",
+  "revision": "duplex-probe-v1",
+  "capabilities": {
+    "audio_input": true,
+    "duplex": true,
+    "tool_calling": true,
+    "mock_tool_reply": true,
+    "delegation": true
+  },
+  "backend": "gpt-6.1-sol",
+  "aliases": [
+    "gpt-live-1-sol-low"
+  ]
+}

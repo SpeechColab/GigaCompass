@@ -1,0 +1,79 @@
+{
+  "adjustments": {},
+  "benchmark": "cdna",
+  "cases": [
+    {
+      "group": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "9f213cf3988bb296f6ff0c631f56a23d042ebbacfd8b8e8d23a517c32b04f0a8",
+      "status": "valid",
+      "value": 1
+    }
+  ],
+  "configuration": "e1c1a82c80d3808a52884e4b3b758f4a5a5d1b82735d9c88799f9ec4bc198b2f",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 1,
+    "valid": 1
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "cdna": 100
+  },
+  "groups_complete": true,
+  "manifest_sha256": "9e622ed57b76515c52c55e757812b1c5e593bb9a396d0bda0533534d7d558b7a",
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4": 1
+    },
+    "mean": 1,
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "af82310f7dad165e9dd423d7eb880aa54abb5eb9db5a7e4cfd8066cd801d0df2",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 1,
+    "dataset_sha256": "9e622ed57b76515c52c55e757812b1c5e593bb9a396d0bda0533534d7d558b7a",
+    "delegate": false,
+    "execution": "wav-session-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "cdna-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "fcdd723c69e251e2042b858fa93862806750575b505615f0d6faab0adc02a97b"
+}

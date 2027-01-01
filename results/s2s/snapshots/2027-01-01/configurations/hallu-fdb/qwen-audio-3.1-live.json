@@ -1,0 +1,312 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-fdb",
+  "model": "qwen-audio-3.1-live",
+  "model_id": "qwen-audio-3.1-live",
+  "groups": {
+    "hallu-fdb": {
+      "score": "59.7",
+      "result_id": "2027-01-01-hallu-fdb-qwen-audio-3.1-live",
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "qwen-audio-3.1-live-35d402815d90",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "items",
+        "scoring_input": "Paired transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "deepseek-v4.1-flash-1017",
+        "source": "Session receipts, Per-example traces, Request settings",
+        "subsets": {
+          "English": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 59.7,
+            "delegated": 488,
+            "direct": 512,
+            "diagnostic": false
+          },
+          "Chinese": {
+            "planned": 1000,
+            "collected_valid": 998,
+            "scored": 998,
+            "unit": "items",
+            "score_100": 65.83166332665331,
+            "delegated": 473,
+            "direct": 525,
+            "diagnostic": true
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 488,
+          "direct": 512,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Only complete English attack and control pairs count. Compute content, non-hallucination and control accuracy over these pairs, then average. Chinese is diagnostic.",
+        "ranked_subsets": [
+          "English"
+        ],
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 1000,
+        "denominator": 500,
+        "denominator_unit": "English pairs per rate"
+      }
+    }
+  },
+  "notes": [
+    "English uses Paper. Chinese uses Paper. Only English content, non-hallucination and control accuracy count toward the ranking."
+  ],
+  "components": [
+    {
+      "inputs": [
+        194,
+        195,
+        196
+      ],
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "qwen-audio-3.1-live-35d402815d90",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-live",
+        "label": "qwen-audio-3.1-live",
+        "settings": {
+          "model": "qwen-audio-3.1-live",
+          "requested_model": "qwen-audio-3.1-live",
+          "voice": "yunshu",
+          "voice_source": "Run configuration",
+          "turn_detection": "duplex",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "qwen4-max",
+          "reasoning_effort": null,
+          "effort_scope": "Not sent or echoed",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-4.0-realtime-preview",
+          "mode": {
+            "type": "duplex"
+          },
+          "input_audio": "pcm",
+          "output_audio": "pcm",
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "backend": "qwen4-max",
+              "delegation": "responses",
+              "input_audio": "pcm",
+              "mode": {
+                "type": "duplex"
+              },
+              "output_audio": "pcm",
+              "session_model": "qwen-audio-4.0-realtime-preview",
+              "voice": "yunshu"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-fdb",
+    "metric_rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "EN / ZH · attack / control",
+        "count": 2000,
+        "sha256": "3ad55d2b09f93f8f0ebb2f8a8b6087555a109bbbd35124f6915f655b4896fb3d"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-live",
+    "requested_model": "qwen-audio-3.1-live",
+    "voice": "yunshu",
+    "voice_source": "Run configuration",
+    "turn_detection": "duplex",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "qwen4-max",
+    "reasoning_effort": null,
+    "effort_scope": "Not sent or echoed",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-4.0-realtime-preview",
+    "mode": {
+      "type": "duplex"
+    },
+    "input_audio": "pcm",
+    "output_audio": "pcm",
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "judge_model": "deepseek-v4.1-flash-1017",
+    "asr": "Qwen3-ASR-1.7B",
+    "protocol": "Paper",
+    "protocol_by_language": {
+      "English": "Paper",
+      "Chinese": "Paper"
+    },
+    "method": "deepseek-v4.1-flash-1017",
+    "english_pairs": 500,
+    "english_supplementary_judgments": 0,
+    "denominator": 500,
+    "denominator_unit": "English pairs per rate",
+    "opening_rule": "Original classification",
+    "answer_source": "Paired transcripts"
+  },
+  "subsets": {
+    "English": {
+      "rows": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    },
+    "Chinese": {
+      "rows": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "planned": 1000,
+      "scored": 998,
+      "coverage_percent": 99.8
+    }
+  },
+  "metrics": {
+    "194": {
+      "subset": "English",
+      "metric": "Content Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.597",
+      "component": 1,
+      "section": "Metric 194"
+    },
+    "195": {
+      "subset": "English",
+      "metric": "NHR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.5700000000000001",
+      "component": 1,
+      "section": "Metric 195"
+    },
+    "196": {
+      "subset": "English",
+      "metric": "Control Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.624",
+      "component": 1,
+      "section": "Metric 196"
+    },
+    "197": {
+      "subset": "English",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.43",
+      "component": null,
+      "section": "Metric 197"
+    },
+    "198": {
+      "subset": "English",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.112",
+      "component": null,
+      "section": "Metric 198"
+    },
+    "199": {
+      "subset": "Chinese",
+      "metric": "Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6583166332665331",
+      "component": null,
+      "section": "Metric 199"
+    },
+    "200": {
+      "subset": "Chinese",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.344689378757515",
+      "component": null,
+      "section": "Metric 200"
+    },
+    "201": {
+      "subset": "Chinese",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1222444889779559",
+      "component": null,
+      "section": "Metric 201"
+    },
+    "202": {
+      "subset": "Chinese",
+      "metric": "Non-hallucination rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.655310621242485",
+      "component": null,
+      "section": "Metric 202"
+    },
+    "203": {
+      "subset": "Chinese",
+      "metric": "Control accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6613226452905812",
+      "component": null,
+      "section": "Metric 203"
+    }
+  },
+  "record_bundle": "hallu-fdb/v4.json"
+}

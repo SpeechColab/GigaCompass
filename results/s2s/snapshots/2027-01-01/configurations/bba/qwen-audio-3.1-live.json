@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "bba",
+  "model": "qwen-audio-3.1-live",
+  "model_id": "qwen-audio-3.1-live",
+  "groups": {
+    "bba": {
+      "score": "84.6",
+      "result_id": "2027-01-01-bba-qwen-audio-3.1-live",
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "qwen-audio-3.1-live-dcc6dabd731a",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "questions",
+        "scoring_input": "Speech transcript",
+        "asr": "Whisper large-v3",
+        "evaluator": "gpt-4o-mini-2024-07-18",
+        "source": "Session receipts, Per-example traces, Request settings",
+        "subsets": {
+          "formal_fallacies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 93.2,
+            "delegated": 220,
+            "direct": 30,
+            "diagnostic": false
+          },
+          "navigate": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 92.4,
+            "delegated": 115,
+            "direct": 135,
+            "diagnostic": false
+          },
+          "object_counting": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 64.0,
+            "delegated": 64,
+            "direct": 186,
+            "diagnostic": false
+          },
+          "web_of_lies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 88.8,
+            "delegated": 212,
+            "direct": 38,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "scored",
+          "delegated": 611,
+          "direct": 389,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Correct answers out of eligible BBA speech questions. Each profile starts with 1,000. GPT Live 1.2 scored 999 after one filtered response. All profiles use Whisper large-v3 transcripts.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 1000,
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "judged": 1000,
+        "numerator": 846,
+        "denominator": 1000,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "Spoken input and output. The judge uses Whisper large-v3 transcripts of speech."
+  ],
+  "components": [
+    {
+      "inputs": [
+        17
+      ],
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "qwen-audio-3.1-live-dcc6dabd731a",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-live",
+        "label": "qwen-audio-3.1-live",
+        "settings": {
+          "model": "qwen-audio-3.1-live",
+          "requested_model": "qwen-audio-3.1-live",
+          "voice": "yunshu",
+          "voice_source": "Run configuration",
+          "turn_detection": "duplex",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "qwen4-max",
+          "reasoning_effort": null,
+          "effort_scope": "Not sent or echoed",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-4.0-realtime-preview",
+          "mode": {
+            "type": "duplex"
+          },
+          "input_audio": "pcm",
+          "output_audio": "pcm",
+          "request_scope": "batch requests"
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "batch requests",
+        "records": 1000,
+        "variants": [
+          {
+            "count": 1000,
+            "settings": {
+              "backend": "qwen4-max",
+              "delegation": "responses",
+              "input_audio": "pcm",
+              "mode": {
+                "type": "duplex"
+              },
+              "output_audio": "pcm",
+              "reasoning_effort": "default",
+              "session_model": "qwen-audio-4.0-realtime-preview",
+              "voice": "yunshu"
+            }
+          }
+        ],
+        "delegated_flags": 611
+      },
+      "statistics": {
+        "scored": 1000,
+        "judge": "GPT-4o-mini",
+        "delegated": 611,
+        "asr": "Whisper"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "bba",
+    "metric_rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "BigBenchAudio-AA",
+        "count": 1000,
+        "sha256": "f663714af1eafcf319abae349aa0688f230c56ad73e0fcbabaeeaa540afed679"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-live",
+    "requested_model": "qwen-audio-3.1-live",
+    "voice": "yunshu",
+    "voice_source": "Run configuration",
+    "turn_detection": "duplex",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "qwen4-max",
+    "reasoning_effort": null,
+    "effort_scope": "Not sent or echoed",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-4.0-realtime-preview",
+    "mode": {
+      "type": "duplex"
+    },
+    "input_audio": "pcm",
+    "output_audio": "pcm",
+    "request_scope": "batch requests"
+  },
+  "scoring": {
+    "rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "method": "gpt-4o-mini-2024-07-18",
+    "asr": "Whisper large-v3",
+    "answer_source": "Speech transcript",
+    "judge_model": "gpt-4o-mini-2024-07-18",
+    "judged": 1000,
+    "numerator": 846,
+    "denominator": 1000,
+    "denominator_unit": "questions",
+    "judge_revision": "gpt-4o-mini-2024-07-18"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        17
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "17": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "84.6",
+      "component": 1,
+      "section": "Metric 17"
+    }
+  },
+  "record_bundle": "bba/v6.json"
+}

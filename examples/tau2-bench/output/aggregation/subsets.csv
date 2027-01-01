@@ -1,0 +1,7 @@
+group,subset,planned,valid,coverage,metric,value
+domain,airline,1,1,1.0,audio_overall,
+domain,airline,1,1,1.0,groups.airline,1
+domain,retail,1,1,1.0,audio_overall,
+domain,retail,1,1,1.0,groups.retail,1
+domain,telecom,1,1,1.0,audio_overall,
+domain,telecom,1,1,1.0,groups.telecom,1

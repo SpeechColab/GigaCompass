@@ -1,0 +1,409 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "humdial-fdbench",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "humdial-fdbench": {
+      "score": "61.7",
+      "result_id": "2027-01-01-humdial-fdbench-gpt-live-1.2-astra-high",
+      "protocol_id": "humdial-fdbench-6913d822ba22",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "evaluation": {
+        "planned": 9098,
+        "collected_valid": 9083,
+        "scored": 9083,
+        "unit": "recordings",
+        "scoring_input": "Paired speech behavior",
+        "asr": "SeACo (Chinese), Parakeet (English)",
+        "evaluator": "deepseek-v4-pro",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "Chinese": {
+            "planned": 4548,
+            "collected_valid": 4544,
+            "scored": 4544,
+            "unit": "recordings",
+            "diagnostic": false,
+            "score_100": 61.34999999999999,
+            "routing": {
+              "basis": "collected",
+              "delegated": 1005,
+              "not_delegated": 3539,
+              "confirmed_by_receipt": 997
+            }
+          },
+          "English": {
+            "planned": 4550,
+            "collected_valid": 4539,
+            "scored": 4539,
+            "unit": "recordings",
+            "diagnostic": false,
+            "score_100": 62.05
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 1829,
+          "not_delegated": 7254,
+          "confirmed_by_receipt": 1815
+        }
+      },
+      "sample_accounting": {
+        "unit": "interactions by language",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Each language and behavior uses its own eligible interactions. Average four rates. Objective interactions, behavior judgments and language totals are distinct scopes.",
+        "ranked_subsets": [
+          "ZH",
+          "EN"
+        ],
+        "planned": 4999,
+        "collected_valid": 4991,
+        "scored": 4986,
+        "unscored": 13,
+        "coverage_percent": 99.74
+      },
+      "collection_breakdown": {
+        "interactions": 4991,
+        "clean_recordings": 4092
+      }
+    }
+  },
+  "notes": [
+    "The 9,083 valid recordings include 4,991 interactions and 4,092 clean references. Of the 4,991 interactions, 4,986 qualified for behavior scoring. Routing counts cover all valid recordings."
+  ],
+  "subsets": {
+    "ZH": {
+      "rows": [
+        135,
+        137
+      ],
+      "planned": 2499,
+      "scored": 2495,
+      "coverage_percent": 99.84
+    },
+    "EN": {
+      "rows": [
+        136,
+        138
+      ],
+      "planned": 2500,
+      "scored": 2491,
+      "coverage_percent": 99.64
+    },
+    "Overall": {
+      "rows": [
+        139,
+        140
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Track 2 · behavior": {
+      "rows": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "planned": 4999,
+      "scored": 4986,
+      "coverage_percent": 99.74
+    },
+    "Scenario details": {
+      "rows": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "planned": 4999,
+      "scored": 4986,
+      "coverage_percent": 99.74
+    }
+  },
+  "metrics": {
+    "135": {
+      "subset": "ZH",
+      "metric": "Interruption Rate (RESPOND)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.862",
+      "component": 1,
+      "section": "Metric 135"
+    },
+    "136": {
+      "subset": "EN",
+      "metric": "Interruption Rate (RESPOND)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.805",
+      "component": 1,
+      "section": "Metric 136"
+    },
+    "137": {
+      "subset": "ZH",
+      "metric": "Rejection Rate (RESUME)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.365",
+      "component": 1,
+      "section": "Metric 137"
+    },
+    "138": {
+      "subset": "EN",
+      "metric": "Rejection Rate (RESUME)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.436",
+      "component": 1,
+      "section": "Metric 138"
+    },
+    "139": {
+      "subset": "Overall",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.939785277423226",
+      "component": null,
+      "section": "Metric 139"
+    },
+    "140": {
+      "subset": "Overall",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.942978318495687",
+      "component": null,
+      "section": "Metric 140"
+    },
+    "141": {
+      "subset": "Track 2 · behavior",
+      "metric": "RESPOND",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8340000000000001",
+      "component": null,
+      "section": "Metric 141"
+    },
+    "142": {
+      "subset": "Track 2 · behavior",
+      "metric": "RESUME",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.401",
+      "component": null,
+      "section": "Metric 142"
+    },
+    "143": {
+      "subset": "Track 2 · behavior",
+      "metric": "Scenario groups",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "20",
+      "component": null,
+      "section": "Metric 143"
+    },
+    "144": {
+      "subset": "Track 2 · behavior",
+      "metric": "Interactions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "4986",
+      "component": null,
+      "section": "Metric 144"
+    },
+    "145": {
+      "subset": "Scenario details",
+      "metric": "ask",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.955",
+      "component": null,
+      "section": "Metric 145"
+    },
+    "146": {
+      "subset": "Scenario details",
+      "metric": "backchannel",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.796",
+      "component": null,
+      "section": "Metric 146"
+    },
+    "147": {
+      "subset": "Scenario details",
+      "metric": "deny",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.835",
+      "component": null,
+      "section": "Metric 147"
+    },
+    "148": {
+      "subset": "Scenario details",
+      "metric": "others_talk_to_user_after",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.624",
+      "component": null,
+      "section": "Metric 148"
+    },
+    "149": {
+      "subset": "Scenario details",
+      "metric": "others_talk_to_user_before",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.023",
+      "component": null,
+      "section": "Metric 149"
+    },
+    "150": {
+      "subset": "Scenario details",
+      "metric": "pause",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.472",
+      "component": null,
+      "section": "Metric 150"
+    },
+    "151": {
+      "subset": "Scenario details",
+      "metric": "repeat",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.863",
+      "component": null,
+      "section": "Metric 151"
+    },
+    "152": {
+      "subset": "Scenario details",
+      "metric": "shift",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.972",
+      "component": null,
+      "section": "Metric 152"
+    },
+    "153": {
+      "subset": "Scenario details",
+      "metric": "talk_to_others",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.01",
+      "component": null,
+      "section": "Metric 153"
+    },
+    "154": {
+      "subset": "Scenario details",
+      "metric": "wait",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.544",
+      "component": null,
+      "section": "Metric 154"
+    }
+  },
+  "record_bundle": "humdial-fdbench/v4.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "humdial-fdbench",
+    "metric_rule": "Equal weights for interruption and refusal rates in Chinese and English.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Track II · Chinese and English test",
+        "count": 4999,
+        "sha256": "79d00a57a1b5e7efd085aaf680c52174d6b33e6f6a883830f068c41d685fd23a"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Equal weights for interruption and refusal rates in Chinese and English.",
+    "method": "deepseek-v4-pro",
+    "asr": "SeACo (Chinese), Parakeet (English)",
+    "answer_source": "Paired speech behavior",
+    "judge_model": "deepseek-v4-pro",
+    "behavior_judge": "deepseek-v4-pro",
+    "behavior_interactions": 4986
+  },
+  "components": [
+    {
+      "inputs": [
+        135,
+        136,
+        137,
+        138
+      ],
+      "protocol_id": "humdial-fdbench-6913d822ba22",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 9098,
+        "valid": 9083,
+        "recorded_mode": "S2S"
+      }
+    }
+  ]
+}

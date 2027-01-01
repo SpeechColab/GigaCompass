@@ -1,0 +1,311 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "open-audio-bench",
+  "model": "moss-live-1.1-2026-12-03",
+  "model_id": "moss-live",
+  "groups": {
+    "open-audio-bench": {
+      "score": "81.57363184079603",
+      "result_id": "2027-01-01-open-audio-bench-moss-live",
+      "protocol_id": "open-audio-bench-52abdb2067f4",
+      "config_id": "moss-live-9099d3e6cc84",
+      "evaluation": {
+        "planned": 2502,
+        "collected_valid": 2501,
+        "scored": 2501,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-4o-2024-08-06",
+        "source": "Collection code",
+        "subsets": {
+          "Reasoning QA": {
+            "planned": 202,
+            "collected_valid": 201,
+            "scored": 201,
+            "unit": "questions",
+            "score_100": 81.09452736318408,
+            "delegated": 1,
+            "direct": 200,
+            "diagnostic": false
+          },
+          "Trivia QA": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "questions",
+            "score_100": 84.8,
+            "delegated": 0,
+            "direct": 1000,
+            "diagnostic": false
+          },
+          "Web Questions": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "questions",
+            "score_100": 76.4,
+            "delegated": 0,
+            "direct": 1000,
+            "diagnostic": false
+          },
+          "Llama Questions": {
+            "planned": 300,
+            "collected_valid": 300,
+            "scored": 300,
+            "unit": "questions",
+            "score_100": 84,
+            "delegated": 0,
+            "direct": 300,
+            "diagnostic": false
+          },
+          "AlpacaEval": {
+            "planned": 199,
+            "collected_valid": 199,
+            "scored": 199,
+            "unit": "questions",
+            "score_100": 67.1859296482412,
+            "delegated": 1,
+            "direct": 198,
+            "diagnostic": true
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 1,
+          "direct": 2500,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average the four QA subset accuracies equally. Use the valid questions of each subset. Keep AlpacaEval and the five-subset average outside the score.",
+        "ranked_subsets": [
+          "Four QA Subsets"
+        ],
+        "scored": 2501,
+        "planned": 2502,
+        "unscored": 1,
+        "coverage_percent": 99.96,
+        "collected_valid": 2501
+      }
+    }
+  },
+  "notes": [
+    "Three items were collected again in eager mode. One Reasoning QA item was excluded. The four equally weighted QA subsets cover 2,501 of 2,502 prompts. AlpacaEval (199/199) is diagnostic only."
+  ],
+  "components": [
+    {
+      "inputs": [
+        10
+      ],
+      "protocol_id": "open-audio-bench-52abdb2067f4",
+      "config_id": "moss-live-9099d3e6cc84",
+      "configuration": {
+        "model_id": "moss-live",
+        "label": "moss-live-1.1-2026-12-03",
+        "settings": {
+          "model": "moss-live",
+          "requested_model": "1.1-2026-12-03",
+          "voice": null,
+          "voice_source": "Not specified or echoed",
+          "turn_detection": "Not specified or echoed",
+          "response_mode": "S2S",
+          "delegation": "Server-managed (3 eager samples)",
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Managed by service, not echoed",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 2502,
+        "valid": 2501,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "open-audio-bench",
+    "metric_rule": "OAB4 composite across four QA subsets.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Reasoning QA",
+        "count": 202,
+        "sha256": "6e685a2605948a964411283261c2c7180067e40eb6d503d3ef5bef03fa02cb5a"
+      },
+      {
+        "subset": "Trivia QA",
+        "count": 1000,
+        "sha256": "632be63fd16c9308faa9ed06341a2cc88ff271b1534beab3529e5045edb50586"
+      },
+      {
+        "subset": "Web Questions",
+        "count": 1000,
+        "sha256": "62886f70560cb6ebb189f8a80d29b70c433768618a66871bc9c9a39094a0d1a7"
+      },
+      {
+        "subset": "Llama Questions",
+        "count": 300,
+        "sha256": "24e79d62c9cad306cdd8ab9797749b1125456a3186b64c5aa62c9f7f9c81a4a9"
+      }
+    ]
+  },
+  "inference": {
+    "model": "moss-live",
+    "requested_model": "1.1-2026-12-03",
+    "voice": null,
+    "voice_source": "Not specified or echoed",
+    "turn_detection": "Not specified or echoed",
+    "response_mode": "S2S",
+    "delegation": "Server-managed (3 eager samples)",
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Managed by service, not echoed",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "OAB4 composite across four QA subsets.",
+    "judge_model": "gpt-4o-2024-08-06",
+    "asr": "No external ASR",
+    "method": "gpt-4o-2024-08-06",
+    "answer_source": "Native text"
+  },
+  "subsets": {
+    "Four QA Subsets": {
+      "rows": [
+        10
+      ],
+      "planned": 2502,
+      "scored": 2501,
+      "coverage_percent": 99.96
+    },
+    "Reasoning QA": {
+      "rows": [
+        11
+      ],
+      "planned": 202,
+      "scored": 201,
+      "coverage_percent": 99.5
+    },
+    "Trivia QA": {
+      "rows": [
+        12
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    },
+    "Web Questions": {
+      "rows": [
+        13
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    },
+    "Llama Questions": {
+      "rows": [
+        14
+      ],
+      "planned": 300,
+      "scored": 300,
+      "coverage_percent": 100.0
+    },
+    "AlpacaEval": {
+      "rows": [
+        15
+      ],
+      "planned": 199,
+      "scored": 199,
+      "coverage_percent": 100.0
+    },
+    "Five Subsets": {
+      "rows": [
+        16
+      ],
+      "planned": 2701,
+      "scored": 2700,
+      "coverage_percent": 99.96
+    }
+  },
+  "metrics": {
+    "10": {
+      "subset": "Four QA Subsets",
+      "metric": "OAB4",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "81.57363184079603",
+      "component": 1,
+      "section": "Metric 10"
+    },
+    "11": {
+      "subset": "Reasoning QA",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "81.09452736318408",
+      "component": null,
+      "section": "Metric 11"
+    },
+    "12": {
+      "subset": "Trivia QA",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "84.8",
+      "component": null,
+      "section": "Metric 12"
+    },
+    "13": {
+      "subset": "Web Questions",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "76.4",
+      "component": null,
+      "section": "Metric 13"
+    },
+    "14": {
+      "subset": "Llama Questions",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "84",
+      "component": null,
+      "section": "Metric 14"
+    },
+    "15": {
+      "subset": "AlpacaEval",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "67.1859296482412",
+      "component": null,
+      "section": "Metric 15"
+    },
+    "16": {
+      "subset": "Five Subsets",
+      "metric": "Reported Average",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "78.69609140228506",
+      "component": null,
+      "section": "Metric 16"
+    }
+  },
+  "record_bundle": "open-audio-bench/v5.json"
+}

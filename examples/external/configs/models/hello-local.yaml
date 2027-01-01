@@ -1,0 +1,5 @@
+{
+  "id": "hello-local", "revision": "1", "model": "fixed-response",
+  "provider": "offline", "provider_version": "1",
+  "capabilities": {"text_input": true, "text_output": true}
+}

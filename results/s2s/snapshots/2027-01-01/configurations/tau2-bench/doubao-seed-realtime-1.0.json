@@ -1,0 +1,283 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau2-bench",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "tau2-bench": {
+      "score": "35.77777777777777",
+      "result_id": "2027-01-01-tau2-bench-doubao-seed-realtime-1.0",
+      "protocol_id": "tau2-bench-e53deeef550f",
+      "config_id": "doubao-seed-realtime-1.0-418524485257",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 450,
+        "scored": 450,
+        "unit": "calls",
+        "scoring_input": "Trajectory and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native task reward",
+        "source": "Recorded session results",
+        "subsets": {
+          "Airline": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 38.67,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 8.0,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 60.67,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "task attempts",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the reported audio success rate. When trial counts are available, average domain-by-trial rates equally. A planned trial is distinct from a transport retry.",
+        "ranked_subsets": [
+          "Audio Overall"
+        ],
+        "collected_valid": 450,
+        "scored": 450,
+        "planned": 450,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "zh_female_vv_jupiter_bigtts (script default)",
+    "turn_detection": "Full duplex (VAD not sent)",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "Audio Overall": {
+      "rows": [
+        46
+      ],
+      "scored": 450,
+      "planned": 450,
+      "coverage_percent": 100.0
+    },
+    "Audio / Airline": {
+      "rows": [
+        47
+      ],
+      "scored": 150,
+      "planned": 150,
+      "coverage_percent": 100.0
+    },
+    "Audio / Retail": {
+      "rows": [
+        48
+      ],
+      "scored": 150,
+      "planned": 150,
+      "coverage_percent": 100.0
+    },
+    "Audio / Telecom": {
+      "rows": [
+        49
+      ],
+      "scored": 150,
+      "planned": 150,
+      "coverage_percent": 100.0
+    },
+    "τ-Voice 2.0 · 3 domains × 3 trials": {
+      "rows": [
+        50
+      ],
+      "scored": 450,
+      "planned": 450,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "46": {
+      "subset": "Audio Overall",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "35.77777777777777",
+      "component": 1,
+      "section": "Metric 46"
+    },
+    "47": {
+      "subset": "Audio / Airline",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "38.66666666666666",
+      "component": null,
+      "section": "Metric 47"
+    },
+    "48": {
+      "subset": "Audio / Retail",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "8",
+      "component": null,
+      "section": "Metric 48"
+    },
+    "49": {
+      "subset": "Audio / Telecom",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "60.66666666666667",
+      "component": null,
+      "section": "Metric 49"
+    },
+    "50": {
+      "subset": "τ-Voice 2.0 · 3 domains × 3 trials",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "161",
+      "component": null,
+      "section": "Metric 50"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        46
+      ],
+      "protocol_id": "tau2-bench-e53deeef550f",
+      "config_id": "doubao-seed-realtime-1.0-418524485257",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "zh_female_vv_jupiter_bigtts (script default)",
+          "turn_detection": "Full duplex (VAD not sent)",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 450,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau2-bench",
+    "metric_rule": "Audio overall task success rate.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "scoring": {
+    "rule": "Audio overall task success rate.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Native task reward",
+    "trials": 3,
+    "trial_counts": [
+      {
+        "domain": "airline",
+        "trial": 0,
+        "passed": 21,
+        "scored": 50
+      },
+      {
+        "domain": "airline",
+        "trial": 1,
+        "passed": 18,
+        "scored": 50
+      },
+      {
+        "domain": "airline",
+        "trial": 2,
+        "passed": 19,
+        "scored": 50
+      },
+      {
+        "domain": "retail",
+        "trial": 0,
+        "passed": 4,
+        "scored": 50
+      },
+      {
+        "domain": "retail",
+        "trial": 1,
+        "passed": 4,
+        "scored": 50
+      },
+      {
+        "domain": "retail",
+        "trial": 2,
+        "passed": 4,
+        "scored": 50
+      },
+      {
+        "domain": "telecom",
+        "trial": 0,
+        "passed": 33,
+        "scored": 50
+      },
+      {
+        "domain": "telecom",
+        "trial": 1,
+        "passed": 28,
+        "scored": 50
+      },
+      {
+        "domain": "telecom",
+        "trial": 2,
+        "passed": 30,
+        "scored": 50
+      }
+    ],
+    "answer_source": "Trajectory and environment state"
+  },
+  "record_bundle": "tau2-bench/v5.json"
+}

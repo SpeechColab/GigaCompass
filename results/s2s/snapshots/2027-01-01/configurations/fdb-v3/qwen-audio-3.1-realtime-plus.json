@@ -1,0 +1,417 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v3",
+  "model": "qwen-audio-3.1-realtime-plus",
+  "model_id": "qwen-audio-3.1-realtime-plus",
+  "groups": {
+    "fdb-v3": {
+      "score": "67",
+      "result_id": "2027-01-01-fdb-v3-qwen-audio-3.1-realtime-plus",
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "qwen-audio-3.1-realtime-plus-4566cfa377ca",
+      "evaluation": {
+        "planned": 100,
+        "collected_valid": 100,
+        "scored": 100,
+        "unit": "questions",
+        "scoring_input": "Native tool events",
+        "asr": "No ASR for ranking. Parakeet for diagnostics",
+        "evaluator": "gpt-4o-2024-11-20",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "E-commerce": {
+            "planned": 29,
+            "collected_valid": 29,
+            "scored": 29,
+            "unit": "questions",
+            "score_100": 72.41379310344827,
+            "diagnostic": false
+          },
+          "Finance": {
+            "planned": 25,
+            "collected_valid": 25,
+            "scored": 25,
+            "unit": "questions",
+            "score_100": 96.0,
+            "diagnostic": false
+          },
+          "Housing": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 30.76923076923077,
+            "diagnostic": false
+          },
+          "Travel": {
+            "planned": 20,
+            "collected_valid": 20,
+            "scored": 20,
+            "unit": "questions",
+            "score_100": 70.0,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Pass@1 uses first-attempt tool success over eligible recordings. Count wrong or missing calls on valid turns as failures. Quality, timing and latency are diagnostics.",
+        "ranked_subsets": [
+          "Tool Use"
+        ],
+        "collected_valid": 100,
+        "scored": 100,
+        "planned": 100,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [],
+  "inference": {
+    "model": "qwen-audio-3.1-realtime-plus",
+    "requested_model": "qwen-audio-3.1-realtime-plus",
+    "voice": "longanqian_v3.1",
+    "voice_source": "Run configuration",
+    "turn_detection": "smart_turn_v2",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-3.1-realtime-plus",
+    "mode": "Direct realtime",
+    "input_audio": "16 kHz PCM",
+    "output_audio": "24 kHz PCM"
+  },
+  "subsets": {
+    "Tool Use": {
+      "rows": [
+        61,
+        62,
+        63
+      ],
+      "scored": 100,
+      "planned": 100,
+      "coverage_percent": 100.0
+    },
+    "Response Quality": {
+      "rows": [
+        64
+      ],
+      "scored": null,
+      "planned": null,
+      "coverage_percent": null
+    },
+    "Turn-Taking Dynamics": {
+      "rows": [
+        65,
+        66,
+        67
+      ],
+      "scored": null,
+      "planned": null,
+      "coverage_percent": null
+    },
+    "Full duplex overall": {
+      "rows": [
+        68
+      ],
+      "scored": null,
+      "planned": null,
+      "coverage_percent": null
+    },
+    "Tool use": {
+      "rows": [
+        69,
+        70
+      ],
+      "scored": 100,
+      "planned": 100,
+      "coverage_percent": 100.0
+    },
+    "E-commerce": {
+      "rows": [
+        71
+      ],
+      "scored": 29,
+      "planned": 29,
+      "coverage_percent": 100.0
+    },
+    "Finance": {
+      "rows": [
+        72
+      ],
+      "scored": 25,
+      "planned": 25,
+      "coverage_percent": 100.0
+    },
+    "Housing": {
+      "rows": [
+        73
+      ],
+      "scored": 26,
+      "planned": 26,
+      "coverage_percent": 100.0
+    },
+    "Travel": {
+      "rows": [
+        74
+      ],
+      "scored": 20,
+      "planned": 20,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "61": {
+      "subset": "Tool Use",
+      "metric": "Tool-Use Success Rate (Pass@1)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.67",
+      "component": 1,
+      "section": "Metric 61"
+    },
+    "62": {
+      "subset": "Tool Use",
+      "metric": "Tool Selection F1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.96234",
+      "component": null,
+      "section": "Metric 62"
+    },
+    "63": {
+      "subset": "Tool Use",
+      "metric": "Argument Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.60166",
+      "component": null,
+      "section": "Metric 63"
+    },
+    "64": {
+      "subset": "Response Quality",
+      "metric": "Post-Tool Response Quality",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.73",
+      "component": null,
+      "section": "Metric 64"
+    },
+    "65": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Filler Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "27.36842105263158",
+      "component": null,
+      "section": "Metric 65"
+    },
+    "66": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Interruption Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "5",
+      "component": null,
+      "section": "Metric 66"
+    },
+    "67": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Turn-Taking Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "100",
+      "component": null,
+      "section": "Metric 67"
+    },
+    "68": {
+      "subset": "Full duplex overall",
+      "metric": "Completion latency (s)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "4.696421052631579",
+      "component": null,
+      "section": "Metric 68"
+    },
+    "69": {
+      "subset": "Tool use",
+      "metric": "Strict pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.54",
+      "component": null,
+      "section": "Metric 69"
+    },
+    "70": {
+      "subset": "Tool use",
+      "metric": "Exact argument precision",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.60166",
+      "component": null,
+      "section": "Metric 70"
+    },
+    "71": {
+      "subset": "E-commerce",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.7241379310344828",
+      "component": null,
+      "section": "Metric 71"
+    },
+    "72": {
+      "subset": "Finance",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.96",
+      "component": null,
+      "section": "Metric 72"
+    },
+    "73": {
+      "subset": "Housing",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3076923076923077",
+      "component": null,
+      "section": "Metric 73"
+    },
+    "74": {
+      "subset": "Travel",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.7",
+      "component": null,
+      "section": "Metric 74"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        61
+      ],
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "qwen-audio-3.1-realtime-plus-4566cfa377ca",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-realtime-plus",
+        "label": "qwen-audio-3.1-realtime-plus",
+        "settings": {
+          "model": "qwen-audio-3.1-realtime-plus",
+          "requested_model": "qwen-audio-3.1-realtime-plus",
+          "voice": "longanqian_v3.1",
+          "voice_source": "Run configuration",
+          "turn_detection": "smart_turn_v2",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-3.1-realtime-plus",
+          "mode": "Direct realtime",
+          "input_audio": "16 kHz PCM",
+          "output_audio": "24 kHz PCM"
+        }
+      },
+      "collection": {
+        "planned": 100,
+        "valid": 100,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v3",
+    "metric_rule": "Tool call Pass@1 × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "scoring": {
+    "rule": "Tool call Pass@1 × 100.",
+    "judge_model": "gpt-4o-2024-11-20",
+    "asr": "No ASR for ranking. Parakeet for diagnostics",
+    "method": "gpt-4o-2024-11-20",
+    "semantic_passes": 67,
+    "strict_passes": 54,
+    "answer_source": "Native tool events"
+  },
+  "observations": {
+    "64": {
+      "count": 100,
+      "unit": "responses",
+      "method": "Scored responses from the recorded tool trajectories."
+    },
+    "65": {
+      "count": 95,
+      "unit": "eligible recordings",
+      "method": "Measured on the eligible turn-taking events for this metric."
+    },
+    "66": {
+      "count": 100,
+      "unit": "eligible recordings",
+      "method": "Measured on the eligible turn-taking events for this metric."
+    },
+    "67": {
+      "count": 100,
+      "unit": "recordings",
+      "method": "Response rate across all recordings, including missing responses."
+    },
+    "68": {
+      "count": 95,
+      "unit": "eligible recordings",
+      "method": "Measured on the eligible turn-taking events for this metric."
+    },
+    "70": {
+      "count": 100,
+      "unit": "tool traces",
+      "method": "Exact argument matching."
+    },
+    "71": {
+      "count": 29,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    },
+    "72": {
+      "count": 25,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    },
+    "73": {
+      "count": 26,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    },
+    "74": {
+      "count": 20,
+      "unit": "domain cases",
+      "method": "Semantic Pass@1 within this domain."
+    }
+  },
+  "record_bundle": "fdb-v3/v5.json"
+}

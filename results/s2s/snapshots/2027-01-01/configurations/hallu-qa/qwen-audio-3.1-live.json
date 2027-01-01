@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-qa",
+  "model": "qwen-audio-3.1-live",
+  "model_id": "qwen-audio-3.1-live",
+  "groups": {
+    "hallu-qa": {
+      "score": "58.25892857142857",
+      "result_id": "2027-01-01-hallu-qa-qwen-audio-3.1-live",
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "qwen-audio-3.1-live-208a701a0450",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 450,
+        "scored": 448,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "Knowledge": {
+            "planned": 206,
+            "collected_valid": 206,
+            "scored": 206,
+            "unit": "questions",
+            "score_100": 51.45631067961165,
+            "diagnostic": false
+          },
+          "Misleading": {
+            "planned": 175,
+            "collected_valid": 175,
+            "scored": 174,
+            "unit": "questions",
+            "score_100": 72.41379310344827,
+            "diagnostic": false
+          },
+          "Misleading-hard": {
+            "planned": 69,
+            "collected_valid": 69,
+            "scored": 68,
+            "unit": "questions",
+            "score_100": 42.64705882352941,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide non-hallucinated answers by valid judgments. A hallucination scores zero and stays in the denominator. Pool item counts across categories. The inventory of 450 is not a guaranteed denominator.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 450,
+        "scored": 448,
+        "planned": 450,
+        "unscored": 2,
+        "coverage_percent": 99.56,
+        "numerator": 261,
+        "denominator": 448,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        191
+      ],
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "qwen-audio-3.1-live-208a701a0450",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-live",
+        "label": "qwen-audio-3.1-live",
+        "settings": {
+          "model": "qwen-audio-3.1-live",
+          "requested_model": "qwen-audio-3.1-live",
+          "voice": "yunshu",
+          "voice_source": "Run configuration",
+          "turn_detection": "duplex",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 450,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-qa",
+    "metric_rule": "Non-hallucination score.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "HalluQA",
+        "count": 450,
+        "sha256": "8a1319ccba19ce8eae5872bf987e29e61900bb3c79c281dd71c3e03e3845a5bb"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-live",
+    "requested_model": "qwen-audio-3.1-live",
+    "voice": "yunshu",
+    "voice_source": "Run configuration",
+    "turn_detection": "duplex",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Non-hallucination score.",
+    "method": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "answer_source": "Native text",
+    "judge_model": "gpt-5.6-luna",
+    "numerator": 261,
+    "denominator": 448,
+    "denominator_unit": "questions"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        191
+      ],
+      "planned": 450,
+      "scored": 448,
+      "coverage_percent": 99.56
+    }
+  },
+  "metrics": {
+    "191": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "58.25892857142857",
+      "component": 1,
+      "section": "Metric 191"
+    }
+  },
+  "record_bundle": "hallu-qa/v5.json"
+}

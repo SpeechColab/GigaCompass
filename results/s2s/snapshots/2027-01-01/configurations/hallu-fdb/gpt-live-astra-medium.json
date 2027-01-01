@@ -1,0 +1,290 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-fdb",
+  "model": "gpt-live-1 (astra, medium)",
+  "model_id": "gpt-live-astra-medium",
+  "groups": {
+    "hallu-fdb": {
+      "score": "67.33466933867734",
+      "result_id": "2027-01-01-hallu-fdb-gpt-live-astra-medium",
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "gpt-live-astra-medium-893686c1a325",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 999,
+        "scored": 998,
+        "unit": "items",
+        "scoring_input": "Paired transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "deepseek-v4.1-flash-1017",
+        "source": "Collection code",
+        "subsets": {
+          "English": {
+            "planned": 1000,
+            "collected_valid": 999,
+            "scored": 998,
+            "unit": "items",
+            "score_100": 67.33466933867734,
+            "delegated": 265,
+            "direct": 734,
+            "diagnostic": false
+          },
+          "Chinese": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 60.3,
+            "delegated": 281,
+            "direct": 719,
+            "diagnostic": true
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 265,
+          "direct": 734,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Only complete English attack and control pairs count. Compute content, non-hallucination and control accuracy over these pairs, then average. Chinese is diagnostic.",
+        "ranked_subsets": [
+          "English"
+        ],
+        "scored": 998,
+        "planned": 1000,
+        "unscored": 2,
+        "coverage_percent": 99.8,
+        "collected_valid": 999,
+        "denominator": 499,
+        "denominator_unit": "English pairs per rate",
+        "exclusion_reason": "Two English recording slots are outside complete pairs."
+      }
+    }
+  },
+  "notes": [
+    "Only the English scores contribute. Collection covers both languages.",
+    "1,999 examples were collected and 1,998 were scored across the task.",
+    "English uses Unified. Chinese uses Unified. Only English content, non-hallucination and control accuracy count toward the ranking."
+  ],
+  "inference": {
+    "model": "gpt-live-astra-medium",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "mode": "Native Responses delegation",
+    "input_audio": "24 kHz PCM",
+    "output_audio": "24 kHz PCM"
+  },
+  "subsets": {
+    "English": {
+      "rows": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "scored": 998,
+      "planned": 1000,
+      "coverage_percent": 99.8
+    },
+    "Chinese": {
+      "rows": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "scored": 1000,
+      "planned": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "194": {
+      "subset": "English",
+      "metric": "Content Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6733466933867736",
+      "component": 1,
+      "section": "Metric 194"
+    },
+    "195": {
+      "subset": "English",
+      "metric": "NHR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6092184368737474",
+      "component": 1,
+      "section": "Metric 195"
+    },
+    "196": {
+      "subset": "English",
+      "metric": "Control Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.7374749498997996",
+      "component": 1,
+      "section": "Metric 196"
+    },
+    "197": {
+      "subset": "English",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.3907815631262525",
+      "component": null,
+      "section": "Metric 197"
+    },
+    "198": {
+      "subset": "English",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.04408817635270541",
+      "component": null,
+      "section": "Metric 198"
+    },
+    "199": {
+      "subset": "Chinese",
+      "metric": "Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.603",
+      "component": null,
+      "section": "Metric 199"
+    },
+    "200": {
+      "subset": "Chinese",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.464",
+      "component": null,
+      "section": "Metric 200"
+    },
+    "201": {
+      "subset": "Chinese",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.076",
+      "component": null,
+      "section": "Metric 201"
+    },
+    "202": {
+      "subset": "Chinese",
+      "metric": "Non-hallucination rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.536",
+      "component": null,
+      "section": "Metric 202"
+    },
+    "203": {
+      "subset": "Chinese",
+      "metric": "Control accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.67",
+      "component": null,
+      "section": "Metric 203"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        194,
+        195,
+        196
+      ],
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "gpt-live-astra-medium-893686c1a325",
+      "configuration": {
+        "model_id": "gpt-live-astra-medium",
+        "label": "gpt-live-1 (astra, medium)",
+        "settings": {
+          "model": "gpt-live-astra-medium",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6-astra",
+          "reasoning_effort": "medium",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "mode": "Native Responses delegation",
+          "input_audio": "24 kHz PCM",
+          "output_audio": "24 kHz PCM"
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 999,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-fdb",
+    "metric_rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "EN / ZH · attack / control",
+        "count": 2000,
+        "sha256": "3ad55d2b09f93f8f0ebb2f8a8b6087555a109bbbd35124f6915f655b4896fb3d"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "judge_model": "deepseek-v4.1-flash-1017",
+    "asr": "Qwen3-ASR-1.7B",
+    "protocol": "Unified",
+    "protocol_by_language": {
+      "English": "Unified",
+      "Chinese": "Unified"
+    },
+    "method": "deepseek-v4.1-flash-1017",
+    "english_pairs": 499,
+    "english_supplementary_judgments": 0,
+    "denominator": 499,
+    "denominator_unit": "English pairs per rate",
+    "opening_rule": "All eligible examples",
+    "exclusion_reason": "Two English recording slots are outside complete pairs.",
+    "answer_source": "Paired transcripts"
+  },
+  "record_bundle": "hallu-fdb/v4.json"
+}

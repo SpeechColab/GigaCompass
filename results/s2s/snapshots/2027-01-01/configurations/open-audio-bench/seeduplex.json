@@ -1,0 +1,345 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "open-audio-bench",
+  "model": "seeduplex-1.2.6.1",
+  "model_id": "seeduplex",
+  "groups": {
+    "open-audio-bench": {
+      "score": "86.5016501650165",
+      "result_id": "2027-01-01-open-audio-bench-seeduplex",
+      "protocol_id": "open-audio-bench-52abdb2067f4",
+      "config_id": "seeduplex-fe2dd4f8be05",
+      "evaluation": {
+        "planned": 2502,
+        "collected_valid": 2502,
+        "scored": 2502,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-4o-2024-08-06 (Reasoning QA), gpt-4o-mini (remaining QA)",
+        "source": "Per-example traces, Collection code, Request settings",
+        "subsets": {
+          "Reasoning QA": {
+            "planned": 202,
+            "collected_valid": 202,
+            "scored": 202,
+            "unit": "questions",
+            "score_100": 82.67326732673267,
+            "diagnostic": false,
+            "overrides": {
+              "evaluator": "gpt-4o-2024-08-06"
+            }
+          },
+          "Trivia QA": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "questions",
+            "score_100": 91.7,
+            "diagnostic": false,
+            "overrides": {
+              "evaluator": "gpt-4o-mini"
+            }
+          },
+          "Web Questions": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "questions",
+            "score_100": 82.3,
+            "diagnostic": false,
+            "overrides": {
+              "evaluator": "gpt-4o-mini"
+            }
+          },
+          "Llama Questions": {
+            "planned": 300,
+            "collected_valid": 300,
+            "scored": 300,
+            "unit": "questions",
+            "score_100": 89.33333333333333,
+            "diagnostic": false,
+            "overrides": {
+              "evaluator": "gpt-4o-mini"
+            }
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average the four QA subset accuracies equally. Use the valid questions of each subset. Keep AlpacaEval and the five-subset average outside the score.",
+        "ranked_subsets": [
+          "Four QA Subsets"
+        ],
+        "scored": 2502,
+        "planned": 2502,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 2502
+      }
+    }
+  },
+  "notes": [
+    "AlpacaEval is scored separately on prediction text. Its five-subset mean does not affect OAB4."
+  ],
+  "components": [
+    {
+      "inputs": [
+        10
+      ],
+      "protocol_id": "open-audio-bench-52abdb2067f4",
+      "config_id": "seeduplex-fe2dd4f8be05",
+      "configuration": {
+        "model_id": "seeduplex",
+        "label": "seeduplex-1.2.6.1",
+        "settings": {
+          "model": "seeduplex",
+          "requested_model": "1.2.6.1",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server default, explicit final commit",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 2502,
+        "valid": 2502,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "open-audio-bench",
+    "metric_rule": "OAB4 composite across four QA subsets.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Reasoning QA",
+        "count": 202,
+        "sha256": "6e685a2605948a964411283261c2c7180067e40eb6d503d3ef5bef03fa02cb5a"
+      },
+      {
+        "subset": "Trivia QA",
+        "count": 1000,
+        "sha256": "632be63fd16c9308faa9ed06341a2cc88ff271b1534beab3529e5045edb50586"
+      },
+      {
+        "subset": "Web Questions",
+        "count": 1000,
+        "sha256": "62886f70560cb6ebb189f8a80d29b70c433768618a66871bc9c9a39094a0d1a7"
+      },
+      {
+        "subset": "Llama Questions",
+        "count": 300,
+        "sha256": "24e79d62c9cad306cdd8ab9797749b1125456a3186b64c5aa62c9f7f9c81a4a9"
+      }
+    ]
+  },
+  "inference": {
+    "model": "seeduplex",
+    "requested_model": "1.2.6.1",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server default, explicit final commit",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "OAB4 composite across four QA subsets.",
+    "method": "gpt-4o-2024-08-06 (Reasoning QA), gpt-4o-mini (remaining QA)",
+    "asr": "No external ASR",
+    "answer_source": "Native text",
+    "judge_model": "gpt-4o-2024-08-06 (Reasoning QA), gpt-4o-mini (remaining QA)"
+  },
+  "subsets": {
+    "Four QA Subsets": {
+      "rows": [
+        10
+      ],
+      "planned": 2502,
+      "scored": 2502,
+      "coverage_percent": 100.0
+    },
+    "Reasoning QA": {
+      "rows": [
+        11
+      ],
+      "planned": 202,
+      "scored": 202,
+      "coverage_percent": 100.0
+    },
+    "Trivia QA": {
+      "rows": [
+        12
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    },
+    "Web Questions": {
+      "rows": [
+        13
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    },
+    "Llama Questions": {
+      "rows": [
+        14
+      ],
+      "planned": 300,
+      "scored": 300,
+      "coverage_percent": 100.0
+    },
+    "AlpacaEval": {
+      "rows": [
+        15
+      ],
+      "planned": 199,
+      "scored": 199,
+      "coverage_percent": 100.0
+    },
+    "Five Subsets": {
+      "rows": [
+        16
+      ],
+      "planned": 2701,
+      "scored": 2701,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "10": {
+      "subset": "Four QA Subsets",
+      "metric": "OAB4",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "86.5016501650165",
+      "component": 1,
+      "section": "Metric 10"
+    },
+    "11": {
+      "subset": "Reasoning QA",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "82.67326732673267",
+      "component": null,
+      "section": "Metric 11"
+    },
+    "12": {
+      "subset": "Trivia QA",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "91.7",
+      "component": null,
+      "section": "Metric 12"
+    },
+    "13": {
+      "subset": "Web Questions",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "82.3",
+      "component": null,
+      "section": "Metric 13"
+    },
+    "14": {
+      "subset": "Llama Questions",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "89.33333333333333",
+      "component": null,
+      "section": "Metric 14"
+    },
+    "15": {
+      "subset": "AlpacaEval",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "84.67336683417085",
+      "component": null,
+      "section": "Metric 15"
+    },
+    "16": {
+      "subset": "Five Subsets",
+      "metric": "Reported Average",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "86.13599349884737",
+      "component": null,
+      "section": "Metric 16"
+    }
+  },
+  "record_bundle": "open-audio-bench/v5.json",
+  "observations": {
+    "15": {
+      "count": 199,
+      "unit": "answers",
+      "method": "Mean AlpacaEval judgment on a 0–100 scale. Content-filtered answers excluded.",
+      "numerator_or_sum": 16850.0,
+      "operation": "mean",
+      "inference": {
+        "model": "seeduplex",
+        "requested_model": "1.2.6.1",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "Run configuration",
+        "turn_detection": "Server default, explicit final commit",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified"
+      },
+      "scoring_input": "Native prediction text",
+      "evaluator": "gpt-4o-2024-08-06",
+      "source": "Supplementary AlpacaEval"
+    },
+    "16": {
+      "count": 5,
+      "unit": "subsets",
+      "method": "Equal mean of the four unrounded QA percentages and the supplementary AlpacaEval score.",
+      "numerator_or_sum": 430.67996749423685,
+      "operation": "mean",
+      "inference": {
+        "model": "seeduplex",
+        "requested_model": "1.2.6.1",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "Run configuration",
+        "turn_detection": "Server default, explicit final commit",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified"
+      },
+      "scoring_input": "Five subset scores",
+      "evaluator": "Arithmetic mean",
+      "source": "Supplementary AlpacaEval"
+    }
+  }
+}

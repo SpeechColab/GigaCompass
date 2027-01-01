@@ -1,0 +1,6 @@
+group,subset,planned,valid,coverage,metric,value
+selection,all,1,1,1.0,counts.follow_up.correct,1
+selection,all,1,1,1.0,counts.follow_up.total,1
+selection,all,1,1,1.0,groups.all,1
+selection,all,1,1,1.0,mean,1
+selection,all,1,1,1.0,ratios.follow_up,1.0

@@ -1,0 +1,273 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "duplex-ledger",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "duplex-ledger": {
+      "score": "31.56359393232205",
+      "result_id": "2027-01-01-duplex-ledger-doubao-seed-realtime-1.0",
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "doubao-seed-realtime-1.0-725759add1f4",
+      "evaluation": {
+        "planned": 857,
+        "collected_valid": 857,
+        "scored": 857,
+        "unit": "sessions",
+        "scoring_input": "ASR transcripts",
+        "asr": "Whisper small",
+        "evaluator": "exact-first-v1",
+        "source": "Collection code, Request settings",
+        "subsets": {}
+      },
+      "sample_accounting": {
+        "unit": "sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide correct latest values by latest-value questions in the final window. Session coverage and original-window diagnostics have separate counts.",
+        "ranked_subsets": [
+          "Scored scope"
+        ],
+        "collected_valid": 857,
+        "scored": 857,
+        "planned": 857,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "numerator": 541,
+        "denominator": 1714,
+        "denominator_unit": "latest-value questions"
+      }
+    }
+  },
+  "notes": [
+    "The original window is diagnostic. In the final window a matching native transcript can replace an empty Whisper transcript for a valid recording."
+  ],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server turn detection, VAD not sent",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "input_audio": "16 kHz PCM16",
+    "output_audio": "24 kHz PCM16",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "Scored scope": {
+      "rows": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "scored": 857,
+      "planned": 857,
+      "coverage_percent": 100.0
+    },
+    "Original window and rule (reference)": {
+      "rows": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "scored": 857,
+      "planned": null,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "37": {
+      "subset": "Scored scope",
+      "metric": "Latest Value Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.3156359393232205",
+      "component": 1,
+      "section": "Metric 37"
+    },
+    "38": {
+      "subset": "Scored scope",
+      "metric": "Response Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9998055231427461",
+      "component": null,
+      "section": "Metric 38"
+    },
+    "39": {
+      "subset": "Scored scope",
+      "metric": "Distractor Rejection Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9941656942823804",
+      "component": null,
+      "section": "Metric 39"
+    },
+    "40": {
+      "subset": "Scored scope",
+      "metric": "Summary Fact Coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1407364190328018",
+      "component": null,
+      "section": "Metric 40"
+    },
+    "41": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3150525087514586",
+      "component": null,
+      "section": "Metric 41"
+    },
+    "42": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Answer rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9998055231427461",
+      "component": null,
+      "section": "Metric 42"
+    },
+    "43": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Memory questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "5142",
+      "component": null,
+      "section": "Metric 43"
+    },
+    "44": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1714",
+      "component": null,
+      "section": "Metric 44"
+    },
+    "45": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Scored sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "857",
+      "component": null,
+      "section": "Metric 45"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        37
+      ],
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "doubao-seed-realtime-1.0-725759add1f4",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server turn detection, VAD not sent",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "input_audio": "16 kHz PCM16",
+          "output_audio": "24 kHz PCM16",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 857,
+        "valid": 857,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "duplex-ledger",
+    "metric_rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "v3.0.0 · all（dev + test）",
+        "count": 1094,
+        "sha256": "1eec5df8923eb28778dd268668321eb9d73133b9550c5db5af50dd80d33d33b9"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "judge_model": null,
+    "asr": "Whisper small",
+    "method": "exact-first-v1",
+    "asr_settings": {
+      "version": "20250625",
+      "language": "manifest",
+      "temperature": 0,
+      "beam_size": 5,
+      "best_of": 5
+    },
+    "questions": 1714,
+    "latest_value_correct": 541,
+    "numerator": 541,
+    "denominator": 1714,
+    "denominator_unit": "latest-value questions",
+    "answer_source": "ASR transcripts"
+  },
+  "observations": {
+    "42": {
+      "count": 857,
+      "unit": "original-window sessions",
+      "method": "Reference window only. The ranked score uses the final window."
+    },
+    "43": {
+      "count": 857,
+      "unit": "original-window sessions",
+      "method": "Reference window only. The ranked score uses the final window."
+    },
+    "44": {
+      "count": 857,
+      "unit": "original-window sessions",
+      "method": "Reference window only. The ranked score uses the final window."
+    },
+    "45": {
+      "count": 857,
+      "unit": "original-window sessions",
+      "method": "Reference window only. The ranked score uses the final window."
+    }
+  },
+  "record_bundle": "duplex-ledger/v5.json"
+}

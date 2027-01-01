@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau2-bench",
+  "model": "seeduplex-1.2.6.1",
+  "model_id": "seeduplex",
+  "groups": {
+    "tau2-bench": {
+      "score": "42.67",
+      "result_id": "2027-01-01-tau2-bench-seeduplex",
+      "protocol_id": "tau2-bench-e53deeef550f",
+      "config_id": "seeduplex-ad9d537a2764",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 450,
+        "scored": 450,
+        "unit": "calls",
+        "scoring_input": "Tool traces and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native reward (user simulation checked separately)",
+        "source": "Per-example traces, Collection code, Run settings and protocol",
+        "subsets": {
+          "Airline": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 47.33,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 12.0,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 150,
+            "collected_valid": 150,
+            "scored": 150,
+            "unit": "calls",
+            "score_100": 68.67,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "task attempts",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the reported audio success rate. When trial counts are available, average domain-by-trial rates equally. A planned trial is distinct from a transport retry.",
+        "ranked_subsets": [
+          "Audio Overall"
+        ],
+        "collected_valid": 450,
+        "scored": 450,
+        "planned": 450,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "numerator": 192,
+        "denominator": 450,
+        "denominator_unit": "task attempts"
+      }
+    }
+  },
+  "notes": [
+    "The recorded summary gives 192/450. The ranked input uses 2 decimal places."
+  ],
+  "components": [
+    {
+      "inputs": [
+        46
+      ],
+      "protocol_id": "tau2-bench-e53deeef550f",
+      "config_id": "seeduplex-ad9d537a2764",
+      "configuration": {
+        "model_id": "seeduplex",
+        "label": "seeduplex-1.2.6.1",
+        "settings": {
+          "model": "seeduplex",
+          "requested_model": "SeedDuplex 1.2.6.1",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "zh_female_vv_jupiter_bigtts (adapter default, no per-call echo)",
+          "turn_detection": "Full duplex (VAD not sent)",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Adapter does not expose effort",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 450,
+        "recorded_mode": "S2S with tools"
+      },
+      "statistics": {
+        "summary": "3 domains · 71 + 18 + 103 successes in 450 trials"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau2-bench",
+    "metric_rule": "Audio overall task success rate.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "inference": {
+    "model": "seeduplex",
+    "requested_model": "SeedDuplex 1.2.6.1",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "zh_female_vv_jupiter_bigtts (adapter default, no per-call echo)",
+    "turn_detection": "Full duplex (VAD not sent)",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Adapter does not expose effort",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Audio overall task success rate.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Native reward (user simulation checked separately)",
+    "numerator": 192,
+    "denominator": 450,
+    "denominator_unit": "task attempts",
+    "reported_decimals": 2,
+    "answer_source": "Tool traces and environment state"
+  },
+  "subsets": {
+    "Audio Overall": {
+      "rows": [
+        46
+      ],
+      "planned": 450,
+      "scored": 450,
+      "coverage_percent": 100.0
+    },
+    "Audio / Airline": {
+      "rows": [
+        47
+      ],
+      "planned": 150,
+      "scored": 150,
+      "coverage_percent": 100.0
+    },
+    "Audio / Retail": {
+      "rows": [
+        48
+      ],
+      "planned": 150,
+      "scored": 150,
+      "coverage_percent": 100.0
+    },
+    "Audio / Telecom": {
+      "rows": [
+        49
+      ],
+      "planned": 150,
+      "scored": 150,
+      "coverage_percent": 100.0
+    },
+    "τ-Voice 2.0 · 3 domains × 3 trials": {
+      "rows": [
+        50
+      ],
+      "planned": 450,
+      "scored": 450,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "46": {
+      "subset": "Audio Overall",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "42.67",
+      "component": 1,
+      "section": "Metric 46"
+    },
+    "47": {
+      "subset": "Audio / Airline",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "47.33",
+      "component": null,
+      "section": "Metric 47"
+    },
+    "48": {
+      "subset": "Audio / Retail",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "12",
+      "component": null,
+      "section": "Metric 48"
+    },
+    "49": {
+      "subset": "Audio / Telecom",
+      "metric": "Task Success Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "68.67",
+      "component": null,
+      "section": "Metric 49"
+    },
+    "50": {
+      "subset": "τ-Voice 2.0 · 3 domains × 3 trials",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "192",
+      "component": null,
+      "section": "Metric 50"
+    }
+  },
+  "record_bundle": "tau2-bench/v5.json",
+  "observations": {
+    "50": {
+      "count": 450,
+      "unit": "attempts",
+      "method": "Count of successful audio attempts across three domains and three trials. User simulation checks are separate.",
+      "numerator_or_sum": 192.0,
+      "operation": "count",
+      "inference": {
+        "model": "seeduplex",
+        "requested_model": "SeedDuplex 1.2.6.1",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "zh_female_vv_jupiter_bigtts (adapter default, no per-call echo)",
+        "turn_detection": "Full duplex (VAD not sent)",
+        "response_mode": "S2S with tools",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Adapter does not expose effort"
+      },
+      "scoring_input": "Tool traces and environment state",
+      "evaluator": "Native reward",
+      "source": "Audio task rewards"
+    }
+  }
+}

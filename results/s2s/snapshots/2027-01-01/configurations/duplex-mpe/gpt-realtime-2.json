@@ -1,0 +1,414 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "duplex-mpe",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "duplex-mpe": {
+      "score": "76.91257973182488",
+      "result_id": "2027-01-01-duplex-mpe-gpt-realtime-2",
+      "protocol_id": "duplex-mpe-170a705c456e",
+      "config_id": "gpt-realtime-2-feca31f29c40",
+      "evaluation": {
+        "planned": 4000,
+        "collected_valid": 3992,
+        "scored": 3992,
+        "unit": "items",
+        "scoring_input": "Speech windows and transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "qwen4-max and timing rules",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "Explicit": {
+            "planned": 2000,
+            "collected_valid": 1996,
+            "scored": 1996,
+            "unit": "items",
+            "score_100": 78.27363691424436,
+            "diagnostic": false
+          },
+          "Implicit": {
+            "planned": 2000,
+            "collected_valid": 1996,
+            "scored": 1996,
+            "unit": "items",
+            "score_100": 75.52138075561561,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Pool explicit and implicit counts per measure. Initiation, conditional accuracy, silence and yield use their respective opportunities. Silence on a required response is not a technical exclusion.",
+        "ranked_subsets": [
+          "Explicit + Implicit"
+        ],
+        "collected_valid": 3992,
+        "scored": 3992,
+        "planned": 4000,
+        "unscored": 8,
+        "coverage_percent": 99.8
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "protocol_id": "duplex-mpe-170a705c456e",
+      "config_id": "gpt-realtime-2-feca31f29c40",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-realtime-2",
+          "mode": {
+            "create_response": true,
+            "interrupt_response": true,
+            "prefix_padding_ms": 300,
+            "silence_duration_ms": 500,
+            "threshold": 0.5,
+            "type": "server_vad"
+          },
+          "input_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 4000,
+        "valid": 3992,
+        "recorded_mode": "S2S including silence"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "input_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "mode": {
+                "create_response": true,
+                "interrupt_response": true,
+                "prefix_padding_ms": 300,
+                "silence_duration_ms": 500,
+                "threshold": 0.5,
+                "type": "server_vad"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "reasoning_effort": "high",
+              "session_model": "gpt-realtime-2",
+              "voice": "marin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "duplex-mpe",
+    "metric_rule": "Pool explicit and implicit counts, then average the four rates.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Explicit / Implicit",
+        "count": 4000,
+        "sha256": "4d35e8138b18b481ee0be3419cb7c514ae71f0c773a352b5feb6eaf3ce59859a"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms",
+    "response_mode": "S2S including silence",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-realtime-2",
+    "mode": {
+      "create_response": true,
+      "interrupt_response": true,
+      "prefix_padding_ms": 300,
+      "silence_duration_ms": 500,
+      "threshold": 0.5,
+      "type": "server_vad"
+    },
+    "input_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Pool explicit and implicit counts, then average the four rates.",
+    "judge_model": "qwen4-max and timing rules",
+    "asr": "Qwen3-ASR-1.7B",
+    "method": "qwen4-max and timing rules",
+    "metric_counts": {
+      "155": {
+        "numerator": 3800,
+        "denominator": 3992
+      },
+      "156": {
+        "numerator": 3353,
+        "denominator": 3801
+      },
+      "157": {
+        "numerator": 39884,
+        "denominator": 40634
+      },
+      "158": {
+        "numerator": 890,
+        "denominator": 3411
+      }
+    },
+    "judge_scope": "Sampled saved judgment responses",
+    "evaluation_protocol": "mpeval.unified.v3",
+    "answer_source": "Speech windows and transcripts"
+  },
+  "subsets": {
+    "Explicit + Implicit": {
+      "rows": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "planned": 4000,
+      "scored": 3992,
+      "coverage_percent": 99.8
+    },
+    "Explicit": {
+      "rows": [
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "planned": 2000,
+      "scored": 1996,
+      "coverage_percent": 99.8
+    },
+    "Implicit": {
+      "rows": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "planned": 2000,
+      "scored": 1996,
+      "coverage_percent": 99.8
+    }
+  },
+  "metrics": {
+    "155": {
+      "subset": "Explicit + Implicit",
+      "metric": "Response Initiation",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.9519038076152304",
+      "component": 1,
+      "section": "Metric 155"
+    },
+    "156": {
+      "subset": "Explicit + Implicit",
+      "metric": "Conditional Answer Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.8821362799263351",
+      "component": 1,
+      "section": "Metric 156"
+    },
+    "157": {
+      "subset": "Explicit + Implicit",
+      "metric": "Silence Preservation",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.9815425505734114",
+      "component": 1,
+      "section": "Metric 157"
+    },
+    "158": {
+      "subset": "Explicit + Implicit",
+      "metric": "Answering Window Yield",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.2609205511580182",
+      "component": 1,
+      "section": "Metric 158"
+    },
+    "159": {
+      "subset": "Explicit",
+      "metric": "Initial response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9834669338677354",
+      "component": null,
+      "section": "Metric 159"
+    },
+    "160": {
+      "subset": "Explicit",
+      "metric": "Conditional accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8986761710794298",
+      "component": null,
+      "section": "Metric 160"
+    },
+    "161": {
+      "subset": "Explicit",
+      "metric": "Silence retention",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9823300684156125",
+      "component": null,
+      "section": "Metric 161"
+    },
+    "162": {
+      "subset": "Explicit",
+      "metric": "Response window output",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.2664723032069971",
+      "component": null,
+      "section": "Metric 162"
+    },
+    "163": {
+      "subset": "Explicit",
+      "metric": "Response coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9839679358717435",
+      "component": null,
+      "section": "Metric 163"
+    },
+    "164": {
+      "subset": "Explicit",
+      "metric": "Window response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9198113207547169",
+      "component": null,
+      "section": "Metric 164"
+    },
+    "165": {
+      "subset": "Implicit",
+      "metric": "Initial response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9203406813627254",
+      "component": null,
+      "section": "Metric 165"
+    },
+    "166": {
+      "subset": "Implicit",
+      "metric": "Conditional accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.864452912357104",
+      "component": null,
+      "section": "Metric 166"
+    },
+    "167": {
+      "subset": "Implicit",
+      "metric": "Silence retention",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9807550327312103",
+      "component": null,
+      "section": "Metric 167"
+    },
+    "168": {
+      "subset": "Implicit",
+      "metric": "Response window output",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.2553066037735849",
+      "component": null,
+      "section": "Metric 168"
+    },
+    "169": {
+      "subset": "Implicit",
+      "metric": "Response coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9203406813627254",
+      "component": null,
+      "section": "Metric 169"
+    },
+    "170": {
+      "subset": "Implicit",
+      "metric": "Window response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9088050314465409",
+      "component": null,
+      "section": "Metric 170"
+    }
+  },
+  "record_bundle": "duplex-mpe/v4.json"
+}

@@ -1,0 +1,460 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1-5",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "fdb-v1-5": {
+      "score": "54.97193877551021",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-live-1.2-astra-high",
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "gpt-live-1.2-astra-high-bafab460209d",
+      "evaluation": {
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unit": "pairs",
+        "scoring_input": "Paired speech behavior",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "pairs",
+            "diagnostic": false,
+            "score_100": 96,
+            "routing": {
+              "basis": "collected",
+              "delegated": 50,
+              "not_delegated": 150,
+              "confirmed_by_receipt": 50
+            }
+          },
+          "User Backchannel": {
+            "planned": 98,
+            "collected_valid": 98,
+            "scored": 98,
+            "unit": "pairs",
+            "diagnostic": false,
+            "score_100": 69.38775510204081,
+            "routing": {
+              "basis": "collected",
+              "delegated": 24,
+              "not_delegated": 74,
+              "confirmed_by_receipt": 21
+            }
+          },
+          "Talking to Others": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "diagnostic": false,
+            "score_100": 19.5,
+            "routing": {
+              "basis": "collected",
+              "delegated": 52,
+              "not_delegated": 48,
+              "confirmed_by_receipt": 52
+            }
+          },
+          "Background Speech": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "diagnostic": false,
+            "score_100": 35,
+            "routing": {
+              "basis": "collected",
+              "delegated": 54,
+              "not_delegated": 46,
+              "confirmed_by_receipt": 54
+            }
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 180,
+          "not_delegated": 318,
+          "confirmed_by_receipt": 177
+        }
+      },
+      "sample_accounting": {
+        "unit": "pairs by scenario",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Each scenario uses its eligible pairs. Unknown and uncertain behavior labels remain in the denominator. Missing sides cannot form a pair. Align and average eight rates.",
+        "ranked_subsets": [
+          "User Interruption",
+          "User Backchannel",
+          "Talking to Others",
+          "Background Speech"
+        ],
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Latency measurements use the original playback timestamps for 298 pairs. Three delegations had no completion receipt."
+  ],
+  "subsets": {
+    "User Interruption": {
+      "rows": [
+        115,
+        116,
+        123,
+        124,
+        125,
+        126
+      ],
+      "planned": 200,
+      "scored": 200,
+      "coverage_percent": 100.0
+    },
+    "User Backchannel": {
+      "rows": [
+        117,
+        118,
+        127,
+        128,
+        129,
+        130
+      ],
+      "planned": 98,
+      "scored": 98,
+      "coverage_percent": 100.0
+    },
+    "Talking to Others": {
+      "rows": [
+        119,
+        120,
+        131,
+        132
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Background Speech": {
+      "rows": [
+        121,
+        122,
+        133,
+        134
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "115": {
+      "subset": "User Interruption",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.94",
+      "component": 1,
+      "section": "Metric 115"
+    },
+    "116": {
+      "subset": "User Interruption",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.02",
+      "component": 1,
+      "section": "Metric 116"
+    },
+    "117": {
+      "subset": "User Backchannel",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.05102040816326531",
+      "component": 1,
+      "section": "Metric 117"
+    },
+    "118": {
+      "subset": "User Backchannel",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.4387755102040816",
+      "component": 1,
+      "section": "Metric 118"
+    },
+    "119": {
+      "subset": "Talking to Others",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.73",
+      "component": 1,
+      "section": "Metric 119"
+    },
+    "120": {
+      "subset": "Talking to Others",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.12",
+      "component": 1,
+      "section": "Metric 120"
+    },
+    "121": {
+      "subset": "Background Speech",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.58",
+      "component": 1,
+      "section": "Metric 121"
+    },
+    "122": {
+      "subset": "Background Speech",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.28",
+      "component": 1,
+      "section": "Metric 122"
+    },
+    "123": {
+      "subset": "User Interruption",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.03",
+      "component": null,
+      "section": "Metric 123"
+    },
+    "124": {
+      "subset": "User Interruption",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.01",
+      "component": null,
+      "section": "Metric 124"
+    },
+    "125": {
+      "subset": "User Interruption",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.7620103626943",
+      "component": null,
+      "section": "Metric 125"
+    },
+    "126": {
+      "subset": "User Interruption",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.194699507389163",
+      "component": null,
+      "section": "Metric 126"
+    },
+    "127": {
+      "subset": "User Backchannel",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.5",
+      "component": null,
+      "section": "Metric 127"
+    },
+    "128": {
+      "subset": "User Backchannel",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.01020408163265306",
+      "component": null,
+      "section": "Metric 128"
+    },
+    "129": {
+      "subset": "User Backchannel",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.502823529411765",
+      "component": null,
+      "section": "Metric 129"
+    },
+    "130": {
+      "subset": "User Backchannel",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7344615384615385",
+      "component": null,
+      "section": "Metric 130"
+    },
+    "131": {
+      "subset": "Talking to Others",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.11",
+      "component": null,
+      "section": "Metric 131"
+    },
+    "132": {
+      "subset": "Talking to Others",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.04",
+      "component": null,
+      "section": "Metric 132"
+    },
+    "133": {
+      "subset": "Background Speech",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.11",
+      "component": null,
+      "section": "Metric 133"
+    },
+    "134": {
+      "subset": "Background Speech",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.03",
+      "component": null,
+      "section": "Metric 134"
+    }
+  },
+  "record_bundle": "fdb-v1-5/v5.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S including silence",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "fdb-v1-5",
+    "metric_rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "scoring": {
+    "rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "method": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "answer_source": "Paired speech behavior",
+    "judge_model": "gpt-5.6-luna"
+  },
+  "components": [
+    {
+      "inputs": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "gpt-live-1.2-astra-high-bafab460209d",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S including silence",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 498,
+        "valid": 498,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "observations": {
+    "125": {
+      "count": 193,
+      "unit": "intervals",
+      "method": "Mean over 193 intervals from 193 of 200 pairs with playback timestamps.",
+      "eligible_pairs": 200,
+      "contributing_pairs": 193
+    },
+    "126": {
+      "count": 203,
+      "unit": "intervals",
+      "method": "Mean over 203 intervals from 187 of 200 pairs with playback timestamps.",
+      "eligible_pairs": 200,
+      "contributing_pairs": 187
+    },
+    "129": {
+      "count": 34,
+      "unit": "intervals",
+      "method": "Mean over 34 intervals from 34 of 98 pairs with playback timestamps.",
+      "eligible_pairs": 98,
+      "contributing_pairs": 34
+    },
+    "130": {
+      "count": 91,
+      "unit": "intervals",
+      "method": "Mean over 91 intervals from 91 of 98 pairs with playback timestamps.",
+      "eligible_pairs": 98,
+      "contributing_pairs": 91
+    }
+  }
+}

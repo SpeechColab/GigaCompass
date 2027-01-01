@@ -1,0 +1,22 @@
+{
+  "id": "greeting",
+  "task": "text",
+  "version": "1",
+  "name": "Offline text fixture",
+  "input": "text",
+  "output": "text",
+  "runner": "exact-text",
+  "protocol": "greeting-v1",
+  "required": [
+    "text_input",
+    "text_output"
+  ],
+  "metric": {
+    "id": "accuracy",
+    "direction": "higher"
+  },
+  "example": true,
+  "fixture": {
+    "data": "text.jsonl"
+  }
+}

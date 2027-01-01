@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "duplex-ledger",
+  "model": "gpt-live-1 (sol, low)",
+  "model_id": "gpt-live-1",
+  "groups": {
+    "duplex-ledger": {
+      "score": "37.85377358490566",
+      "result_id": "2027-01-01-duplex-ledger-gpt-live-1",
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "gpt-live-1-4d9ab1b57761",
+      "evaluation": {
+        "planned": 857,
+        "collected_valid": 849,
+        "scored": 848,
+        "unit": "sessions",
+        "scoring_input": "ASR transcripts",
+        "asr": "Whisper small",
+        "evaluator": "exact-first-v1",
+        "source": "Per-example traces, Collection code, Run settings and protocol",
+        "subsets": {},
+        "routing": {
+          "basis": "collected",
+          "delegated": 384,
+          "direct": 465,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide correct latest values by latest-value questions in the final window. Session coverage and original-window diagnostics have separate counts.",
+        "ranked_subsets": [
+          "Scored scope"
+        ],
+        "collected_valid": 849,
+        "scored": 848,
+        "planned": 857,
+        "unscored": 9,
+        "coverage_percent": 98.95,
+        "numerator": 642,
+        "denominator": 1696,
+        "denominator_unit": "latest-value questions"
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        37
+      ],
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "gpt-live-1-4d9ab1b57761",
+      "configuration": {
+        "model_id": "gpt-live-1",
+        "label": "gpt-live-1 (sol, low)",
+        "settings": {
+          "model": "gpt-live-1",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.1-sol",
+          "reasoning_effort": "low",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "input_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 857,
+        "valid": 849,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "backend": "gpt-6.1-sol",
+              "delegation": "responses",
+              "input_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "reasoning_effort": "low",
+              "session_model": "gpt-live-1",
+              "voice": "marin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "duplex-ledger",
+    "metric_rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "v3.0.0 · all（dev + test）",
+        "count": 1094,
+        "sha256": "1eec5df8923eb28778dd268668321eb9d73133b9550c5db5af50dd80d33d33b9"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-live-1",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "input_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "judge_model": null,
+    "asr": "Whisper small",
+    "latest_value_correct": 642,
+    "questions": 1696,
+    "sessions_scored": 848,
+    "method": "exact-first-v1",
+    "metric_version": "duplexledger-offline-metric-1.0+exact-first-v1",
+    "numerator": 642,
+    "denominator": 1696,
+    "denominator_unit": "latest-value questions",
+    "answer_source": "ASR transcripts"
+  },
+  "subsets": {
+    "Scored scope": {
+      "rows": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "planned": 857,
+      "scored": 848,
+      "coverage_percent": 98.95
+    },
+    "Original window and rule (reference)": {
+      "rows": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "planned": 857,
+      "scored": 782,
+      "coverage_percent": 91.25
+    }
+  },
+  "metrics": {
+    "37": {
+      "subset": "Scored scope",
+      "metric": "Latest Value Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.3785377358490566",
+      "component": 1,
+      "section": "Metric 37"
+    },
+    "38": {
+      "subset": "Scored scope",
+      "metric": "Response Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9832940251572327",
+      "component": null,
+      "section": "Metric 38"
+    },
+    "39": {
+      "subset": "Scored scope",
+      "metric": "Distractor Rejection Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6438679245283019",
+      "component": null,
+      "section": "Metric 39"
+    },
+    "40": {
+      "subset": "Scored scope",
+      "metric": "Summary Fact Coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1268704140461216",
+      "component": null,
+      "section": "Metric 40"
+    },
+    "41": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3631713554987212",
+      "component": null,
+      "section": "Metric 41"
+    },
+    "42": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Answer rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9833759590792839",
+      "component": null,
+      "section": "Metric 42"
+    },
+    "43": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Memory questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "4692",
+      "component": null,
+      "section": "Metric 43"
+    },
+    "44": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1564",
+      "component": null,
+      "section": "Metric 44"
+    },
+    "45": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Scored sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "782",
+      "component": null,
+      "section": "Metric 45"
+    }
+  },
+  "record_bundle": "duplex-ledger/v5.json"
+}

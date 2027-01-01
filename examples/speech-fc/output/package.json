@@ -1,0 +1,89 @@
+{
+  "adjustments": {},
+  "benchmark": "speech-fc",
+  "cases": [
+    {
+      "distinct": 1,
+      "group": "6752b4073c2992f9a0f9c7f0c3badf2bbb69eecd50c9ac9673f8c4a314755f67",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "667f330b6a3650ab7e2863bd0e7d83d216ea98b102e93e1b1ee6913488f34c9c",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "distinct": 0,
+      "group": "6752b4073c2992f9a0f9c7f0c3badf2bbb69eecd50c9ac9673f8c4a314755f67",
+      "id": "847c3e06e1c3eed83eef34d2cec910a270a7cf19485c09e25797353e5a82d0d3",
+      "input_sha256": "6e39238cb1371d9ccff71e23635af383fe881f75047230f5d727045f66dbacff",
+      "status": "valid",
+      "value": 0
+    }
+  ],
+  "configuration": "db75319df8017e955f10e66ebcb765c11ffda699bd8943856c87d70e09f7fa5d",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 2,
+    "valid": 2
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "speech-fc": 50.0
+  },
+  "groups_complete": true,
+  "manifest_sha256": "c65558687c210a0dbc8d127ba64bcddd3c3a7d4c21663814fca4f39344df485b",
+  "metrics": {
+    "counts": {},
+    "distinct_accuracy": 0.5,
+    "groups": {
+      "6752b4073c2992f9a0f9c7f0c3badf2bbb69eecd50c9ac9673f8c4a314755f67": 0.5
+    },
+    "mean": 0.5,
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "29abf4934d4f458cabf5d87930a0b51a0eb45401cb0818a052595c12bf4701ab",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 2,
+    "dataset_sha256": "c65558687c210a0dbc8d127ba64bcddd3c3a7d4c21663814fca4f39344df485b",
+    "delegate": false,
+    "execution": "wav-session-v1",
+    "execution_mode": "simulate",
+    "judge": "local-rules",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "81a7881ccad2e1f55a1eb2a36390f6ae574abbfe692305290b3f4f250dca0508",
+    "scorer": "speech-fc-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "cabeee4e4ed5767e9237de540250687cda49095b76a414a2f9e26d11e538b055"
+}

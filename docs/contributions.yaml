@@ -1,0 +1,31 @@
+# Optional template for repositories accepting only additive extensions under tasks/ and configs/.
+# The installed pages.yml workflow handles result-only PRs separately.
+name: Check contribution data
+on:
+  pull_request:
+    paths:
+      - 'tasks/**'
+      - 'configs/**'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: proposal
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Inspect merged tree without importing the proposal
+        working-directory: trusted
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          MERGE: ${{ github.sha }}
+        run: python3 -B -m gigacompass.contributions --repo ../proposal "$BASE" "$MERGE"

@@ -1,0 +1,272 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "duplex-ledger",
+  "model": "qwen-audio-3.1-realtime-plus",
+  "model_id": "qwen-audio-3.1-realtime-plus",
+  "groups": {
+    "duplex-ledger": {
+      "score": "29.57992998833139",
+      "result_id": "2027-01-01-duplex-ledger-qwen-audio-3.1-realtime-plus",
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "qwen-audio-3.1-realtime-plus-2519e2b5bc37",
+      "evaluation": {
+        "planned": 857,
+        "collected_valid": 857,
+        "scored": 857,
+        "unit": "sessions",
+        "scoring_input": "ASR transcripts",
+        "asr": "Whisper small",
+        "evaluator": "exact-first-v1",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {}
+      },
+      "sample_accounting": {
+        "unit": "sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide correct latest values by latest-value questions in the final window. Session coverage and original-window diagnostics have separate counts.",
+        "ranked_subsets": [
+          "Scored scope"
+        ],
+        "collected_valid": 857,
+        "scored": 857,
+        "planned": 857,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "numerator": 507,
+        "denominator": 1714,
+        "denominator_unit": "latest-value questions"
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        37
+      ],
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "qwen-audio-3.1-realtime-plus-2519e2b5bc37",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-realtime-plus",
+        "label": "qwen-audio-3.1-realtime-plus",
+        "settings": {
+          "model": "qwen-audio-3.1-realtime-plus",
+          "requested_model": "qwen-audio-3.1-realtime-plus",
+          "voice": "longanqian_v3.1",
+          "voice_source": "Run configuration",
+          "turn_detection": "smart_turn_v2 (3000 ms acknowledged)",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-3.1-realtime-plus",
+          "mode": {
+            "silence_duration_ms": 3000,
+            "threshold": 0.5,
+            "type": "smart_turn_v2"
+          },
+          "input_audio": "pcm",
+          "output_audio": "pcm",
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 857,
+        "valid": 857,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "input_audio": "pcm",
+              "mode": {
+                "silence_duration_ms": 3000,
+                "threshold": 0.5,
+                "type": "smart_turn_v2"
+              },
+              "output_audio": "pcm",
+              "session_model": "qwen-audio-3.1-realtime-plus",
+              "voice": "longanqian_v3.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "duplex-ledger",
+    "metric_rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "v3.0.0 · all（dev + test）",
+        "count": 1094,
+        "sha256": "1eec5df8923eb28778dd268668321eb9d73133b9550c5db5af50dd80d33d33b9"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-realtime-plus",
+    "requested_model": "qwen-audio-3.1-realtime-plus",
+    "voice": "longanqian_v3.1",
+    "voice_source": "Run configuration",
+    "turn_detection": "smart_turn_v2 (3000 ms acknowledged)",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-3.1-realtime-plus",
+    "mode": {
+      "silence_duration_ms": 3000,
+      "threshold": 0.5,
+      "type": "smart_turn_v2"
+    },
+    "input_audio": "pcm",
+    "output_audio": "pcm",
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "judge_model": null,
+    "asr": "Whisper small",
+    "latest_value_correct": 507,
+    "questions": 1714,
+    "sessions_scored": 857,
+    "method": "exact-first-v1",
+    "metric_version": "duplexledger-offline-metric-1.0+exact-first-v1",
+    "numerator": 507,
+    "denominator": 1714,
+    "denominator_unit": "latest-value questions",
+    "answer_source": "ASR transcripts"
+  },
+  "subsets": {
+    "Scored scope": {
+      "rows": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "planned": 857,
+      "scored": 857,
+      "coverage_percent": 100.0
+    },
+    "Original window and rule (reference)": {
+      "rows": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "planned": 857,
+      "scored": 857,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "37": {
+      "subset": "Scored scope",
+      "metric": "Latest Value Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.2957992998833139",
+      "component": 1,
+      "section": "Metric 37"
+    },
+    "38": {
+      "subset": "Scored scope",
+      "metric": "Response Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9877479579929989",
+      "component": null,
+      "section": "Metric 38"
+    },
+    "39": {
+      "subset": "Scored scope",
+      "metric": "Distractor Rejection Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9929988331388565",
+      "component": null,
+      "section": "Metric 39"
+    },
+    "40": {
+      "subset": "Scored scope",
+      "metric": "Summary Fact Coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1475917282510048",
+      "component": null,
+      "section": "Metric 40"
+    },
+    "41": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.2952158693115519",
+      "component": null,
+      "section": "Metric 41"
+    },
+    "42": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Answer rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9877479579929989",
+      "component": null,
+      "section": "Metric 42"
+    },
+    "43": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Memory questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "5142",
+      "component": null,
+      "section": "Metric 43"
+    },
+    "44": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1714",
+      "component": null,
+      "section": "Metric 44"
+    },
+    "45": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Scored sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "857",
+      "component": null,
+      "section": "Metric 45"
+    }
+  },
+  "record_bundle": "duplex-ledger/v5.json"
+}

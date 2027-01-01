@@ -1,0 +1,518 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1-5",
+  "model": "gpt-live-1 (astra, medium)",
+  "model_id": "gpt-live-astra-medium",
+  "groups": {
+    "fdb-v1-5": {
+      "score": "60.18750000000001",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-live-astra-medium",
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "gpt-live-astra-medium-7de12e0e01e2",
+      "evaluation": {
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unit": "pairs",
+        "scoring_input": "Paired speech behavior",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Request settings",
+        "subsets": {
+          "User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "pairs",
+            "score_100": 94.25,
+            "delegated": 58,
+            "direct": 142,
+            "diagnostic": false
+          },
+          "User Backchannel": {
+            "planned": 98,
+            "collected_valid": 98,
+            "scored": 98,
+            "unit": "pairs",
+            "score_100": 75.0,
+            "delegated": 15,
+            "direct": 83,
+            "diagnostic": false
+          },
+          "Talking to Others": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "score_100": 39.0,
+            "delegated": 60,
+            "direct": 40,
+            "diagnostic": false
+          },
+          "Background Speech": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "score_100": 32.5,
+            "delegated": 58,
+            "direct": 42,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 191,
+          "direct": 307,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "pairs by scenario",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Each scenario uses its eligible pairs. Unknown and uncertain behavior labels remain in the denominator. Missing sides cannot form a pair. Align and average eight rates.",
+        "ranked_subsets": [
+          "User Interruption",
+          "User Backchannel",
+          "Talking to Others",
+          "Background Speech"
+        ],
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Coverage counts paired examples."
+  ],
+  "inference": {
+    "model": "gpt-live-astra-medium",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S including silence",
+    "delegation": "Responses",
+    "backend": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "mode": "Native Responses delegation",
+    "input_audio": "24 kHz PCM",
+    "output_audio": "24 kHz PCM"
+  },
+  "subsets": {
+    "User Interruption": {
+      "rows": [
+        115,
+        116,
+        123,
+        124,
+        125,
+        126
+      ],
+      "scored": 200,
+      "planned": 200,
+      "coverage_percent": 100.0
+    },
+    "User Backchannel": {
+      "rows": [
+        117,
+        118,
+        127,
+        128,
+        129,
+        130
+      ],
+      "scored": 98,
+      "planned": 98,
+      "coverage_percent": 100.0
+    },
+    "Talking to Others": {
+      "rows": [
+        119,
+        120,
+        131,
+        132
+      ],
+      "scored": 100,
+      "planned": 100,
+      "coverage_percent": 100.0
+    },
+    "Background Speech": {
+      "rows": [
+        121,
+        122,
+        133,
+        134
+      ],
+      "scored": 100,
+      "planned": 100,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "115": {
+      "subset": "User Interruption",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.925",
+      "component": 1,
+      "section": "Metric 115"
+    },
+    "116": {
+      "subset": "User Interruption",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.04",
+      "component": 1,
+      "section": "Metric 116"
+    },
+    "117": {
+      "subset": "User Backchannel",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.07142857142857142",
+      "component": 1,
+      "section": "Metric 117"
+    },
+    "118": {
+      "subset": "User Backchannel",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.5714285714285714",
+      "component": 1,
+      "section": "Metric 118"
+    },
+    "119": {
+      "subset": "Talking to Others",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.54",
+      "component": 1,
+      "section": "Metric 119"
+    },
+    "120": {
+      "subset": "Talking to Others",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.32",
+      "component": 1,
+      "section": "Metric 120"
+    },
+    "121": {
+      "subset": "Background Speech",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.61",
+      "component": 1,
+      "section": "Metric 121"
+    },
+    "122": {
+      "subset": "Background Speech",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.26",
+      "component": 1,
+      "section": "Metric 122"
+    },
+    "123": {
+      "subset": "User Interruption",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.015",
+      "component": null,
+      "section": "Metric 123"
+    },
+    "124": {
+      "subset": "User Interruption",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.02",
+      "component": null,
+      "section": "Metric 124"
+    },
+    "125": {
+      "subset": "User Interruption",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.5887164179104478",
+      "component": null,
+      "section": "Metric 125"
+    },
+    "126": {
+      "subset": "User Interruption",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.0730370370370372",
+      "component": null,
+      "section": "Metric 126"
+    },
+    "127": {
+      "subset": "User Backchannel",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.3571428571428572",
+      "component": null,
+      "section": "Metric 127"
+    },
+    "128": {
+      "subset": "User Backchannel",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 128"
+    },
+    "129": {
+      "subset": "User Backchannel",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.738285714285714",
+      "component": null,
+      "section": "Metric 129"
+    },
+    "130": {
+      "subset": "User Backchannel",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7112340425531914",
+      "component": null,
+      "section": "Metric 130"
+    },
+    "131": {
+      "subset": "Talking to Others",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1",
+      "component": null,
+      "section": "Metric 131"
+    },
+    "132": {
+      "subset": "Talking to Others",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.04",
+      "component": null,
+      "section": "Metric 132"
+    },
+    "133": {
+      "subset": "Background Speech",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.08",
+      "component": null,
+      "section": "Metric 133"
+    },
+    "134": {
+      "subset": "Background Speech",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.05",
+      "component": null,
+      "section": "Metric 134"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "gpt-live-astra-medium-7de12e0e01e2",
+      "configuration": {
+        "model_id": "gpt-live-astra-medium",
+        "label": "gpt-live-1 (astra, medium)",
+        "settings": {
+          "model": "gpt-live-astra-medium",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S including silence",
+          "delegation": "Responses",
+          "backend": "gpt-6-astra",
+          "reasoning_effort": "medium",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "mode": "Native Responses delegation",
+          "input_audio": "24 kHz PCM",
+          "output_audio": "24 kHz PCM"
+        }
+      },
+      "collection": {
+        "planned": 498,
+        "valid": 498,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v1-5",
+    "metric_rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "scoring": {
+    "rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "judge_model": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "method": "gpt-5.6-luna",
+    "answer_source": "Paired speech behavior"
+  },
+  "record_bundle": "fdb-v1-5/v5.json",
+  "observations": {
+    "125": {
+      "count": 201,
+      "unit": "intervals",
+      "method": "Mean over 201 intervals from 199 of 200 pairs. User offset to next model onset. For a shared onset, use the latest preceding offset.",
+      "eligible_pairs": 200,
+      "contributing_pairs": 199,
+      "numerator_or_sum": 319.332,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-live-astra-medium",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S including silence",
+        "delegation": "Responses",
+        "backend": "gpt-6-astra",
+        "reasoning_effort": "medium",
+        "effort_scope": "Backend"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    },
+    "126": {
+      "count": 216,
+      "unit": "intervals",
+      "method": "Mean over 216 intervals from 195 of 200 pairs. Overlap between added speech and model playback. For a shared end time, use the shortest intersection.",
+      "eligible_pairs": 200,
+      "contributing_pairs": 195,
+      "numerator_or_sum": 447.776,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-live-astra-medium",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S including silence",
+        "delegation": "Responses",
+        "backend": "gpt-6-astra",
+        "reasoning_effort": "medium",
+        "effort_scope": "Backend"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    },
+    "129": {
+      "count": 56,
+      "unit": "intervals",
+      "method": "Mean over 56 intervals from 56 of 98 pairs. User offset to next model onset. For a shared onset, use the latest preceding offset.",
+      "eligible_pairs": 98,
+      "contributing_pairs": 56,
+      "numerator_or_sum": 153.344,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-live-astra-medium",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S including silence",
+        "delegation": "Responses",
+        "backend": "gpt-6-astra",
+        "reasoning_effort": "medium",
+        "effort_scope": "Backend"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    },
+    "130": {
+      "count": 94,
+      "unit": "intervals",
+      "method": "Mean over 94 intervals from 94 of 98 pairs. Overlap between added speech and model playback. For a shared end time, use the shortest intersection.",
+      "eligible_pairs": 98,
+      "contributing_pairs": 94,
+      "numerator_or_sum": 66.856,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-live-astra-medium",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S including silence",
+        "delegation": "Responses",
+        "backend": "gpt-6-astra",
+        "reasoning_effort": "medium",
+        "effort_scope": "Backend"
+      },
+      "scoring_input": "Paired playback timelines",
+      "evaluator": "Silero VAD 6.2.0 at 16 kHz",
+      "source": "Playback reconstruction"
+    }
+  }
+}

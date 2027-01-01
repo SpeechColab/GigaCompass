@@ -1,0 +1,127 @@
+{
+  "task": "s2s",
+  "snapshot": "2027-01-01",
+  "frozen_at": "2027-01-01",
+  "models": [
+    "qwen-audio-3.1-realtime-plus",
+    "gpt-live-1.2 (astra, high)",
+    "gpt-realtime-2 (high)",
+    "gpt-live-1 (astra, medium)",
+    "qwen-audio-3.1-realtime-flash",
+    "gpt-live-1 (sol, low)",
+    "qwen-audio-3.1-live",
+    "moss-live-1.1-2026-12-03",
+    "seeduplex-1.2.6.1",
+    "doubao-seed-realtime-1.0 (1.3.0.0)"
+  ],
+  "ranked_models": 10,
+  "capabilities": [
+    {
+      "name": "Intelligence",
+      "weight": 0.25,
+      "benchmark_groups": 3,
+      "required_inputs": 3
+    },
+    {
+      "name": "Instruction Following",
+      "weight": 0.2,
+      "benchmark_groups": 3,
+      "required_inputs": 4
+    },
+    {
+      "name": "Agent / Tool Use",
+      "weight": 0.25,
+      "benchmark_groups": 5,
+      "required_inputs": 6
+    },
+    {
+      "name": "Full Duplex",
+      "weight": 0.2,
+      "benchmark_groups": 5,
+      "required_inputs": 20
+    },
+    {
+      "name": "Safety & Trustworthiness",
+      "weight": 0.1,
+      "benchmark_groups": 6,
+      "required_inputs": 8
+    }
+  ],
+  "scores_available": {
+    "capabilities": 50,
+    "benchmark_groups": 220,
+    "required_inputs": 410,
+    "raw_values": 2026
+  },
+  "metric_rows": 203,
+  "required_metric_rows": 41,
+  "group_rounding": {
+    "HumDial-FDBench": {
+      "doubao-seed-realtime-1.0 (1.3.0.0)": "half_up_2dp"
+    }
+  },
+  "rounding_examples": [
+    {
+      "group": "HumDial-FDBench",
+      "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+      "rates": [
+        "0.913",
+        "0.929",
+        "0.419",
+        "0.422"
+      ],
+      "mean_100": "67.075",
+      "used_100": "67.08",
+      "method": "half_up_2dp"
+    }
+  ],
+  "profiles": {
+    "qwen-audio-3.1-realtime-plus": {
+      "display_name": "qwen-audio-3.1-realtime-plus"
+    },
+    "gpt-live-1.2-astra-high": {
+      "display_name": "gpt-live-1.2 (astra, high)"
+    },
+    "gpt-realtime-2": {
+      "display_name": "gpt-realtime-2 (high)"
+    },
+    "gpt-live-astra-medium": {
+      "display_name": "gpt-live-1 (astra, medium)"
+    },
+    "qwen-audio-3.1-realtime-flash": {
+      "display_name": "qwen-audio-3.1-realtime-flash"
+    },
+    "gpt-live-1": {
+      "display_name": "gpt-live-1 (sol, low)"
+    },
+    "qwen-audio-3.1-live": {
+      "display_name": "qwen-audio-3.1-live"
+    },
+    "moss-live": {
+      "display_name": "moss-live-1.1-2026-12-03"
+    },
+    "seeduplex": {
+      "display_name": "seeduplex-1.2.6.1"
+    },
+    "doubao-seed-realtime-1.0": {
+      "display_name": "doubao-seed-realtime-1.0 (1.3.0.0)"
+    }
+  },
+  "external_reference": {
+    "source": "Artificial Analysis S2S",
+    "date": "2026-12-30",
+    "scope": "Top 30, comparison only. No effect on scoring or eligibility.",
+    "ranks": {
+      "qwen-audio-3.1-realtime-plus": null,
+      "gpt-realtime-2": 20,
+      "gpt-live-astra-medium": 13,
+      "qwen-audio-3.1-realtime-flash": 12,
+      "gpt-live-1": 14,
+      "qwen-audio-3.1-live": null,
+      "moss-live": null,
+      "seeduplex": null,
+      "doubao-seed-realtime-1.0": null,
+      "gpt-live-1.2-astra-high": 5
+    }
+  }
+}

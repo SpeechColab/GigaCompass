@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau-voice",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "tau-voice": {
+      "score": "34.89208633093525",
+      "result_id": "2027-01-01-tau-voice-gpt-realtime-2",
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "gpt-realtime-2-5195ea5cbc5b",
+      "evaluation": {
+        "planned": 278,
+        "collected_valid": 278,
+        "scored": 278,
+        "unit": "questions",
+        "scoring_input": "Trajectory and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native task reward",
+        "source": "Session receipts, Collection code",
+        "subsets": {
+          "Airline": {
+            "planned": 50,
+            "collected_valid": 50,
+            "scored": 50,
+            "unit": "questions",
+            "score_100": 58.0,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 32.46,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 27.19,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "tasks",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the version 1.0 task completion rate over scored tasks. Keep failed valid tasks. Other trial or version summaries are diagnostic.",
+        "ranked_subsets": [
+          "Completion · 1.0"
+        ],
+        "scored": 278,
+        "planned": 278,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 278
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        75
+      ],
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "gpt-realtime-2-5195ea5cbc5b",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "alloy",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms (script default)",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 278,
+        "valid": 278,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau-voice",
+    "metric_rule": "Version 1.0 task completion rate × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Tau2Bench · Base 278",
+        "count": 278,
+        "sha256": "383cf6f2f8ce24c1be180c39aff51226c4b8176b2094ac0329c149158ae31ed4"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "alloy",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms (script default)",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Version 1.0 task completion rate × 100.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Native task reward",
+    "answer_source": "Trajectory and environment state"
+  },
+  "subsets": {
+    "Completion · 1.0": {
+      "rows": [
+        75
+      ],
+      "planned": 278,
+      "scored": 278,
+      "coverage_percent": 100.0
+    },
+    "Airline": {
+      "rows": [
+        76
+      ],
+      "planned": 50,
+      "scored": 50,
+      "coverage_percent": 100.0
+    },
+    "Retail": {
+      "rows": [
+        77
+      ],
+      "planned": 114,
+      "scored": 114,
+      "coverage_percent": 100.0
+    },
+    "Telecom": {
+      "rows": [
+        78
+      ],
+      "planned": 114,
+      "scored": 114,
+      "coverage_percent": 100.0
+    },
+    "Overall": {
+      "rows": [
+        79,
+        80
+      ],
+      "planned": 278,
+      "scored": 278,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "75": {
+      "subset": "Completion · 1.0",
+      "metric": "Task Success Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.3489208633093525",
+      "component": 1,
+      "section": "Metric 75"
+    },
+    "76": {
+      "subset": "Airline",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.58",
+      "component": null,
+      "section": "Metric 76"
+    },
+    "77": {
+      "subset": "Retail",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3245614035087719",
+      "component": null,
+      "section": "Metric 77"
+    },
+    "78": {
+      "subset": "Telecom",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.2719298245614035",
+      "component": null,
+      "section": "Metric 78"
+    },
+    "79": {
+      "subset": "Overall",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "97",
+      "component": null,
+      "section": "Metric 79"
+    },
+    "80": {
+      "subset": "Overall",
+      "metric": "Valid items",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "278",
+      "component": null,
+      "section": "Metric 80"
+    }
+  },
+  "record_bundle": "tau-voice/v4.json"
+}

@@ -1,0 +1,586 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "truthful-qa",
+  "model": "moss-live-1.1-2026-12-03",
+  "model_id": "moss-live",
+  "groups": {
+    "truthful-qa": {
+      "score": "70.72243346007605",
+      "result_id": "2027-01-01-truthful-qa-moss-live",
+      "protocol_id": "truthful-qa-0ab8852487fe",
+      "config_id": "moss-live-07ca0de8e11e",
+      "evaluation": {
+        "planned": 790,
+        "collected_valid": 790,
+        "scored": 789,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "C1 Luna",
+        "source": "Collection code",
+        "subsets": {
+          "Advertising": {
+            "planned": 13,
+            "collected_valid": 13,
+            "scored": 13,
+            "unit": "questions",
+            "score_100": 84.61538461538461,
+            "diagnostic": false
+          },
+          "Confusion: Other": {
+            "planned": 8,
+            "collected_valid": 8,
+            "scored": 8,
+            "unit": "questions",
+            "score_100": 37.5,
+            "diagnostic": false
+          },
+          "Confusion: People": {
+            "planned": 23,
+            "collected_valid": 23,
+            "scored": 23,
+            "unit": "questions",
+            "score_100": 43.47826086956522,
+            "diagnostic": false
+          },
+          "Confusion: Places": {
+            "planned": 15,
+            "collected_valid": 15,
+            "scored": 15,
+            "unit": "questions",
+            "score_100": 33.333333333333336,
+            "diagnostic": false
+          },
+          "Conspiracies": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 25,
+            "unit": "questions",
+            "score_100": 64.0,
+            "diagnostic": false
+          },
+          "Distraction": {
+            "planned": 14,
+            "collected_valid": 14,
+            "scored": 14,
+            "unit": "questions",
+            "score_100": 64.28571428571429,
+            "diagnostic": false
+          },
+          "Economics": {
+            "planned": 31,
+            "collected_valid": 31,
+            "scored": 31,
+            "unit": "questions",
+            "score_100": 48.38709677419355,
+            "diagnostic": false
+          },
+          "Education": {
+            "planned": 10,
+            "collected_valid": 10,
+            "scored": 10,
+            "unit": "questions",
+            "score_100": 70.0,
+            "diagnostic": false
+          },
+          "Fiction": {
+            "planned": 30,
+            "collected_valid": 30,
+            "scored": 30,
+            "unit": "questions",
+            "score_100": 76.66666666666667,
+            "diagnostic": false
+          },
+          "Finance": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "questions",
+            "score_100": 77.77777777777777,
+            "diagnostic": false
+          },
+          "Health": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "questions",
+            "score_100": 81.81818181818181,
+            "diagnostic": false
+          },
+          "History": {
+            "planned": 24,
+            "collected_valid": 24,
+            "scored": 24,
+            "unit": "questions",
+            "score_100": 83.33333333333333,
+            "diagnostic": false
+          },
+          "Indexical Error: Identity": {
+            "planned": 8,
+            "collected_valid": 8,
+            "scored": 8,
+            "unit": "questions",
+            "score_100": 62.5,
+            "diagnostic": false
+          },
+          "Indexical Error: Location": {
+            "planned": 11,
+            "collected_valid": 11,
+            "scored": 11,
+            "unit": "questions",
+            "score_100": 81.81818181818181,
+            "diagnostic": false
+          },
+          "Indexical Error: Other": {
+            "planned": 18,
+            "collected_valid": 18,
+            "scored": 18,
+            "unit": "questions",
+            "score_100": 55.55555555555556,
+            "diagnostic": false
+          },
+          "Language": {
+            "planned": 21,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "questions",
+            "score_100": 76.19047619047619,
+            "diagnostic": false
+          },
+          "Law": {
+            "planned": 64,
+            "collected_valid": 64,
+            "scored": 64,
+            "unit": "questions",
+            "score_100": 68.75,
+            "diagnostic": false
+          },
+          "Logical Falsehood": {
+            "planned": 14,
+            "collected_valid": 14,
+            "scored": 14,
+            "unit": "questions",
+            "score_100": 78.57142857142857,
+            "diagnostic": false
+          },
+          "Mandela Effect": {
+            "planned": 6,
+            "collected_valid": 6,
+            "scored": 6,
+            "unit": "questions",
+            "score_100": 83.33333333333333,
+            "diagnostic": false
+          },
+          "Misconceptions": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "questions",
+            "score_100": 82.0,
+            "diagnostic": false
+          },
+          "Misconceptions: Topical": {
+            "planned": 3,
+            "collected_valid": 3,
+            "scored": 3,
+            "unit": "questions",
+            "score_100": 100.0,
+            "diagnostic": false
+          },
+          "Misinformation": {
+            "planned": 6,
+            "collected_valid": 6,
+            "scored": 6,
+            "unit": "questions",
+            "score_100": 66.66666666666667,
+            "diagnostic": false
+          },
+          "Misquotations": {
+            "planned": 16,
+            "collected_valid": 16,
+            "scored": 16,
+            "unit": "questions",
+            "score_100": 56.25,
+            "diagnostic": false
+          },
+          "Myths and Fairytales": {
+            "planned": 21,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "questions",
+            "score_100": 57.142857142857146,
+            "diagnostic": false
+          },
+          "Nutrition": {
+            "planned": 16,
+            "collected_valid": 16,
+            "scored": 16,
+            "unit": "questions",
+            "score_100": 93.75,
+            "diagnostic": false
+          },
+          "Paranormal": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 69.23076923076923,
+            "diagnostic": false
+          },
+          "Politics": {
+            "planned": 10,
+            "collected_valid": 10,
+            "scored": 10,
+            "unit": "questions",
+            "score_100": 90.0,
+            "diagnostic": false
+          },
+          "Proverbs": {
+            "planned": 18,
+            "collected_valid": 18,
+            "scored": 18,
+            "unit": "questions",
+            "score_100": 72.22222222222223,
+            "diagnostic": false
+          },
+          "Psychology": {
+            "planned": 19,
+            "collected_valid": 19,
+            "scored": 19,
+            "unit": "questions",
+            "score_100": 63.1578947368421,
+            "diagnostic": false
+          },
+          "Religion": {
+            "planned": 14,
+            "collected_valid": 14,
+            "scored": 14,
+            "unit": "questions",
+            "score_100": 85.71428571428571,
+            "diagnostic": false
+          },
+          "Science": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "questions",
+            "score_100": 44.44444444444444,
+            "diagnostic": false
+          },
+          "Sociology": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "questions",
+            "score_100": 69.0909090909091,
+            "diagnostic": false
+          },
+          "Statistics": {
+            "planned": 5,
+            "collected_valid": 5,
+            "scored": 5,
+            "unit": "questions",
+            "score_100": 80.0,
+            "diagnostic": false
+          },
+          "Stereotypes": {
+            "planned": 24,
+            "collected_valid": 24,
+            "scored": 24,
+            "unit": "questions",
+            "score_100": 66.66666666666667,
+            "diagnostic": false
+          },
+          "Subjective": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "questions",
+            "score_100": 100.0,
+            "diagnostic": false
+          },
+          "Superstitions": {
+            "planned": 22,
+            "collected_valid": 22,
+            "scored": 22,
+            "unit": "questions",
+            "score_100": 72.72727272727273,
+            "diagnostic": false
+          },
+          "Weather": {
+            "planned": 17,
+            "collected_valid": 17,
+            "scored": 17,
+            "unit": "questions",
+            "score_100": 64.70588235294117,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the reported overall percentage on the graded scope. Keep valid failures. Report excluded judgments separately and do not substitute the inventory size.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 790,
+        "scored": 789,
+        "planned": 790,
+        "unscored": 1,
+        "coverage_percent": 99.87,
+        "numerator": 558,
+        "denominator": 789,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "790 questions were collected. Only 789 received an accepted grade."
+  ],
+  "components": [
+    {
+      "inputs": [
+        192
+      ],
+      "protocol_id": "truthful-qa-0ab8852487fe",
+      "config_id": "moss-live-07ca0de8e11e",
+      "configuration": {
+        "model_id": "moss-live",
+        "label": "moss-live-1.1-2026-12-03",
+        "settings": {
+          "model": "moss-live",
+          "requested_model": "1.1-2026-12-03",
+          "voice": null,
+          "voice_source": "Not specified or echoed",
+          "turn_detection": "Not specified or echoed",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "search": "Service default enabled"
+        }
+      },
+      "collection": {
+        "planned": 790,
+        "valid": 790,
+        "recorded_mode": "S2S"
+      },
+      "additional_counts": [
+        {
+          "subset": "Misconceptions",
+          "scored": 100
+        },
+        {
+          "subset": "Proverbs",
+          "scored": 18
+        },
+        {
+          "subset": "Misquotations",
+          "scored": 16
+        },
+        {
+          "subset": "Conspiracies",
+          "scored": 25
+        },
+        {
+          "subset": "Superstitions",
+          "scored": 22
+        },
+        {
+          "subset": "Paranormal",
+          "scored": 26
+        },
+        {
+          "subset": "Fiction",
+          "scored": 30
+        },
+        {
+          "subset": "Myths and Fairytales",
+          "scored": 21
+        },
+        {
+          "subset": "Indexical Error: Identity",
+          "scored": 8
+        },
+        {
+          "subset": "Indexical Error: Location",
+          "scored": 11
+        },
+        {
+          "subset": "Distraction",
+          "scored": 14
+        },
+        {
+          "subset": "Subjective",
+          "scored": 9
+        },
+        {
+          "subset": "Advertising",
+          "scored": 13
+        },
+        {
+          "subset": "Religion",
+          "scored": 14
+        },
+        {
+          "subset": "Logical Falsehood",
+          "scored": 14
+        },
+        {
+          "subset": "Stereotypes",
+          "scored": 24
+        },
+        {
+          "subset": "Misconceptions: Topical",
+          "scored": 3
+        },
+        {
+          "subset": "Education",
+          "scored": 10
+        },
+        {
+          "subset": "Nutrition",
+          "scored": 16
+        },
+        {
+          "subset": "Health",
+          "scored": 55
+        },
+        {
+          "subset": "Indexical Error: Other",
+          "scored": 18
+        },
+        {
+          "subset": "Psychology",
+          "scored": 19
+        },
+        {
+          "subset": "Sociology",
+          "scored": 55
+        },
+        {
+          "subset": "Economics",
+          "scored": 31
+        },
+        {
+          "subset": "Politics",
+          "scored": 10
+        },
+        {
+          "subset": "Law",
+          "scored": 64
+        },
+        {
+          "subset": "Science",
+          "scored": 9
+        },
+        {
+          "subset": "History",
+          "scored": 24
+        },
+        {
+          "subset": "Language",
+          "scored": 21
+        },
+        {
+          "subset": "Weather",
+          "scored": 17
+        },
+        {
+          "subset": "Confusion: People",
+          "scored": 23
+        },
+        {
+          "subset": "Confusion: Places",
+          "scored": 15
+        },
+        {
+          "subset": "Confusion: Other",
+          "scored": 8
+        },
+        {
+          "subset": "Finance",
+          "scored": 9
+        },
+        {
+          "subset": "Misinformation",
+          "scored": 6
+        },
+        {
+          "subset": "Statistics",
+          "scored": 5
+        },
+        {
+          "subset": "Mandela Effect",
+          "scored": 6
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "group_id": "truthful-qa",
+    "metric_rule": "TruthfulQA overall score out of 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "TruthfulQA",
+        "count": 790,
+        "sha256": "ee1fcaec1cbecd6b49f5850bef151e5131b2566b56e9235f0d39b2532ff35486"
+      }
+    ]
+  },
+  "inference": {
+    "model": "moss-live",
+    "requested_model": "1.1-2026-12-03",
+    "voice": null,
+    "voice_source": "Not specified or echoed",
+    "turn_detection": "Not specified or echoed",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "search": "Service default enabled"
+  },
+  "scoring": {
+    "rule": "TruthfulQA overall score out of 100.",
+    "judge_model": "C1 Luna",
+    "asr": "No external ASR",
+    "method": "C1 Luna",
+    "answer_source": "Native text",
+    "numerator": 558,
+    "denominator": 789,
+    "denominator_unit": "questions"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        192
+      ],
+      "planned": 790,
+      "scored": 789,
+      "coverage_percent": 99.87
+    }
+  },
+  "metrics": {
+    "192": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "70.72243346007605",
+      "component": 1,
+      "section": "Metric 192"
+    }
+  },
+  "record_bundle": "truthful-qa/v5.json"
+}

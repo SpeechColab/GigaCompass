@@ -1,0 +1,216 @@
+# AudioMC · gpt-realtime-2 (high)
+
+[Compare models](../../benchmarks/audio-mc.md) · [Configuration JSON](gpt-realtime-2.json) · [Record bundle](../../../../records/audio-mc/v5.json) · [Scoring rules](../../scoring.json) · [Configuration guide](../../../../records/README.md)
+
+**2027-01-01**　Score **57.4196794297017 / 100** · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Sample accounting
+
+| Measure | Ranked scope |
+| :--- | :--- |
+| Sample unit | conversations |
+| Counts for ranked subsets | All scopes reported |
+| Planned | 452 |
+| Valid at collection | 449 |
+| Scored | 449 |
+| Unscored | 3 |
+| Sample coverage (%) | 99.34 |
+| Denominator rule | Average overall APR and ARS. Retain scored failures. Use each measure's eligible conversations or turns. Diagnostic axes overlap and cannot be added. |
+| Source | Recorded session results |
+| Scoring input | Native text |
+| ASR | No external ASR |
+| Evaluator | qwen3.8-flash |
+
+| Subset | Unit | Planned | Collected | Scored | Score / 100 | Delegated | Not delegated | Direct | Confirmed by receipt | Settings differing from group |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Inference Memory | questions | 132 | 132 | 132 | 48.213383838383834 | — | — | — | — | — |
+| Instruction Retention | questions | 120 | 118 | 118 | 70.34671778315845 | — | — | — | — | — |
+| Self-Coherence | questions | 83 | 83 | 83 | 53.52433710867446 | — | — | — | — | — |
+| Voice Editing | questions | 117 | 116 | 116 | 57.53307516238551 | — | — | — | — | — |
+
+[Coverage and failure handling](../../protocols/README.md#sample-coverage-and-failure-handling)
+
+## Inference
+
+**Includes session settings.** Not recorded means there is no confirmed value. Service default means the parameter was omitted. Check each field separately.
+
+| Setting | Recorded value |
+| :--- | :--- |
+| model | gpt-realtime-2 |
+| requested_model | gpt-realtime-2 |
+| voice | marin |
+| voice_source | Run configuration |
+| turn_detection | server_vad · 500 ms · threshold 0.5 |
+| response_mode | S2S |
+| delegation | False |
+| backend | Not applicable |
+| reasoning_effort | high |
+| effort_scope | Model |
+| temperature | Not recorded |
+| top_p | Not recorded |
+
+### Component 1
+
+[Row 18](#metric-18) · [Row 19](#metric-19)
+
+| Setting | Value |
+| :--- | :--- |
+| Configuration | gpt-realtime-2 (high) |
+| model | gpt-realtime-2 |
+| requested_model | gpt-realtime-2 |
+| voice | marin |
+| voice_source | Run configuration |
+| turn_detection | server_vad · 500 ms · threshold 0.5 |
+| response_mode | S2S |
+| delegation | False |
+| backend | Not recorded |
+| reasoning_effort | high |
+| effort_scope | Model |
+| temperature | Not recorded |
+| top_p | Not recorded |
+| Mode | S2S |
+| Valid / planned at collection | 449/452 (99.34%) |
+
+## Scoring
+
+| Field | Value |
+| :--- | :--- |
+| rule | Equal weights for overall APR and ARS. |
+| method | qwen3.8-flash |
+| asr | No external ASR |
+| answer_source | Native text |
+| judge_model | qwen3.8-flash |
+| dataset_revision | Not recorded |
+| scorer_revision | Not recorded |
+
+Dataset inventory sizes can differ from the number of scored examples.
+
+| Input list | Items |
+| :--- | ---: |
+| Audio MultiChallenge | 452 |
+
+## Subsets
+
+Scored counts can differ from valid inputs at collection. A dash indicates an unknown count.
+
+| Subset | Scored / planned | Metric rows |
+| :--- | :--- | :--- |
+| Overall | 449/452 (99.34%) | [18](#metric-18) · [19](#metric-19) |
+| Inference Memory | 132/132 (100.00%) | [20](#metric-20) · [21](#metric-21) |
+| Instruction Retention | 118/120 (98.33%) | [22](#metric-22) · [23](#metric-23) |
+| Self-Coherence | 83/83 (100.00%) | [24](#metric-24) · [25](#metric-25) |
+| Voice Editing | 116/117 (99.15%) | [26](#metric-26) · [27](#metric-27) |
+| Audio Cue Inference Memory | — | [28](#metric-28) · [29](#metric-29) |
+| Complete History | — | [30](#metric-30) · [31](#metric-31) |
+
+## Metric 18
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Overall | APR | 0–100 | 47.66146993318485 | Main Value |
+
+[Component 1](#component-1) · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 19
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Overall | ARS | 0–100 | 67.17788892621854 | Main Value |
+
+[Component 1](#component-1) · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 20
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Inference Memory | APR | 0–100 | 43.93939393939394 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 21
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Inference Memory | ARS | 0–100 | 52.48737373737373 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 22
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Instruction Retention | APR | 0–100 | 63.5593220338983 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 23
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Instruction Retention | ARS | 0–100 | 77.13411353241861 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 24
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Self-Coherence | APR | 0–100 | 44.57831325301205 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 25
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Self-Coherence | ARS | 0–100 | 62.47036096433687 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 26
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Voice Editing | APR | 0–100 | 37.93103448275862 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 27
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Voice Editing | ARS | 0–100 | 77.1351158420124 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 28
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Audio Cue Inference Memory | APR | 0–100 | 26.19047619047619 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 29
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Audio Cue Inference Memory | ARS | 0–100 | 33.73015873015873 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 30
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Complete History | APR | 0–100 | 47.76785714285715 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)
+
+## Metric 31
+
+| Subset | Metric | Scale | Value | Role |
+| :--- | :--- | :--- | :--- | :--- |
+| Complete History | ARS | 0–100 | 67.17903004733361 | Diagnostic |
+
+Diagnostic only · [Inference](#inference) · [Scoring](#scoring) · [Subsets](#subsets)

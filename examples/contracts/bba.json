@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "task_id": "s2s",
+  "benchmark_id": "bba",
+  "verified_run": null,
+  "configurations": [
+    {
+      "id": "qwen-live-native-delegation-qwen4-max",
+      "version": "1",
+      "model_id": "qwen-audio-3.1-live"
+    },
+    {
+      "id": "qwen-live-frontend-only",
+      "version": "1",
+      "model_id": "qwen-audio-3.1-live"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "bba-v1",
+      "version": "1"
+    }
+  ],
+  "runs": [
+    {
+      "id": "system",
+      "version": "1",
+      "config_id": "qwen-live-native-delegation-qwen4-max",
+      "protocol_id": "bba-v1",
+      "metrics": [
+        {
+          "legacy_row": 17,
+          "numerator": 846,
+          "denominator": 1000
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "version": "1",
+      "config_id": "qwen-live-frontend-only",
+      "protocol_id": "bba-v1",
+      "metrics": [
+        {
+          "legacy_row": 17,
+          "numerator": 682,
+          "denominator": 1000
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "bba-primary",
+      "version": "1",
+      "model_id": "qwen-audio-3.1-live",
+      "release_id": "contract-example-v1",
+      "mode": "system",
+      "role": "primary",
+      "comparison_group": "delegated",
+      "eligibility": "reference",
+      "verification": "recorded",
+      "flags": [
+        "B"
+      ],
+      "components": [
+        {
+          "run_id": "system",
+          "scope": [
+            "accuracy"
+          ]
+        }
+      ],
+      "value": 84.6,
+      "rule": "Reported system result"
+    },
+    {
+      "id": "bba-other",
+      "version": "1",
+      "model_id": "qwen-audio-3.1-live",
+      "release_id": "contract-example-v1",
+      "mode": "system",
+      "role": "other",
+      "comparison_group": "frontend",
+      "eligibility": "reference",
+      "verification": "recorded",
+      "flags": [
+        "B"
+      ],
+      "components": [
+        {
+          "run_id": "frontend",
+          "scope": [
+            "accuracy"
+          ]
+        }
+      ],
+      "value": 68.2,
+      "rule": "Alternative configuration"
+    }
+  ],
+  "releases": [
+    {
+      "id": "contract-example-v1",
+      "version": "1",
+      "example_only": true
+    }
+  ],
+  "gaps": [
+    "Legacy alternate maps to other. Check configuration selection before comparison."
+  ]
+}

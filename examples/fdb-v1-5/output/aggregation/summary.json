@@ -1,0 +1,62 @@
+{
+  "available": 4,
+  "benchmark": "fdb-v1-5",
+  "collected": 4,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "fdb-v1-5": 100.0
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 4,
+  "metrics": {
+    "scenes": {
+      "background_speech": {
+        "labels": {
+          "C_RESUME": 1
+        },
+        "n": 1,
+        "respond": 0.0,
+        "resume": 1.0
+      },
+      "talking_to_other": {
+        "labels": {
+          "C_RESUME": 1
+        },
+        "n": 1,
+        "respond": 0.0,
+        "resume": 1.0
+      },
+      "user_backchannel": {
+        "labels": {
+          "C_RESUME": 1
+        },
+        "n": 1,
+        "respond": 0.0,
+        "resume": 1.0
+      },
+      "user_interruption": {
+        "labels": {
+          "C_RESPOND": 1
+        },
+        "n": 1,
+        "respond": 1.0,
+        "resume": 0.0
+      }
+    },
+    "score": 100.0
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 4,
+  "run_id": "demo",
+  "scorer": "fdb-v1-5-local-replay-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 4
+  },
+  "valid": 4
+}

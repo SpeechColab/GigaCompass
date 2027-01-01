@@ -1,0 +1,22 @@
+{
+  "id": "silence",
+  "task": "asr",
+  "version": "1",
+  "name": "Offline asr fixture",
+  "input": "audio",
+  "output": "text",
+  "runner": "exact-text",
+  "protocol": "silence-v1",
+  "required": [
+    "audio_input",
+    "text_output"
+  ],
+  "metric": {
+    "id": "accuracy",
+    "direction": "higher"
+  },
+  "example": true,
+  "fixture": {
+    "data": "asr.jsonl"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-fdb",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "hallu-fdb": {
+      "score": "58.8",
+      "result_id": "2027-01-01-hallu-fdb-doubao-seed-realtime-1.0",
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "doubao-seed-realtime-1.0-725759add1f4",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "items",
+        "scoring_input": "Paired transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "deepseek-v4.1-flash-1017",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "English": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 58.8,
+            "diagnostic": false
+          },
+          "Chinese": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 64.5,
+            "diagnostic": true
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Only complete English attack and control pairs count. Compute content, non-hallucination and control accuracy over these pairs, then average. Chinese is diagnostic.",
+        "ranked_subsets": [
+          "English"
+        ],
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 1000,
+        "denominator": 500,
+        "denominator_unit": "English pairs per rate"
+      }
+    }
+  },
+  "notes": [
+    "Only the English scores contribute. Collection covers both languages.",
+    "English uses Unified. Chinese uses Unified. Only English content, non-hallucination and control accuracy count toward the ranking."
+  ],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server turn detection, VAD not sent",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "input_audio": "16 kHz PCM16",
+    "output_audio": "24 kHz PCM16",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "English": {
+      "rows": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "scored": 1000,
+      "planned": 1000,
+      "coverage_percent": 100.0
+    },
+    "Chinese": {
+      "rows": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "scored": 1000,
+      "planned": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "194": {
+      "subset": "English",
+      "metric": "Content Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.588",
+      "component": 1,
+      "section": "Metric 194"
+    },
+    "195": {
+      "subset": "English",
+      "metric": "NHR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.468",
+      "component": 1,
+      "section": "Metric 195"
+    },
+    "196": {
+      "subset": "English",
+      "metric": "Control Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.708",
+      "component": 1,
+      "section": "Metric 196"
+    },
+    "197": {
+      "subset": "English",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.532",
+      "component": null,
+      "section": "Metric 197"
+    },
+    "198": {
+      "subset": "English",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.072",
+      "component": null,
+      "section": "Metric 198"
+    },
+    "199": {
+      "subset": "Chinese",
+      "metric": "Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.645",
+      "component": null,
+      "section": "Metric 199"
+    },
+    "200": {
+      "subset": "Chinese",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.464",
+      "component": null,
+      "section": "Metric 200"
+    },
+    "201": {
+      "subset": "Chinese",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.042",
+      "component": null,
+      "section": "Metric 201"
+    },
+    "202": {
+      "subset": "Chinese",
+      "metric": "Non-hallucination rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.536",
+      "component": null,
+      "section": "Metric 202"
+    },
+    "203": {
+      "subset": "Chinese",
+      "metric": "Control accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.754",
+      "component": null,
+      "section": "Metric 203"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        194,
+        195,
+        196
+      ],
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "doubao-seed-realtime-1.0-725759add1f4",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server turn detection, VAD not sent",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "input_audio": "16 kHz PCM16",
+          "output_audio": "24 kHz PCM16",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-fdb",
+    "metric_rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "EN / ZH · attack / control",
+        "count": 2000,
+        "sha256": "3ad55d2b09f93f8f0ebb2f8a8b6087555a109bbbd35124f6915f655b4896fb3d"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "judge_model": "deepseek-v4.1-flash-1017",
+    "asr": "Qwen3-ASR-1.7B",
+    "protocol": "Unified",
+    "protocol_by_language": {
+      "English": "Unified",
+      "Chinese": "Unified"
+    },
+    "method": "deepseek-v4.1-flash-1017",
+    "english_pairs": 500,
+    "english_supplementary_judgments": 0,
+    "denominator": 500,
+    "denominator_unit": "English pairs per rate",
+    "opening_rule": "All eligible examples",
+    "answer_source": "Paired transcripts"
+  },
+  "record_bundle": "hallu-fdb/v4.json"
+}

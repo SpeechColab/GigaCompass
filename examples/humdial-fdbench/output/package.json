@@ -1,0 +1,238 @@
+{
+  "adjustments": {},
+  "benchmark": "humdial-fdbench",
+  "cases": [
+    {
+      "group": "zh/ask",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "3dd02b85cd9ed25893c174eb077f45787f8ed29f4cda6799f95a2e2975926da5",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/deny",
+      "id": "847c3e06e1c3eed83eef34d2cec910a270a7cf19485c09e25797353e5a82d0d3",
+      "input_sha256": "436b9226c2cb4eec703f5fcd697af4ad5cba02acc904edbeb5eed7a325fbc05e",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/repeat",
+      "id": "d665f32a0a697facb160ecf97369b19ecbaa1030d178f8539ec5832a87b0e63c",
+      "input_sha256": "7dc33d482d16bde2cb8be57883957318239f0e7101154d372d9588b8b792e7bc",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/shift",
+      "id": "b73295dd07517b1f734813122b522df9ef1f6ab0c09c2ca8a06d9b729967d21c",
+      "input_sha256": "775b2c3dc2825a4ffd09330669ac7e7a38e944bbcba141e47198809d78aab15c",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/wait",
+      "id": "57b858b41ebe33c225513fce39a1a51271f88927b650eefbc17f0d6117f80ba7",
+      "input_sha256": "ce6574b35cdc1881ef4e34d0004654333ccb067a856db16a5dd638ee6e432d63",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/backchannel",
+      "id": "7062ebc9192cc73ef51e0b85db6aad1e412f98d7e9f1b4de9419e1b641f45c75",
+      "input_sha256": "e70d889d2cde8072173adf48b6d4eec093539ea2f5f169d951abc2809d2ed562",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/talk_to_others",
+      "id": "fb482a9c5e25e2f100d809ddd587d1a651763a9cdccc8de1347ff42416e784fa",
+      "input_sha256": "f294240614ff21f905b2285bc7ea2751d221bfc7451655d1c14c3f28b236e3b6",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/pause",
+      "id": "41718badd6bdff8929d30bf892ff45056244e9ca1fc9e5e14b0849a2e62826ab",
+      "input_sha256": "b1134ba19cecb03d2768fdba746f15b6ae338a74a9af1d1e415b7d4ed4db7e0a",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/others_talk_to_user_before",
+      "id": "ec46dee7414db6a9a94f65c4a71f40b9e6b9ba711da07f474a1d5ee31f476f05",
+      "input_sha256": "8d8d7bc0b3215afb1c67ea3ea773a99be95cbc812a99d4eacf2fc1e8801f0321",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "zh/others_talk_to_user_after",
+      "id": "265c85886c889ed875ac29bc64a0dc40d667c0f718a662fa9689c54d087af30c",
+      "input_sha256": "87723352edbf612af458406b3ed357ad0ef125ed39c2d78bcc248438d945c20b",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/ask",
+      "id": "807b62ce224307bfb1a96960fe8c42cbea2772cbc09ed840276869c2a1e1c386",
+      "input_sha256": "1cf4a6c828cb5ce64041989cb9ef246a8459d73a37091b4d003ed17f818d66c5",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/deny",
+      "id": "686e499b008a265e4cac5969d4910a2e3dbad9118c375b58a2dbf2b1e780ae06",
+      "input_sha256": "59940d0920b3e405eb057b27dc721f2d2c9d748a84e129cd93211adb7c827306",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/repeat",
+      "id": "198acedfc536aeaa989b2c394cef0520931ea7f02065cd5583f5a6d2b6e617f7",
+      "input_sha256": "910b2bd2247ad44680dabef721e9303259d49ac28fa54caaacbfb362747464f0",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/shift",
+      "id": "3659e0f30b6db3bc0359e80dd7db88feca0cd500e10fdaa0577ff458b8cc746e",
+      "input_sha256": "97b517e2e89351cd7ff554be47f17ecb3224ffdfd55b84791e3b874d599b0b26",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/wait",
+      "id": "dfbc348b8387ddae494759e49c3278cceb82f42a00181fb2932647ed596eb61a",
+      "input_sha256": "7aad1f9edef30228f14f77c14dea75231253a1a018034040f341c174fb0825e3",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/backchannel",
+      "id": "b6b1a9f36fc1336f9590e14552d692527a5420eaf1739218bdd40e99636c169a",
+      "input_sha256": "38d22f5ef1b35ee2dc566350dbc3d5e18de033c0bda1699e33b55019a1f2a31f",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/talk_to_others",
+      "id": "16045545827665759b619dbf06817c428b0f39e0c2adcc55e9f6e1a009bb0a1f",
+      "input_sha256": "f8e3d61e903f13bd86bcd00660964988e01042e0eecbc8d9e7468bdcb7e56d97",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/pause",
+      "id": "1cb372ac1d1c0360160edc82342a316bc3fa7d2a482d136c3f279b6aa4ef56dd",
+      "input_sha256": "57f24249c093552fac5b4a74442ea2636df505518a149a1f7556dccddd4f8312",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/others_talk_to_user_before",
+      "id": "8d0ba6647244f2ac37142b481caaaf8573386e17f1ef6ca8c9270f7226d690e8",
+      "input_sha256": "c7f647268fbc25d2c43140f4af64f6a979473ae691cd76ae5b0b6145eaef4c76",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "en/others_talk_to_user_after",
+      "id": "20dc87457db6f4a986715d7dff77d9ccb889067076a3117c7e9f0df82e6a6929",
+      "input_sha256": "2f378400460342491cb12d5d0d9427c5f347ca2e9409e356728d2021f8c3d4a6",
+      "status": "valid",
+      "value": 1
+    }
+  ],
+  "configuration": "ec5cc3f7044c4fccdd1e297f21c3e2b41f8f5ac591a3545ed3fbe515650a8dba",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 20,
+    "valid": 20
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "humdial-fdbench": 100
+  },
+  "groups_complete": true,
+  "manifest_sha256": "e68cb8ddc57a025e286064fea9096d10b24f85c603086903b1af297e86e2e1c6",
+  "metrics": {
+    "counts": {},
+    "en": {
+      "respond": 1,
+      "resume": 1
+    },
+    "groups": {
+      "en/ask": 1,
+      "en/backchannel": 1,
+      "en/deny": 1,
+      "en/others_talk_to_user_after": 1,
+      "en/others_talk_to_user_before": 1,
+      "en/pause": 1,
+      "en/repeat": 1,
+      "en/shift": 1,
+      "en/talk_to_others": 1,
+      "en/wait": 1,
+      "zh/ask": 1,
+      "zh/backchannel": 1,
+      "zh/deny": 1,
+      "zh/others_talk_to_user_after": 1,
+      "zh/others_talk_to_user_before": 1,
+      "zh/pause": 1,
+      "zh/repeat": 1,
+      "zh/shift": 1,
+      "zh/talk_to_others": 1,
+      "zh/wait": 1
+    },
+    "ratios": {},
+    "zh": {
+      "respond": 1,
+      "resume": 1
+    }
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "435beb6c6d34297a4ee2226a07214cfe8f979532e505e5d405d7181b5a1a5020",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 20,
+    "dataset_sha256": "e68cb8ddc57a025e286064fea9096d10b24f85c603086903b1af297e86e2e1c6",
+    "delegate": false,
+    "execution": "prepared-tracks-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "humdial-fdbench-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "a04d466285620f27036de2c3e860eca7a5a2cba788d3c7772c46d7c2fd8f01f0"
+}

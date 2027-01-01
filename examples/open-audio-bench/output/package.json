@@ -1,0 +1,112 @@
+{
+  "adjustments": {},
+  "benchmark": "open-audio-bench",
+  "cases": [
+    {
+      "group": "reasoning_qa",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "7dda9b2de35dc2f7c4cdc0bf84e4831e282f51bd645da3383f6f46a81e1d8b71",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "trivia_qa",
+      "id": "847c3e06e1c3eed83eef34d2cec910a270a7cf19485c09e25797353e5a82d0d3",
+      "input_sha256": "a0ac1838ac07ef859dffd8b56391198b975ebe2537c8b09d80ba69d86bb53356",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "web_questions",
+      "id": "d665f32a0a697facb160ecf97369b19ecbaa1030d178f8539ec5832a87b0e63c",
+      "input_sha256": "d30ebdbfec500bb3634f25e6b6a2d6fcbe1f5fe993dcc19913a1696c52d61187",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "llama_questions",
+      "id": "b73295dd07517b1f734813122b522df9ef1f6ab0c09c2ca8a06d9b729967d21c",
+      "input_sha256": "66eb74059f7610cea2550a384456769faa4e326fe819078e3fc70572d6175be4",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "alpaca_eval",
+      "id": "57b858b41ebe33c225513fce39a1a51271f88927b650eefbc17f0d6117f80ba7",
+      "input_sha256": "52d0ef50bd7b5bbac4aa7b672ecb41c07324b181d26a3d56d5bdbd70d4ba073b",
+      "status": "valid",
+      "value": 0
+    }
+  ],
+  "configuration": "1bfdd7b40dd713b0156f9d523a615ede4896f4ff7e98d2604f430f99c54f4feb",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 5,
+    "valid": 5
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "open-audio-bench": 100
+  },
+  "groups_complete": true,
+  "manifest_sha256": "38139dfe9f78e411423f771966cc2bff470407e49ba77b9c7fe3561ae2703c8b",
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "alpaca_eval": 0,
+      "llama_questions": 1,
+      "reasoning_qa": 1,
+      "trivia_qa": 1,
+      "web_questions": 1
+    },
+    "oab4": 1,
+    "oab5": 0.8,
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "0998687757ce73454c3fba7acd53eb2f818767b06371deed83e421b9173ce020",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 5,
+    "dataset_sha256": "38139dfe9f78e411423f771966cc2bff470407e49ba77b9c7fe3561ae2703c8b",
+    "delegate": false,
+    "execution": "wav-session-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "open-audio-bench-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "a4896d769725ec7a1eb08c69cd99ca942ae3a435ff43b50e20905185277d3638"
+}

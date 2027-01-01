@@ -1,0 +1,36 @@
+{
+  "available": 2,
+  "benchmark": "multi-talk-bench",
+  "collected": 2,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "multi-talk-bench": 40
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 2,
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "single": 40
+    },
+    "mean": 40,
+    "ratios": {},
+    "role_retries": 1,
+    "silent": 1,
+    "zeros": 1
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 2,
+  "run_id": "demo",
+  "scorer": "multi-talk-bench-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 2
+  },
+  "valid": 2
+}

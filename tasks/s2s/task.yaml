@@ -1,0 +1,36 @@
+{
+  "id": "s2s",
+  "version": "1",
+  "inputs": [
+    "audio",
+    "text"
+  ],
+  "name": "Speech to speech",
+  "catalog": "benchmarks.json",
+  "catalog_version": "2027-01-01",
+  "runners": {
+    "speech-fc": "speech-fc",
+    "fdb-v3": "fdb-v3-probe"
+  },
+  "fixtures": {
+    "speech-fc": {
+      "data": "speech-fc/manifest.jsonl",
+      "predictions": "speech-fc/predictions.jsonl"
+    }
+  },
+  "required": {
+    "speech-fc": [
+      "audio_input",
+      "tool_calling"
+    ],
+    "fdb-v3": [
+      "audio_input",
+      "tool_calling",
+      "duplex",
+      "mock_tool_reply"
+    ]
+  },
+  "protocols": {
+    "fdb-v3": "fdb-v3-local-tool-probe-v1"
+  }
+}

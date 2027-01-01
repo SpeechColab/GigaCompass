@@ -1,0 +1,5 @@
+metric,value
+group_scores_100.duplex-ledger,50.0
+metrics.counts.latest_value.correct,1
+metrics.counts.latest_value.total,2
+metrics.ratios.latest_value,0.5

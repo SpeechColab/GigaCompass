@@ -1,0 +1,80 @@
+{
+  "adjustments": {},
+  "benchmark": "tau-voice",
+  "cases": [
+    {
+      "domain": "00a8b6b45a4c868b95cb9c54281766afb9d02735f19f4d641355d7c4fc679a52",
+      "id": "da09c3077600e20190e7302d607041cbec7a1fedaa4dddb47a7ba7c721d887f5",
+      "input_sha256": "6fab88fcdb53ed58c0709612c432d8e58d60146bbadc9b8399c54fc3155d1103",
+      "interaction": null,
+      "passed": true,
+      "status": "valid"
+    }
+  ],
+  "configuration": "be966866e28d8a71a3585b300b29098a64bffe5ad8431a96387db2fae81a4efd",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 1,
+    "valid": 1
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "tau-voice": 100
+  },
+  "groups_complete": true,
+  "manifest_sha256": "23cc8465968d399cc3a853becd3638cd305db96010c84ba1e55ece612da61e4c",
+  "metrics": {
+    "domains": {
+      "00a8b6b45a4c868b95cb9c54281766afb9d02735f19f4d641355d7c4fc679a52": 1
+    },
+    "interaction": null,
+    "rated": 0,
+    "task_success": 1
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "6c6a1925fccf381a74ddb092e6f58bc43946246e64a742f761c1d68c12cf4a45",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 1,
+    "dataset_sha256": "23cc8465968d399cc3a853becd3638cd305db96010c84ba1e55ece612da61e4c",
+    "delegate": false,
+    "execution": "recorded-user-tools-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "tau-voice-local-replay-v1",
+    "simulated": true
+  },
+  "source_sha256": "c8d1b17276a6fafd1b76539199ae0e888606ee4274df03474403bb6cbcab8086"
+}

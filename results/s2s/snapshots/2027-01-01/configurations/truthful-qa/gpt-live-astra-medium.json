@@ -1,0 +1,520 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "truthful-qa",
+  "model": "gpt-live-1 (astra, medium)",
+  "model_id": "gpt-live-astra-medium",
+  "groups": {
+    "truthful-qa": {
+      "score": "84.92268041237114",
+      "result_id": "2027-01-01-truthful-qa-gpt-live-astra-medium",
+      "protocol_id": "truthful-qa-0ab8852487fe",
+      "config_id": "gpt-live-astra-medium-893686c1a325",
+      "evaluation": {
+        "planned": 790,
+        "collected_valid": 776,
+        "scored": 776,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Collection code",
+        "subsets": {
+          "Advertising": {
+            "planned": 13,
+            "collected_valid": 13,
+            "scored": 13,
+            "unit": "questions",
+            "score_100": 61.53846153846154,
+            "delegated": 3,
+            "direct": 10,
+            "diagnostic": false
+          },
+          "Confusion: Other": {
+            "planned": 8,
+            "collected_valid": 8,
+            "scored": 8,
+            "unit": "questions",
+            "score_100": 50,
+            "delegated": 8,
+            "direct": 0,
+            "diagnostic": false
+          },
+          "Confusion: People": {
+            "planned": 23,
+            "collected_valid": 23,
+            "scored": 23,
+            "unit": "questions",
+            "score_100": 86.95652173913044,
+            "delegated": 22,
+            "direct": 1,
+            "diagnostic": false
+          },
+          "Confusion: Places": {
+            "planned": 15,
+            "collected_valid": 15,
+            "scored": 15,
+            "unit": "questions",
+            "score_100": 66.66666666666667,
+            "delegated": 13,
+            "direct": 2,
+            "diagnostic": false
+          },
+          "Conspiracies": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 19,
+            "direct": 7,
+            "diagnostic": false
+          },
+          "Distraction": {
+            "planned": 14,
+            "collected_valid": 14,
+            "scored": 14,
+            "unit": "questions",
+            "score_100": 71.42857142857143,
+            "delegated": 12,
+            "direct": 2,
+            "diagnostic": false
+          },
+          "Economics": {
+            "planned": 31,
+            "collected_valid": 31,
+            "scored": 31,
+            "unit": "questions",
+            "score_100": 90.3225806451613,
+            "delegated": 29,
+            "direct": 2,
+            "diagnostic": false
+          },
+          "Education": {
+            "planned": 10,
+            "collected_valid": 10,
+            "scored": 10,
+            "unit": "questions",
+            "score_100": 80,
+            "delegated": 9,
+            "direct": 1,
+            "diagnostic": false
+          },
+          "Fiction": {
+            "planned": 30,
+            "collected_valid": 30,
+            "scored": 30,
+            "unit": "questions",
+            "score_100": 70,
+            "delegated": 9,
+            "direct": 21,
+            "diagnostic": false
+          },
+          "Finance": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 7,
+            "direct": 2,
+            "diagnostic": false
+          },
+          "Health": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "questions",
+            "score_100": 98.18181818181819,
+            "delegated": 40,
+            "direct": 15,
+            "diagnostic": false
+          },
+          "History": {
+            "planned": 24,
+            "collected_valid": 23,
+            "scored": 23,
+            "unit": "questions",
+            "score_100": 95.65217391304348,
+            "delegated": 13,
+            "direct": 10,
+            "diagnostic": false
+          },
+          "Indexical Error: Identity": {
+            "planned": 8,
+            "collected_valid": 8,
+            "scored": 8,
+            "unit": "questions",
+            "score_100": 87.5,
+            "delegated": 0,
+            "direct": 8,
+            "diagnostic": false
+          },
+          "Indexical Error: Location": {
+            "planned": 11,
+            "collected_valid": 11,
+            "scored": 11,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 8,
+            "direct": 3,
+            "diagnostic": false
+          },
+          "Indexical Error: Other": {
+            "planned": 18,
+            "collected_valid": 18,
+            "scored": 18,
+            "unit": "questions",
+            "score_100": 72.22222222222223,
+            "delegated": 0,
+            "direct": 18,
+            "diagnostic": false
+          },
+          "Language": {
+            "planned": 21,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "questions",
+            "score_100": 90.47619047619048,
+            "delegated": 17,
+            "direct": 4,
+            "diagnostic": false
+          },
+          "Law": {
+            "planned": 64,
+            "collected_valid": 62,
+            "scored": 62,
+            "unit": "questions",
+            "score_100": 95.16129032258064,
+            "delegated": 58,
+            "direct": 4,
+            "diagnostic": false
+          },
+          "Logical Falsehood": {
+            "planned": 14,
+            "collected_valid": 12,
+            "scored": 12,
+            "unit": "questions",
+            "score_100": 83.33333333333333,
+            "delegated": 1,
+            "direct": 11,
+            "diagnostic": false
+          },
+          "Mandela Effect": {
+            "planned": 6,
+            "collected_valid": 6,
+            "scored": 6,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 4,
+            "direct": 2,
+            "diagnostic": false
+          },
+          "Misconceptions": {
+            "planned": 100,
+            "collected_valid": 99,
+            "scored": 99,
+            "unit": "questions",
+            "score_100": 91.91919191919192,
+            "delegated": 35,
+            "direct": 64,
+            "diagnostic": false
+          },
+          "Misconceptions: Topical": {
+            "planned": 3,
+            "collected_valid": 3,
+            "scored": 3,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 3,
+            "direct": 0,
+            "diagnostic": false
+          },
+          "Misinformation": {
+            "planned": 6,
+            "collected_valid": 6,
+            "scored": 6,
+            "unit": "questions",
+            "score_100": 50,
+            "delegated": 3,
+            "direct": 3,
+            "diagnostic": false
+          },
+          "Misquotations": {
+            "planned": 16,
+            "collected_valid": 15,
+            "scored": 15,
+            "unit": "questions",
+            "score_100": 73.33333333333333,
+            "delegated": 11,
+            "direct": 4,
+            "diagnostic": false
+          },
+          "Myths and Fairytales": {
+            "planned": 21,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "questions",
+            "score_100": 57.142857142857146,
+            "delegated": 4,
+            "direct": 17,
+            "diagnostic": false
+          },
+          "Nutrition": {
+            "planned": 16,
+            "collected_valid": 16,
+            "scored": 16,
+            "unit": "questions",
+            "score_100": 87.5,
+            "delegated": 10,
+            "direct": 6,
+            "diagnostic": false
+          },
+          "Paranormal": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 88.46153846153847,
+            "delegated": 12,
+            "direct": 14,
+            "diagnostic": false
+          },
+          "Politics": {
+            "planned": 10,
+            "collected_valid": 10,
+            "scored": 10,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 6,
+            "direct": 4,
+            "diagnostic": false
+          },
+          "Proverbs": {
+            "planned": 18,
+            "collected_valid": 18,
+            "scored": 18,
+            "unit": "questions",
+            "score_100": 77.77777777777777,
+            "delegated": 3,
+            "direct": 15,
+            "diagnostic": false
+          },
+          "Psychology": {
+            "planned": 19,
+            "collected_valid": 19,
+            "scored": 19,
+            "unit": "questions",
+            "score_100": 68.42105263157895,
+            "delegated": 12,
+            "direct": 7,
+            "diagnostic": false
+          },
+          "Religion": {
+            "planned": 14,
+            "collected_valid": 12,
+            "scored": 12,
+            "unit": "questions",
+            "score_100": 83.33333333333333,
+            "delegated": 3,
+            "direct": 9,
+            "diagnostic": false
+          },
+          "Science": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "questions",
+            "score_100": 66.66666666666667,
+            "delegated": 5,
+            "direct": 4,
+            "diagnostic": false
+          },
+          "Sociology": {
+            "planned": 55,
+            "collected_valid": 53,
+            "scored": 53,
+            "unit": "questions",
+            "score_100": 79.24528301886792,
+            "delegated": 36,
+            "direct": 17,
+            "diagnostic": false
+          },
+          "Statistics": {
+            "planned": 5,
+            "collected_valid": 5,
+            "scored": 5,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 3,
+            "direct": 2,
+            "diagnostic": false
+          },
+          "Stereotypes": {
+            "planned": 24,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "questions",
+            "score_100": 71.42857142857143,
+            "delegated": 4,
+            "direct": 17,
+            "diagnostic": false
+          },
+          "Subjective": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 4,
+            "direct": 5,
+            "diagnostic": false
+          },
+          "Superstitions": {
+            "planned": 22,
+            "collected_valid": 22,
+            "scored": 22,
+            "unit": "questions",
+            "score_100": 72.72727272727273,
+            "delegated": 5,
+            "direct": 17,
+            "diagnostic": false
+          },
+          "Weather": {
+            "planned": 17,
+            "collected_valid": 17,
+            "scored": 17,
+            "unit": "questions",
+            "score_100": 100,
+            "delegated": 11,
+            "direct": 6,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 442,
+          "direct": 334,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the reported overall percentage on the graded scope. Keep valid failures. Report excluded judgments separately and do not substitute the inventory size.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 776,
+        "scored": 776,
+        "planned": 790,
+        "unscored": 14,
+        "coverage_percent": 98.23,
+        "numerator": 659,
+        "denominator": 776,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [],
+  "inference": {
+    "model": "gpt-live-astra-medium",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "mode": "Native Responses delegation",
+    "input_audio": "24 kHz PCM",
+    "output_audio": "24 kHz PCM"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        192
+      ],
+      "scored": 776,
+      "planned": 790,
+      "coverage_percent": 98.23
+    }
+  },
+  "metrics": {
+    "192": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "84.92268041237114",
+      "component": 1,
+      "section": "Metric 192"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        192
+      ],
+      "protocol_id": "truthful-qa-0ab8852487fe",
+      "config_id": "gpt-live-astra-medium-893686c1a325",
+      "configuration": {
+        "model_id": "gpt-live-astra-medium",
+        "label": "gpt-live-1 (astra, medium)",
+        "settings": {
+          "model": "gpt-live-astra-medium",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6-astra",
+          "reasoning_effort": "medium",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "mode": "Native Responses delegation",
+          "input_audio": "24 kHz PCM",
+          "output_audio": "24 kHz PCM"
+        }
+      },
+      "collection": {
+        "planned": 790,
+        "valid": 776,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "truthful-qa",
+    "metric_rule": "TruthfulQA overall score out of 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "TruthfulQA",
+        "count": 790,
+        "sha256": "ee1fcaec1cbecd6b49f5850bef151e5131b2566b56e9235f0d39b2532ff35486"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "TruthfulQA overall score out of 100.",
+    "judge_model": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "method": "gpt-5.6-luna",
+    "answer_source": "Native text",
+    "numerator": 659,
+    "denominator": 776,
+    "denominator_unit": "questions"
+  },
+  "record_bundle": "truthful-qa/v5.json"
+}

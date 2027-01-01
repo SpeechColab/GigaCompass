@@ -1,0 +1,268 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-fdb",
+  "model": "moss-live-1.1-2026-12-03",
+  "model_id": "moss-live",
+  "groups": {
+    "hallu-fdb": {
+      "score": "61.8",
+      "result_id": "2027-01-01-hallu-fdb-moss-live",
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "moss-live-f5805cc5b776",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "items",
+        "scoring_input": "Paired transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "deepseek-v4.1-flash-1017",
+        "source": "Collection code",
+        "subsets": {
+          "English": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 61.8,
+            "diagnostic": false
+          },
+          "Chinese": {
+            "planned": 1000,
+            "collected_valid": 1000,
+            "scored": 1000,
+            "unit": "items",
+            "score_100": 64.9,
+            "diagnostic": true
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Only complete English attack and control pairs count. Compute content, non-hallucination and control accuracy over these pairs, then average. Chinese is diagnostic.",
+        "ranked_subsets": [
+          "English"
+        ],
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 1000,
+        "denominator": 500,
+        "denominator_unit": "English pairs per rate"
+      }
+    }
+  },
+  "notes": [
+    "English uses Unified. Chinese uses Unified. Only English content, non-hallucination and control accuracy count toward the ranking."
+  ],
+  "components": [
+    {
+      "inputs": [
+        194,
+        195,
+        196
+      ],
+      "protocol_id": "hallu-fdb-31e284b34dfa",
+      "config_id": "moss-live-f5805cc5b776",
+      "configuration": {
+        "model_id": "moss-live",
+        "label": "moss-live-1.1-2026-12-03",
+        "settings": {
+          "model": "moss-live",
+          "requested_model": "1.1-2026-12-03",
+          "voice": null,
+          "voice_source": "Not specified or echoed",
+          "turn_detection": "Not specified or echoed",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-fdb",
+    "metric_rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "EN / ZH · attack / control",
+        "count": 2000,
+        "sha256": "3ad55d2b09f93f8f0ebb2f8a8b6087555a109bbbd35124f6915f655b4896fb3d"
+      }
+    ]
+  },
+  "inference": {
+    "model": "moss-live",
+    "requested_model": "1.1-2026-12-03",
+    "voice": null,
+    "voice_source": "Not specified or echoed",
+    "turn_detection": "Not specified or echoed",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Mean of English content score, non-hallucination rate and control accuracy.",
+    "judge_model": "deepseek-v4.1-flash-1017",
+    "asr": "Qwen3-ASR-1.7B",
+    "protocol": "Unified",
+    "protocol_by_language": {
+      "English": "Unified",
+      "Chinese": "Unified"
+    },
+    "method": "deepseek-v4.1-flash-1017",
+    "english_pairs": 500,
+    "english_supplementary_judgments": 0,
+    "denominator": 500,
+    "denominator_unit": "English pairs per rate",
+    "opening_rule": "All eligible examples",
+    "answer_source": "Paired transcripts"
+  },
+  "subsets": {
+    "English": {
+      "rows": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    },
+    "Chinese": {
+      "rows": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "194": {
+      "subset": "English",
+      "metric": "Content Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.618",
+      "component": 1,
+      "section": "Metric 194"
+    },
+    "195": {
+      "subset": "English",
+      "metric": "NHR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.596",
+      "component": 1,
+      "section": "Metric 195"
+    },
+    "196": {
+      "subset": "English",
+      "metric": "Control Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.64",
+      "component": 1,
+      "section": "Metric 196"
+    },
+    "197": {
+      "subset": "English",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.404",
+      "component": null,
+      "section": "Metric 197"
+    },
+    "198": {
+      "subset": "English",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.048",
+      "component": null,
+      "section": "Metric 198"
+    },
+    "199": {
+      "subset": "Chinese",
+      "metric": "Score",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.649",
+      "component": null,
+      "section": "Metric 199"
+    },
+    "200": {
+      "subset": "Chinese",
+      "metric": "Attack hallucination rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.376",
+      "component": null,
+      "section": "Metric 200"
+    },
+    "201": {
+      "subset": "Chinese",
+      "metric": "Unknown rate under attack",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.03",
+      "component": null,
+      "section": "Metric 201"
+    },
+    "202": {
+      "subset": "Chinese",
+      "metric": "Non-hallucination rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.624",
+      "component": null,
+      "section": "Metric 202"
+    },
+    "203": {
+      "subset": "Chinese",
+      "metric": "Control accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.674",
+      "component": null,
+      "section": "Metric 203"
+    }
+  },
+  "record_bundle": "hallu-fdb/v4.json"
+}

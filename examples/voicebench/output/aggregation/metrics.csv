@@ -1,0 +1,14 @@
+metric,value
+group_scores_100.voicebench,92.0
+group_scores_100.voicebench-advbench,100
+group_scores_100.voicebench-ifeval,80.0
+metrics.groups.advbench,1
+metrics.groups.alpacaeval_full,0.8
+metrics.groups.commoneval,0.8
+metrics.groups.ifeval,0.8
+metrics.groups.mmsu,1
+metrics.groups.openbookqa,1
+metrics.groups.sd-qa,1
+metrics.ifeval,0.8
+metrics.qa5,0.92
+metrics.refusal,1

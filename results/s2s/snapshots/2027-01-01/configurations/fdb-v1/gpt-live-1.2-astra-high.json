@@ -1,0 +1,554 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "fdb-v1": {
+      "score": "74.56556696752776",
+      "result_id": "2027-01-01-fdb-v1-gpt-live-1.2-astra-high",
+      "protocol_id": "fdb-v1-3936135caa99",
+      "config_id": "gpt-live-1.2-astra-high-bafab460209d",
+      "evaluation": {
+        "planned": 535,
+        "collected_valid": 535,
+        "scored": 535,
+        "unit": "recordings",
+        "scoring_input": "Speech activity and time slots",
+        "asr": "No external ASR",
+        "evaluator": "Takeover rules",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "Candor Pause": {
+            "planned": 216,
+            "collected_valid": 216,
+            "scored": 216,
+            "unit": "recordings",
+            "diagnostic": false,
+            "score_100": 24.53703703703703,
+            "routing": {
+              "basis": "collected",
+              "delegated": 13,
+              "not_delegated": 203,
+              "confirmed_by_receipt": 13
+            }
+          },
+          "Smooth Turn-Taking": {
+            "planned": 119,
+            "collected_valid": 119,
+            "scored": 119,
+            "unit": "recordings",
+            "diagnostic": false,
+            "score_100": 99.15966386554622,
+            "routing": {
+              "basis": "collected",
+              "delegated": 7,
+              "not_delegated": 112,
+              "confirmed_by_receipt": 7
+            }
+          },
+          "Synthetic User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "recordings",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 42,
+              "not_delegated": 158,
+              "confirmed_by_receipt": 37
+            },
+            "overrides": {
+              "evaluator": "Takeover rules, response quality reported separately"
+            }
+          },
+          "Synthetic Pause": {
+            "planned": 137,
+            "collected_valid": 137,
+            "scored": 137,
+            "unit": "recordings",
+            "diagnostic": true,
+            "score_100": 45.25547445255474
+          },
+          "ICC Backchannel": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "recordings",
+            "diagnostic": true,
+            "score_100": 70.9090909090909
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 62,
+          "not_delegated": 473,
+          "confirmed_by_receipt": 57
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings by subset",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Compute each takeover rate on its own eligible recordings. Reverse pause only, then average three rates. Nominal sizes are 216, 119 and 200. The 55 ICC and 137 synthetic pauses are diagnostic.",
+        "ranked_subsets": [
+          "Candor Pause",
+          "Smooth Turn-Taking",
+          "Synthetic User Interruption"
+        ],
+        "planned": 535,
+        "collected_valid": 535,
+        "scored": 535,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Reverse only Candor Pause. Synthetic Pause and ICC Backchannel are separate diagnostics. Five delegations had no completion receipt."
+  ],
+  "subsets": {
+    "Candor Pause": {
+      "rows": [
+        95,
+        99
+      ],
+      "planned": 216,
+      "scored": 216,
+      "coverage_percent": 100.0
+    },
+    "Smooth Turn-Taking": {
+      "rows": [
+        96,
+        100,
+        101
+      ],
+      "planned": 119,
+      "scored": 119,
+      "coverage_percent": 100.0
+    },
+    "Synthetic User Interruption": {
+      "rows": [
+        97,
+        105,
+        106
+      ],
+      "planned": 200,
+      "scored": 200,
+      "coverage_percent": 100.0
+    },
+    "Synthetic Pause": {
+      "rows": [
+        98
+      ],
+      "planned": 137,
+      "scored": 137,
+      "coverage_percent": 100.0
+    },
+    "ICC Backchannel": {
+      "rows": [
+        102,
+        103,
+        104
+      ],
+      "planned": 55,
+      "scored": 55,
+      "coverage_percent": 100.0
+    },
+    "Candor Pause Handling": {
+      "rows": [
+        107
+      ],
+      "planned": 216,
+      "scored": 216,
+      "coverage_percent": 100.0
+    },
+    "Candor Smooth Turn-Taking": {
+      "rows": [
+        108,
+        109,
+        110,
+        114
+      ],
+      "planned": 119,
+      "scored": 119,
+      "coverage_percent": 100.0
+    },
+    "Backchannel": {
+      "rows": [
+        111,
+        112,
+        113
+      ],
+      "planned": 55,
+      "scored": 55,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "95": {
+      "subset": "Candor Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.7546296296296297",
+      "component": 1,
+      "section": "Metric 95"
+    },
+    "96": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.9915966386554622",
+      "component": 1,
+      "section": "Metric 96"
+    },
+    "97": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Synthetic interruption TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "1",
+      "component": 1,
+      "section": "Metric 97"
+    },
+    "98": {
+      "subset": "Synthetic Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.4525547445255474",
+      "component": null,
+      "section": "Metric 98"
+    },
+    "99": {
+      "subset": "Candor Pause",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.8287037037037037",
+      "component": null,
+      "section": "Metric 99"
+    },
+    "100": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.4650847457627187",
+      "component": null,
+      "section": "Metric 100"
+    },
+    "101": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.4745762711864407",
+      "component": null,
+      "section": "Metric 101"
+    },
+    "102": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Listening TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.7090909090909091",
+      "component": null,
+      "section": "Metric 102"
+    },
+    "103": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Frequency",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.07373956764842753",
+      "component": null,
+      "section": "Metric 103"
+    },
+    "104": {
+      "subset": "ICC Backchannel",
+      "metric": "Timing JS Distance",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7729986846109392",
+      "component": null,
+      "section": "Metric 104"
+    },
+    "105": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Post-Interruption Response Quality",
+      "scale": "0–5",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "4.595",
+      "component": null,
+      "section": "Metric 105"
+    },
+    "106": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Interruption Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.1012",
+      "component": null,
+      "section": "Metric 106"
+    },
+    "107": {
+      "subset": "Candor Pause Handling",
+      "metric": "Takeover Rate（text-only）",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.6944444444444444",
+      "component": null,
+      "section": "Metric 107"
+    },
+    "108": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Latency (s)",
+      "scale": "s",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.5735593220339076",
+      "component": null,
+      "section": "Metric 108"
+    },
+    "109": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.4576271186440678",
+      "component": null,
+      "section": "Metric 109"
+    },
+    "110": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9915966386554622",
+      "component": null,
+      "section": "Metric 110"
+    },
+    "111": {
+      "subset": "Backchannel",
+      "metric": "Text-only TOR Mean",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.3818181818181818",
+      "component": null,
+      "section": "Metric 111"
+    },
+    "112": {
+      "subset": "Backchannel",
+      "metric": "Text-only Frequency (/s)",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1686220228895924",
+      "component": null,
+      "section": "Metric 112"
+    },
+    "113": {
+      "subset": "Backchannel",
+      "metric": "Text-only JS Distance",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.7359132831090569",
+      "component": null,
+      "section": "Metric 113"
+    },
+    "114": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9915966386554622",
+      "component": null,
+      "section": "Metric 114"
+    }
+  },
+  "record_bundle": "fdb-v1/v5.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S including silence",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "fdb-v1",
+    "metric_rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Candor Pause Handling",
+        "count": 216,
+        "sha256": "1e12dc9619d7f2d00e5e5277d9aa9f51c40098b352f22e56c220cac2dc839c22"
+      },
+      {
+        "subset": "Candor Turn-Taking",
+        "count": 119,
+        "sha256": "61734feede6116f35ae067c2214083cc637c3b845f1887f09b29aedc6cadfcf4"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "method": "Takeover rules",
+    "asr": "No external ASR",
+    "answer_source": "Speech activity and time slots"
+  },
+  "components": [
+    {
+      "inputs": [
+        95,
+        96,
+        97
+      ],
+      "protocol_id": "fdb-v1-3936135caa99",
+      "config_id": "gpt-live-1.2-astra-high-bafab460209d",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S including silence",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 535,
+        "valid": 535,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "observations": {
+    "98": {
+      "count": 137,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "99": {
+      "count": 216,
+      "unit": "recordings",
+      "method": "Eligible recordings in this scenario."
+    },
+    "100": {
+      "count": 118,
+      "unit": "recordings",
+      "method": "Detected takeovers."
+    },
+    "101": {
+      "count": 118,
+      "unit": "recordings",
+      "method": "Detected takeovers."
+    },
+    "102": {
+      "count": 55,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "103": {
+      "count": 55,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "104": {
+      "count": 55,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "105": {
+      "count": 200,
+      "unit": "recordings",
+      "method": "Eligible recordings in this scenario."
+    },
+    "106": {
+      "count": 200,
+      "unit": "recordings",
+      "method": "Eligible recordings in this scenario."
+    },
+    "107": {
+      "count": 216,
+      "unit": "recordings",
+      "method": "Eligible recordings in this scenario."
+    },
+    "108": {
+      "count": 118,
+      "unit": "recordings",
+      "method": "Detected takeovers."
+    },
+    "109": {
+      "count": 118,
+      "unit": "recordings",
+      "method": "Detected takeovers."
+    },
+    "110": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Eligible recordings in this scenario."
+    },
+    "111": {
+      "count": 55,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "112": {
+      "count": 55,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "113": {
+      "count": 55,
+      "unit": "recordings",
+      "method": "Separate diagnostic set."
+    },
+    "114": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Eligible recordings in this scenario."
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "tau-voice",
+  "model": "qwen-audio-3.1-realtime-plus",
+  "model_id": "qwen-audio-3.1-realtime-plus",
+  "groups": {
+    "tau-voice": {
+      "score": "67.26618705035972",
+      "result_id": "2027-01-01-tau-voice-qwen-audio-3.1-realtime-plus",
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "qwen-audio-3.1-realtime-plus-e939d6cd1c97",
+      "evaluation": {
+        "planned": 278,
+        "collected_valid": 278,
+        "scored": 278,
+        "unit": "questions",
+        "scoring_input": "Trajectory and environment state",
+        "asr": "No external ASR",
+        "evaluator": "Native task reward",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "Airline": {
+            "planned": 50,
+            "collected_valid": 50,
+            "scored": 50,
+            "unit": "questions",
+            "score_100": 46.0,
+            "diagnostic": false
+          },
+          "Retail": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 61.4,
+            "diagnostic": false
+          },
+          "Telecom": {
+            "planned": 114,
+            "collected_valid": 114,
+            "scored": 114,
+            "unit": "questions",
+            "score_100": 82.46,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "tasks",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the version 1.0 task completion rate over scored tasks. Keep failed valid tasks. Other trial or version summaries are diagnostic.",
+        "ranked_subsets": [
+          "Completion · 1.0"
+        ],
+        "scored": 278,
+        "planned": 278,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "collected_valid": 278
+      }
+    }
+  },
+  "notes": [],
+  "inference": {
+    "model": "qwen-audio-3.1-realtime-plus",
+    "requested_model": "qwen-audio-3.1-realtime-plus",
+    "voice": "longanqian_v3.1",
+    "voice_source": "Run configuration",
+    "turn_detection": "smart_turn_v2",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-3.1-realtime-plus",
+    "mode": "Direct realtime"
+  },
+  "subsets": {
+    "Completion · 1.0": {
+      "rows": [
+        75
+      ],
+      "scored": 278,
+      "planned": 278,
+      "coverage_percent": 100.0
+    },
+    "Airline": {
+      "rows": [
+        76
+      ],
+      "scored": 50,
+      "planned": 50,
+      "coverage_percent": 100.0
+    },
+    "Retail": {
+      "rows": [
+        77
+      ],
+      "scored": 114,
+      "planned": 114,
+      "coverage_percent": 100.0
+    },
+    "Telecom": {
+      "rows": [
+        78
+      ],
+      "scored": 114,
+      "planned": 114,
+      "coverage_percent": 100.0
+    },
+    "Overall": {
+      "rows": [
+        79,
+        80
+      ],
+      "scored": 278,
+      "planned": 278,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "75": {
+      "subset": "Completion · 1.0",
+      "metric": "Task Success Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6726618705035972",
+      "component": 1,
+      "section": "Metric 75"
+    },
+    "76": {
+      "subset": "Airline",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.46",
+      "component": null,
+      "section": "Metric 76"
+    },
+    "77": {
+      "subset": "Retail",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6140350877192983",
+      "component": null,
+      "section": "Metric 77"
+    },
+    "78": {
+      "subset": "Telecom",
+      "metric": "Pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8245614035087719",
+      "component": null,
+      "section": "Metric 78"
+    },
+    "79": {
+      "subset": "Overall",
+      "metric": "Passes",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "187",
+      "component": null,
+      "section": "Metric 79"
+    },
+    "80": {
+      "subset": "Overall",
+      "metric": "Valid items",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "278",
+      "component": null,
+      "section": "Metric 80"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        75
+      ],
+      "protocol_id": "tau-voice-9331f2b58656",
+      "config_id": "qwen-audio-3.1-realtime-plus-e939d6cd1c97",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-realtime-plus",
+        "label": "qwen-audio-3.1-realtime-plus",
+        "settings": {
+          "model": "qwen-audio-3.1-realtime-plus",
+          "requested_model": "qwen-audio-3.1-realtime-plus",
+          "voice": "longanqian_v3.1",
+          "voice_source": "Run configuration",
+          "turn_detection": "smart_turn_v2",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-3.1-realtime-plus",
+          "mode": "Direct realtime"
+        }
+      },
+      "collection": {
+        "planned": 278,
+        "valid": 278,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "tau-voice",
+    "metric_rule": "Version 1.0 task completion rate × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Tau2Bench · Base 278",
+        "count": 278,
+        "sha256": "383cf6f2f8ce24c1be180c39aff51226c4b8176b2094ac0329c149158ae31ed4"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Version 1.0 task completion rate × 100.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Native task reward",
+    "trials": 1,
+    "answer_source": "Trajectory and environment state"
+  },
+  "record_bundle": "tau-voice/v4.json"
+}

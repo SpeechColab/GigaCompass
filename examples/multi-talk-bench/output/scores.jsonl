@@ -1,0 +1,2 @@
+{"group":"single","groups":{},"id":"case-1","input_sha256":"f8cd0b6a4ee6b5f48b5f95c339da22c3b54a9126b26636f3b16eaa841bb7f141","retry":1,"sample_sha256":"f8cd0b6a4ee6b5f48b5f95c339da22c3b54a9126b26636f3b16eaa841bb7f141","silent":1,"status":"valid","value":0}
+{"group":"single","groups":{},"id":"case-2","input_sha256":"7862a3b439c8073b667bb050fe5e83c9c64e6e5683f935225b8c9a8f58e5997b","retry":0,"sample_sha256":"7862a3b439c8073b667bb050fe5e83c9c64e6e5683f935225b8c9a8f58e5997b","silent":0,"status":"valid","value":80}

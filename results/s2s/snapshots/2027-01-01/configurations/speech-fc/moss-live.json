@@ -1,0 +1,352 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "speech-fc",
+  "model": "moss-live-1.1-2026-12-03",
+  "model_id": "moss-live",
+  "groups": {
+    "speech-fc": {
+      "score": "74.85564304461943",
+      "result_id": "2027-01-01-speech-fc-moss-live",
+      "protocol_id": "speech-fc-3285c7499dc9",
+      "config_id": "moss-live-2c65e37d31b2",
+      "evaluation": {
+        "planned": 1914,
+        "collected_valid": 1905,
+        "scored": 1905,
+        "unit": "questions",
+        "scoring_input": "Native tool events",
+        "asr": "No external ASR",
+        "evaluator": "Strict SpeechFC matching",
+        "source": "Collection code",
+        "subsets": {
+          "BFCL_Single": {
+            "planned": 578,
+            "collected_valid": 578,
+            "scored": 578,
+            "unit": "questions",
+            "score_100": 86.67820069204151,
+            "delegated": 0,
+            "direct": 578,
+            "diagnostic": false
+          },
+          "BFCL_Parallel": {
+            "planned": 372,
+            "collected_valid": 372,
+            "scored": 372,
+            "unit": "questions",
+            "score_100": 69.35483870967742,
+            "delegated": 0,
+            "direct": 372,
+            "diagnostic": false
+          },
+          "ACEBench_Single": {
+            "planned": 208,
+            "collected_valid": 207,
+            "scored": 207,
+            "unit": "questions",
+            "score_100": 57.48792270531401,
+            "delegated": 0,
+            "direct": 207,
+            "diagnostic": false
+          },
+          "ACEBench_Parallel": {
+            "planned": 88,
+            "collected_valid": 88,
+            "scored": 88,
+            "unit": "questions",
+            "score_100": 37.5,
+            "delegated": 0,
+            "direct": 88,
+            "diagnostic": false
+          },
+          "SmartInteract": {
+            "planned": 668,
+            "collected_valid": 660,
+            "scored": 660,
+            "unit": "questions",
+            "score_100": 78.03030303030303,
+            "delegated": 0,
+            "direct": 660,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 0,
+          "direct": 1905,
+          "silent_without_delegation": 0
+        }
+      },
+      "comparison": "1,905/1,914 scored (99.53%) · 9 technical skips",
+      "sample_accounting": {
+        "unit": "requests",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use scored requests. A missing call or invalid argument in a completed answer is a failed request. Exclude documented technical skips. Diagnostic tool counts can overlap.",
+        "ranked_subsets": [
+          "Overall · ranked"
+        ],
+        "collected_valid": 1905,
+        "scored": 1905,
+        "planned": 1914,
+        "unscored": 9,
+        "coverage_percent": 99.53,
+        "numerator": 1426,
+        "denominator": 1905,
+        "denominator_unit": "questions",
+        "exclusion_reason": "Nine technical skips after retries. Two recovered responses count as incorrect."
+      }
+    }
+  },
+  "notes": [
+    "1,426 correct out of 1,905 scored. Nine skipped requests affect only this profile."
+  ],
+  "components": [
+    {
+      "inputs": [
+        51
+      ],
+      "protocol_id": "speech-fc-3285c7499dc9",
+      "config_id": "moss-live-2c65e37d31b2",
+      "configuration": {
+        "model_id": "moss-live",
+        "label": "moss-live-1.1-2026-12-03",
+        "settings": {
+          "model": "moss-live",
+          "requested_model": "1.1-2026-12-03",
+          "voice": null,
+          "voice_source": "Not specified or echoed",
+          "turn_detection": "Not specified or echoed",
+          "response_mode": "S2S with tools",
+          "delegation": "Server-managed",
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Managed by service, not echoed",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 1914,
+        "valid": 1905,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "speech-fc",
+    "metric_rule": "Tool call accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "SpeechFC",
+        "count": 1914,
+        "sha256": "eab5bf7aaa15e0012a5af79a77c371e859cbf43e94b84eb01c390e75dbc055a2"
+      }
+    ]
+  },
+  "inference": {
+    "model": "moss-live",
+    "requested_model": "1.1-2026-12-03",
+    "voice": null,
+    "voice_source": "Not specified or echoed",
+    "turn_detection": "Not specified or echoed",
+    "response_mode": "S2S with tools",
+    "delegation": "Server-managed",
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Managed by service, not echoed",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Tool call accuracy.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "correct": 1426,
+    "scored": 1905,
+    "planned": 1914,
+    "technical_skips": {
+      "ACEBench_Single": 1,
+      "SmartInteract": 8
+    },
+    "method": "Strict SpeechFC matching",
+    "exclusion_reason": "Nine technical skips after retries. Two recovered responses count as incorrect.",
+    "numerator": 1426,
+    "denominator": 1905,
+    "denominator_unit": "questions",
+    "answer_source": "Native tool events"
+  },
+  "subsets": {
+    "Overall · ranked": {
+      "rows": [
+        51
+      ],
+      "planned": 1914,
+      "scored": 1905,
+      "coverage_percent": 99.53
+    },
+    "BFCL_Single": {
+      "rows": [
+        52
+      ],
+      "planned": 578,
+      "scored": 578,
+      "coverage_percent": 100.0
+    },
+    "BFCL_Parallel": {
+      "rows": [
+        53
+      ],
+      "planned": 372,
+      "scored": 372,
+      "coverage_percent": 100.0
+    },
+    "ACEBench_Single": {
+      "rows": [
+        54
+      ],
+      "planned": 208,
+      "scored": 207,
+      "coverage_percent": 99.52
+    },
+    "ACEBench_Parallel": {
+      "rows": [
+        55
+      ],
+      "planned": 88,
+      "scored": 88,
+      "coverage_percent": 100.0
+    },
+    "SmartInteract": {
+      "rows": [
+        56
+      ],
+      "planned": 668,
+      "scored": 660,
+      "coverage_percent": 98.8
+    },
+    "Parallel total": {
+      "rows": [
+        57
+      ],
+      "planned": 460,
+      "scored": 460,
+      "coverage_percent": 100.0
+    },
+    "Tool use · micro average": {
+      "rows": [
+        58,
+        59,
+        60
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "51": {
+      "subset": "Overall · ranked",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "74.85564304461943",
+      "component": 1,
+      "section": "Metric 51"
+    },
+    "52": {
+      "subset": "BFCL_Single",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8667820069204152",
+      "component": null,
+      "section": "Metric 52"
+    },
+    "53": {
+      "subset": "BFCL_Parallel",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6935483870967742",
+      "component": null,
+      "section": "Metric 53"
+    },
+    "54": {
+      "subset": "ACEBench_Single",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.5748792270531401",
+      "component": null,
+      "section": "Metric 54"
+    },
+    "55": {
+      "subset": "ACEBench_Parallel",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.375",
+      "component": null,
+      "section": "Metric 55"
+    },
+    "56": {
+      "subset": "SmartInteract",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.7803030303030303",
+      "component": null,
+      "section": "Metric 56"
+    },
+    "57": {
+      "subset": "Parallel total",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6326086956521739",
+      "component": null,
+      "section": "Metric 57"
+    },
+    "58": {
+      "subset": "Tool use · micro average",
+      "metric": "micro_precision",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9930042751651769",
+      "component": null,
+      "section": "Metric 58"
+    },
+    "59": {
+      "subset": "Tool use · micro average",
+      "metric": "micro_recall",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9243849493487698",
+      "component": null,
+      "section": "Metric 59"
+    },
+    "60": {
+      "subset": "Tool use · micro average",
+      "metric": "micro_f1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9574667416151397",
+      "component": null,
+      "section": "Metric 60"
+    }
+  },
+  "record_bundle": "speech-fc/v5.json"
+}

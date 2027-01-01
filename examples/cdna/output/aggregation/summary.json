@@ -1,0 +1,33 @@
+{
+  "available": 1,
+  "benchmark": "cdna",
+  "collected": 1,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "cdna": 100
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 1,
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "all": 1
+    },
+    "mean": 1,
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 1,
+  "run_id": "demo",
+  "scorer": "cdna-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 1
+  },
+  "valid": 1
+}

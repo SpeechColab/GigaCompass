@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "gpt-live-astra-medium",
+  "display_name": "gpt-live-1 (astra, medium)",
+  "provider": "openai-live",
+  "provider_version": "1",
+  "model": "gpt-live-1",
+  "parameters": {
+    "voice": "marin",
+    "delegation": {
+      "type": "responses",
+      "backend": "gpt-6-astra",
+      "reasoning_effort": "medium"
+    }
+  },
+  "aliases": [
+    "gpt-live-1-astra-medium"
+  ]
+}

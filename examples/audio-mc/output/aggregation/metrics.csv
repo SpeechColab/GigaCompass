@@ -1,0 +1,8 @@
+metric,value
+group_scores_100.audio-mc,50.0
+metrics.apr,0.5
+metrics.ars,0.5
+metrics.axes.memory.apr,0.5
+metrics.axes.memory.ars,0.5
+metrics.axes.memory.n,2
+metrics.cues,1

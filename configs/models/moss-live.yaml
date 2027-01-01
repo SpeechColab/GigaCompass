@@ -1,0 +1,16 @@
+{
+  "id": "moss-live",
+  "model": "moss-live-1.1-2026-12-03",
+  "provider": "moss-live",
+  "provider_version": "1",
+  "revision": "duplex-probe-v1",
+  "capabilities": {
+    "audio_input": true,
+    "duplex": true,
+    "tool_calling": true,
+    "mock_tool_reply": true
+  },
+  "aliases": [
+    "moss-live-1.1-2026-12-03"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "available": 1,
+  "benchmark": "async-voice-bench",
+  "collected": 1,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "async-voice-bench": 100.0
+  },
+  "groups_complete": true,
+  "judge": "local-rules",
+  "judged": 1,
+  "metrics": {
+    "counts": {
+      "follow_up": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "groups": {
+      "all": 1
+    },
+    "mean": 1,
+    "ratios": {
+      "follow_up": 1.0
+    }
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 1,
+  "run_id": "demo",
+  "scorer": "async-voice-bench-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 1
+  },
+  "valid": 1
+}

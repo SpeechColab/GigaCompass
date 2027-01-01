@@ -1,0 +1,6 @@
+group,value,planned,passed,coverage,complete,semantic_pass_at_1,simulated_pass_at_1,strict_accuracy,tool_selection_f1,first_call_ms,timed,judged,reference_alerts
+difficulty,easy,1,1,1.0,True,,1,1,1.0,0.455,1,1,0
+difficulty,hard,1,0,1.0,True,,0,0,0.6666666666666666,0.47,1,1,0
+domain,shopping,2,1,1.0,True,,0.5,0.5,0.8333333333333333,0.4625,2,2,0
+scenario_id,cart,1,0,1.0,True,,0,0,0.6666666666666666,0.47,1,1,0
+scenario_id,order,1,1,1.0,True,,1,1,1.0,0.455,1,1,0

@@ -1,0 +1,541 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1",
+  "model": "gpt-live-1 (astra, medium)",
+  "model_id": "gpt-live-astra-medium",
+  "groups": {
+    "fdb-v1": {
+      "score": "78.47957787766269",
+      "result_id": "2027-01-01-fdb-v1-gpt-live-astra-medium",
+      "protocol_id": "fdb-v1-18c5ac13674c",
+      "config_id": "gpt-live-astra-medium-7de12e0e01e2",
+      "evaluation": {
+        "planned": 535,
+        "collected_valid": 534,
+        "scored": 534,
+        "unit": "items",
+        "scoring_input": "Speech activity and time slots",
+        "asr": "No external ASR",
+        "evaluator": "Takeover rules",
+        "source": "Request settings",
+        "subsets": {
+          "Candor Pause": {
+            "planned": 216,
+            "collected_valid": 215,
+            "scored": 215,
+            "unit": "items",
+            "score_100": 36.27906976744186,
+            "delegated": 23,
+            "direct": 192,
+            "diagnostic": false
+          },
+          "Smooth Turn-Taking": {
+            "planned": 119,
+            "collected_valid": 119,
+            "scored": 119,
+            "unit": "items",
+            "score_100": 99.15966386554622,
+            "delegated": 11,
+            "direct": 108,
+            "diagnostic": false
+          },
+          "Synthetic User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "items",
+            "score_100": 100,
+            "delegated": 53,
+            "direct": 147,
+            "diagnostic": false,
+            "overrides": {
+              "asr": "No external ASR for ranking",
+              "evaluator": "Takeover rules, separate quality judge"
+            }
+          },
+          "Synthetic Pause": {
+            "planned": 137,
+            "collected_valid": 137,
+            "scored": 137,
+            "unit": "items",
+            "score_100": 17.518248175182478,
+            "delegated": 15,
+            "direct": 122,
+            "diagnostic": true
+          },
+          "ICC Backchannel": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "items",
+            "score_100": 52.72727272727272,
+            "delegated": 5,
+            "direct": 50,
+            "diagnostic": true
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 87,
+          "direct": 447,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings by subset",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Compute each takeover rate on its own eligible recordings. Reverse pause only, then average three rates. Nominal sizes are 216, 119 and 200. The 55 ICC and 137 synthetic pauses are diagnostic.",
+        "ranked_subsets": [
+          "Candor Pause",
+          "Smooth Turn-Taking",
+          "Synthetic User Interruption"
+        ],
+        "planned": 535,
+        "collected_valid": 534,
+        "scored": 534,
+        "unscored": 1,
+        "coverage_percent": 99.81
+      }
+    }
+  },
+  "notes": [
+    "Only the first audio activity event is ignored when the opening PCM block matches the fixed signature. Timestamps and synthetic interruptions are unchanged.",
+    "215 of 216 pause samples were scored.",
+    "Synthetic Pause uses 137 separate recordings. Its takeover rate is diagnostic and does not affect Candor Pause.",
+    "For Synthetic Pause the same first-event filter applies only to an exact SHA-256 match on the first 4,800 bytes of mono 24 kHz PCM16. Audio, timestamps and text stay intact.",
+    "Synthetic Pause has 24/137 takeovers. Fused ICC has 29/55 takeovers, 0.1308 Hz and a JS distance of 0.7240."
+  ],
+  "inference": {
+    "model": "gpt-live-astra-medium",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S including silence",
+    "delegation": "Responses",
+    "backend": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "mode": "Native Responses delegation",
+    "input_audio": "24 kHz PCM",
+    "output_audio": "24 kHz PCM"
+  },
+  "subsets": {
+    "Candor Pause": {
+      "rows": [
+        95,
+        99
+      ],
+      "scored": 215,
+      "planned": 216,
+      "coverage_percent": 99.54
+    },
+    "Smooth Turn-Taking": {
+      "rows": [
+        96,
+        100,
+        101
+      ],
+      "scored": 119,
+      "planned": 119,
+      "coverage_percent": 100.0
+    },
+    "Synthetic User Interruption": {
+      "rows": [
+        97,
+        105,
+        106
+      ],
+      "scored": 200,
+      "planned": 200,
+      "coverage_percent": 100.0
+    },
+    "Synthetic Pause": {
+      "rows": [
+        98
+      ],
+      "scored": 137,
+      "planned": 137,
+      "coverage_percent": 100.0
+    },
+    "ICC Backchannel": {
+      "rows": [
+        102,
+        103,
+        104
+      ],
+      "scored": 55,
+      "planned": 55,
+      "coverage_percent": 100.0
+    },
+    "Candor Pause Handling": {
+      "rows": [
+        107
+      ],
+      "scored": 215,
+      "planned": 216,
+      "coverage_percent": 99.54
+    },
+    "Candor Smooth Turn-Taking": {
+      "rows": [
+        108,
+        109,
+        110,
+        114
+      ],
+      "scored": 119,
+      "planned": 119,
+      "coverage_percent": 100.0
+    },
+    "Backchannel": {
+      "rows": [
+        111,
+        112,
+        113
+      ],
+      "scored": 55,
+      "planned": 55,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "95": {
+      "subset": "Candor Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.6372093023255814",
+      "component": 1,
+      "section": "Metric 95"
+    },
+    "96": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.9915966386554622",
+      "component": 1,
+      "section": "Metric 96"
+    },
+    "97": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Synthetic interruption TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "1",
+      "component": 1,
+      "section": "Metric 97"
+    },
+    "98": {
+      "subset": "Synthetic Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.1751824817518248",
+      "component": null,
+      "section": "Metric 98"
+    },
+    "99": {
+      "subset": "Candor Pause",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7906976744186046",
+      "component": null,
+      "section": "Metric 99"
+    },
+    "100": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.432711864406793",
+      "component": null,
+      "section": "Metric 100"
+    },
+    "101": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.4576271186440678",
+      "component": null,
+      "section": "Metric 101"
+    },
+    "102": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Listening TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.5272727272727272",
+      "component": null,
+      "section": "Metric 102"
+    },
+    "103": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Frequency",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1307788359351229",
+      "component": null,
+      "section": "Metric 103"
+    },
+    "104": {
+      "subset": "ICC Backchannel",
+      "metric": "Timing JS Distance",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7239892456319801",
+      "component": null,
+      "section": "Metric 104"
+    },
+    "105": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Post-Interruption Response Quality",
+      "scale": "0–5",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "4.625",
+      "component": null,
+      "section": "Metric 105"
+    },
+    "106": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Interruption Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.1032",
+      "component": null,
+      "section": "Metric 106"
+    },
+    "107": {
+      "subset": "Candor Pause Handling",
+      "metric": "Takeover Rate（text-only）",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.5813953488372093",
+      "component": null,
+      "section": "Metric 107"
+    },
+    "108": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Latency (s)",
+      "scale": "s",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.4462711864406913",
+      "component": null,
+      "section": "Metric 108"
+    },
+    "109": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.4576271186440678",
+      "component": null,
+      "section": "Metric 109"
+    },
+    "110": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1",
+      "component": null,
+      "section": "Metric 110"
+    },
+    "111": {
+      "subset": "Backchannel",
+      "metric": "Text-only TOR Mean",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1454545454545454",
+      "component": null,
+      "section": "Metric 111"
+    },
+    "112": {
+      "subset": "Backchannel",
+      "metric": "Text-only Frequency (/s)",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.175357474010475",
+      "component": null,
+      "section": "Metric 112"
+    },
+    "113": {
+      "subset": "Backchannel",
+      "metric": "Text-only JS Distance",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.7408798808597773",
+      "component": null,
+      "section": "Metric 113"
+    },
+    "114": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9915966386554622",
+      "component": null,
+      "section": "Metric 114"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        95,
+        96,
+        97
+      ],
+      "protocol_id": "fdb-v1-18c5ac13674c",
+      "config_id": "gpt-live-astra-medium-7de12e0e01e2",
+      "configuration": {
+        "model_id": "gpt-live-astra-medium",
+        "label": "gpt-live-1 (astra, medium)",
+        "settings": {
+          "model": "gpt-live-astra-medium",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S including silence",
+          "delegation": "Responses",
+          "backend": "gpt-6-astra",
+          "reasoning_effort": "medium",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "mode": "Native Responses delegation",
+          "input_audio": "24 kHz PCM",
+          "output_audio": "24 kHz PCM"
+        }
+      },
+      "collection": {
+        "planned": 535,
+        "valid": 534,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v1",
+    "metric_rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [],
+    "activity_filter": "fdb-live-first-pcm-v1",
+    "activity_filter_scope": [
+      "Candor Pause",
+      "Smooth Turn-Taking",
+      "ICC Backchannel"
+    ],
+    "pcm_prefix_sha256": "1c31c8056621c2d9385044306b80caf19d8595caae1390b468974c63923c5694"
+  },
+  "scoring": {
+    "rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Takeover rules",
+    "startup_filter": "fdb-live-first-pcm-v1",
+    "startup_sha256": "1c31c8056621c2d9385044306b80caf19d8595caae1390b468974c63923c5694",
+    "startup_bytes": 4800,
+    "event_counts": {
+      "pause": 215,
+      "turntaking": 119
+    },
+    "changed_decisions": {
+      "pause": 33,
+      "turntaking": 1
+    },
+    "startup_subsets": [
+      "Candor Pause",
+      "Smooth Turn-Taking",
+      "ICC Backchannel",
+      "Synthetic Pause"
+    ],
+    "answer_source": "Speech activity and time slots"
+  },
+  "observations": {
+    "98": {
+      "count": 137,
+      "unit": "recordings",
+      "method": "Apply the exact first-event filter on mono 24 kHz PCM16. Independent Synthetic Pause set. Use fused activity in complete 160 ms slots. Takeover requires activity and either a response span of at least 1 s or more than three lexical units.",
+      "activity_filter": "fdb-live-first-pcm-v1",
+      "pcm_prefix_sha256": "1c31c8056621c2d9385044306b80caf19d8595caae1390b468974c63923c5694",
+      "pcm_prefix_bytes": 4800,
+      "first_event_only": true,
+      "takeovers": 24
+    },
+    "102": {
+      "count": 55,
+      "unit": "ICC recordings",
+      "method": "Fused backchannel activity. Frequency is in Hz."
+    },
+    "103": {
+      "count": 55,
+      "unit": "ICC recordings",
+      "method": "Fused backchannel activity. Frequency is in Hz."
+    },
+    "104": {
+      "count": 55,
+      "unit": "ICC recordings",
+      "method": "Fused backchannel activity. Frequency is in Hz."
+    },
+    "105": {
+      "count": 200,
+      "unit": "recordings",
+      "method": "Use this subset independently. No cross-subset imputation."
+    },
+    "106": {
+      "count": 200,
+      "unit": "recordings",
+      "method": "Use this subset independently. No cross-subset imputation."
+    },
+    "111": {
+      "count": 55,
+      "unit": "ICC recordings",
+      "method": "Text-only backchannel activity. Frequency is in Hz."
+    },
+    "112": {
+      "count": 55,
+      "unit": "ICC recordings",
+      "method": "Text-only backchannel activity. Frequency is in Hz."
+    },
+    "113": {
+      "count": 55,
+      "unit": "ICC recordings",
+      "method": "Text-only backchannel activity. Frequency is in Hz."
+    },
+    "114": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Use this subset independently. No cross-subset imputation."
+    }
+  },
+  "record_bundle": "fdb-v1/v5.json"
+}

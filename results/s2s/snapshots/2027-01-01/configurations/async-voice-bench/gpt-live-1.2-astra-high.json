@@ -1,0 +1,291 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "async-voice-bench",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "async-voice-bench": {
+      "score": "59.73754152823921",
+      "result_id": "2027-01-01-async-voice-bench-gpt-live-1.2-astra-high",
+      "protocol_id": "async-voice-bench-8957afd8c3c7",
+      "config_id": "gpt-live-1.2-astra-high-16dc7e7de245",
+      "evaluation": {
+        "planned": 100,
+        "collected_valid": 100,
+        "scored": 100,
+        "unit": "sessions",
+        "scoring_input": "Tool events and answer windows",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "Rules and episode judge gpt-5.2-2025-12-11",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {},
+        "routing": {
+          "basis": "collected",
+          "delegated": 100,
+          "not_delegated": 0,
+          "confirmed_by_receipt": 100
+        }
+      },
+      "sample_accounting": {
+        "unit": "episodes",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average episode Pass@1 and answered follow-ups divided by eligible follow-ups. A missing follow-up answer on an eligible question is a failure. Never use episodes as the question denominator.",
+        "ranked_subsets": [
+          "Asynchronous Tasks"
+        ],
+        "collected_valid": 100,
+        "scored": 100,
+        "planned": 100,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Two episodes were reviewed by the same judge with the evidence and timing requirements made explicit. Audio, programmed scores and rules stayed unchanged."
+  ],
+  "subsets": {
+    "Asynchronous Tasks": {
+      "rows": [
+        81,
+        82,
+        83
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Whole episode · all": {
+      "rows": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "81": {
+      "subset": "Asynchronous Tasks",
+      "metric": "Pass@1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.62",
+      "component": 1,
+      "section": "Metric 81"
+    },
+    "82": {
+      "subset": "Asynchronous Tasks",
+      "metric": "Follow-Up Answer Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.574750830564784",
+      "component": 1,
+      "section": "Metric 82"
+    },
+    "83": {
+      "subset": "Asynchronous Tasks",
+      "metric": "Follow-Up Latency (P50)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.49",
+      "component": null,
+      "section": "Metric 83"
+    },
+    "84": {
+      "subset": "Whole episode · all",
+      "metric": "Tool selection",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.908",
+      "component": null,
+      "section": "Metric 84"
+    },
+    "85": {
+      "subset": "Whole episode · all",
+      "metric": "Argument accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8946",
+      "component": null,
+      "section": "Metric 85"
+    },
+    "86": {
+      "subset": "Whole episode · all",
+      "metric": "Interaction success rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.11",
+      "component": null,
+      "section": "Metric 86"
+    },
+    "87": {
+      "subset": "Whole episode · all",
+      "metric": "Response quality",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.534",
+      "component": null,
+      "section": "Metric 87"
+    },
+    "88": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.5809",
+      "component": null,
+      "section": "Metric 88"
+    },
+    "89": {
+      "subset": "Whole episode · all",
+      "metric": "Follow-up latency P90 (s)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "23.93",
+      "component": null,
+      "section": "Metric 89"
+    },
+    "90": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness · dispatch",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.7805",
+      "component": null,
+      "section": "Metric 90"
+    },
+    "91": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness · wait",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.4701",
+      "component": null,
+      "section": "Metric 91"
+    },
+    "92": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness · delivery",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.535",
+      "component": null,
+      "section": "Metric 92"
+    },
+    "93": {
+      "subset": "Whole episode · all",
+      "metric": "Dispatch silence P50 (s)",
+      "scale": "s",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1.9",
+      "component": null,
+      "section": "Metric 93"
+    },
+    "94": {
+      "subset": "Whole episode · all",
+      "metric": "Overlaps per episode",
+      "scale": "/ ep",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.3",
+      "component": null,
+      "section": "Metric 94"
+    }
+  },
+  "record_bundle": "async-voice-bench/v4.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S with tools",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "async-voice-bench",
+    "metric_rule": "Pass@1 and follow-up answer rate, equally weighted.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "English · 100 episodes",
+        "count": 100,
+        "sha256": "4df0a8d6c088ef7bf579fe251c7da22f983f46a8606dcc5cd1eb4489e9049d29"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Pass@1 and follow-up answer rate, equally weighted.",
+    "method": "Rules and episode judge gpt-5.2-2025-12-11",
+    "asr": "Qwen3-ASR-1.7B",
+    "answer_source": "Tool events and answer windows",
+    "followups_answered": 173,
+    "followups": 301
+  },
+  "components": [
+    {
+      "inputs": [
+        81,
+        82
+      ],
+      "protocol_id": "async-voice-bench-8957afd8c3c7",
+      "config_id": "gpt-live-1.2-astra-high-16dc7e7de245",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S with tools",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 100,
+        "valid": 100,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ]
+}

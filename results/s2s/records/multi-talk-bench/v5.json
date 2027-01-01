@@ -1,0 +1,263 @@
+{
+  "schema_version": 2,
+  "benchmark_id": "multi-talk-bench",
+  "configurations": {
+    "qwen-audio-3.1-realtime-plus-4b2e22d13306": {
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "label": "qwen-audio-3.1-realtime-plus",
+      "settings": {
+        "model": "qwen-audio-3.1-realtime-plus",
+        "requested_model": "qwen-audio-3.1-realtime-plus",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 800 ms",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null,
+        "silence_ms": 800,
+        "session_model": "qwen-audio-3.1-realtime-plus",
+        "mode": {
+          "silence_duration_ms": 800,
+          "threshold": 0.5,
+          "type": "server_vad"
+        },
+        "input_audio": "pcm",
+        "output_audio": "pcm",
+        "keep_alive": true,
+        "request_scope": "accepted session requests and handshakes"
+      }
+    },
+    "gpt-realtime-2-a918fceca426": {
+      "model_id": "gpt-realtime-2",
+      "label": "gpt-realtime-2 (high)",
+      "settings": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Full or segmented sessions, server_vad 1000 ms",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "gpt-live-astra-medium-4c39ea8e850a": {
+      "model_id": "gpt-live-astra-medium",
+      "label": "gpt-live-1 (astra, medium)",
+      "settings": {
+        "model": "gpt-live-astra-medium",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "gpt-6-astra",
+        "reasoning_effort": "medium",
+        "effort_scope": "Backend",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "gpt-live-1",
+        "mode": "Native Responses delegation",
+        "single_session": 20,
+        "handoffs": 84,
+        "handoff_mode": "Text history in a new session"
+      }
+    },
+    "qwen-audio-3.1-realtime-flash-4c584c555964": {
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "label": "qwen-audio-3.1-realtime-flash",
+      "settings": {
+        "model": "qwen-audio-3.1-realtime-flash",
+        "requested_model": "qwen-audio-3.1-realtime-flash",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 800 ms",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null,
+        "silence_ms": 800,
+        "session_model": "qwen-audio-3.1-realtime-flash",
+        "mode": {
+          "silence_duration_ms": 800,
+          "threshold": 0.5,
+          "type": "server_vad"
+        },
+        "input_audio": "pcm",
+        "output_audio": "pcm",
+        "keep_alive": true,
+        "request_scope": "accepted session requests and handshakes"
+      }
+    },
+    "gpt-live-1-4d9ab1b57761": {
+      "model_id": "gpt-live-1",
+      "label": "gpt-live-1 (sol, low)",
+      "settings": {
+        "model": "gpt-live-1",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "gpt-6.1-sol",
+        "reasoning_effort": "low",
+        "effort_scope": "Backend",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "gpt-live-1",
+        "input_audio": {
+          "rate": 24000,
+          "type": "audio/pcm"
+        },
+        "output_audio": {
+          "rate": 24000,
+          "type": "audio/pcm"
+        },
+        "request_scope": "sampled session requests and handshakes"
+      }
+    },
+    "qwen-audio-3.1-live-35d402815d90": {
+      "model_id": "qwen-audio-3.1-live",
+      "label": "qwen-audio-3.1-live",
+      "settings": {
+        "model": "qwen-audio-3.1-live",
+        "requested_model": "qwen-audio-3.1-live",
+        "voice": "yunshu",
+        "voice_source": "Run configuration",
+        "turn_detection": "duplex",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "qwen4-max",
+        "reasoning_effort": null,
+        "effort_scope": "Not sent or echoed",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "qwen-audio-4.0-realtime-preview",
+        "mode": {
+          "type": "duplex"
+        },
+        "input_audio": "pcm",
+        "output_audio": "pcm",
+        "request_scope": "sampled session requests and handshakes"
+      }
+    },
+    "moss-live-f5805cc5b776": {
+      "model_id": "moss-live",
+      "label": "moss-live-1.1-2026-12-03",
+      "settings": {
+        "model": "moss-live",
+        "requested_model": "1.1-2026-12-03",
+        "voice": null,
+        "voice_source": "Not specified or echoed",
+        "turn_detection": "Not specified or echoed",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "seeduplex-3310e3751677": {
+      "model_id": "seeduplex",
+      "label": "seeduplex-1.2.6.1",
+      "settings": {
+        "model": "seeduplex",
+        "requested_model": "1.2.6.1",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "Run configuration",
+        "turn_detection": "Server turn detection, VAD not sent",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "1.2.6.1",
+        "input_audio": {
+          "rate": 16000,
+          "type": "pcm"
+        },
+        "output_audio": {
+          "rate": 24000,
+          "type": "pcm_s16le"
+        },
+        "request_scope": "sampled session requests and handshakes"
+      }
+    },
+    "doubao-seed-realtime-1.0-203b7ee8868c": {
+      "model_id": "doubao-seed-realtime-1.0",
+      "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+      "settings": {
+        "model": "doubao-seed-realtime-1.0",
+        "requested_model": "1.3.0.0",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "Run configuration",
+        "turn_detection": "Server turn detection, VAD not sent",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "1.3.0.0",
+        "mode": "Native front end",
+        "input_audio": "16 kHz PCM16",
+        "output_audio": "24 kHz PCM16",
+        "frontend": "Doubao-Seed-Realtime-1.0",
+        "single_session": 20,
+        "handoffs": 84,
+        "handoff_mode": "Native session history"
+      }
+    },
+    "gpt-live-1.2-astra-high-d6e3fa1f70b8": {
+      "model_id": "gpt-live-1.2-astra-high",
+      "label": "gpt-live-1.2 (astra, high)",
+      "settings": {
+        "model": "gpt-live-1.2-astra-high",
+        "requested_model": "gpt-live-1.2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (no explicit VAD threshold)",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "effort_scope": "Backend",
+        "temperature": null,
+        "top_p": null
+      }
+    }
+  },
+  "protocols": {
+    "multi-talk-bench-b3184602f116": {
+      "group_id": "multi-talk-bench",
+      "metric_rule": "Mean score across valid role sessions.",
+      "dataset_revision": null,
+      "scorer_revision": null,
+      "inventory_candidates": [
+        {
+          "subset": "Test · meeting × target role",
+          "count": 104,
+          "sha256": "8803e2aa0683da0d757720bee2146bd449092b20f1e4953d555ac95b3e903a95"
+        }
+      ]
+    }
+  }
+}

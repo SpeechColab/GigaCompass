@@ -1,0 +1,471 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v3",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "fdb-v3": {
+      "score": "60",
+      "result_id": "2027-01-01-fdb-v3-gpt-realtime-2",
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "gpt-realtime-2-4d49b6ad697e",
+      "evaluation": {
+        "planned": 100,
+        "collected_valid": 100,
+        "scored": 100,
+        "unit": "questions",
+        "scoring_input": "Native tool events",
+        "asr": "No ASR for ranking",
+        "evaluator": "gpt-4o-2024-11-20",
+        "source": "Recorded session results",
+        "subsets": {
+          "E-commerce": {
+            "planned": 29,
+            "collected_valid": 29,
+            "scored": 29,
+            "unit": "questions",
+            "score_100": 51.724137931034484,
+            "diagnostic": false
+          },
+          "Finance": {
+            "planned": 25,
+            "collected_valid": 25,
+            "scored": 25,
+            "unit": "questions",
+            "score_100": 96.0,
+            "diagnostic": false
+          },
+          "Housing": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 30.76923076923077,
+            "diagnostic": false
+          },
+          "Travel": {
+            "planned": 20,
+            "collected_valid": 20,
+            "scored": 20,
+            "unit": "questions",
+            "score_100": 65.0,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Pass@1 uses first-attempt tool success over eligible recordings. Count wrong or missing calls on valid turns as failures. Quality, timing and latency are diagnostics.",
+        "ranked_subsets": [
+          "Tool Use"
+        ],
+        "collected_valid": 100,
+        "scored": 100,
+        "planned": 100,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "60 of 100 semantic tool calls passed. Timing excludes nine early responses where required."
+  ],
+  "components": [
+    {
+      "inputs": [
+        61
+      ],
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "gpt-realtime-2-4d49b6ad697e",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms · threshold 0.5",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 100,
+        "valid": 100,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v3",
+    "metric_rule": "Tool call Pass@1 × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms · threshold 0.5",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Tool call Pass@1 × 100.",
+    "method": "gpt-4o-2024-11-20",
+    "asr": "No ASR for ranking",
+    "answer_source": "Native tool events",
+    "judge_model": "gpt-4o-2024-11-20",
+    "semantic_passes": 60,
+    "strict_passes": 46
+  },
+  "subsets": {
+    "Tool Use": {
+      "rows": [
+        61,
+        62,
+        63
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Response Quality": {
+      "rows": [
+        64
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Turn-Taking Dynamics": {
+      "rows": [
+        65,
+        66,
+        67
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Full duplex overall": {
+      "rows": [
+        68
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Tool use": {
+      "rows": [
+        69,
+        70
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "E-commerce": {
+      "rows": [
+        71
+      ],
+      "planned": 29,
+      "scored": 29,
+      "coverage_percent": 100.0
+    },
+    "Finance": {
+      "rows": [
+        72
+      ],
+      "planned": 25,
+      "scored": 25,
+      "coverage_percent": 100.0
+    },
+    "Housing": {
+      "rows": [
+        73
+      ],
+      "planned": 26,
+      "scored": 26,
+      "coverage_percent": 100.0
+    },
+    "Travel": {
+      "rows": [
+        74
+      ],
+      "planned": 20,
+      "scored": 20,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "61": {
+      "subset": "Tool Use",
+      "metric": "Tool-Use Success Rate (Pass@1)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.6",
+      "component": 1,
+      "section": "Metric 61"
+    },
+    "62": {
+      "subset": "Tool Use",
+      "metric": "Tool Selection F1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.95802",
+      "component": null,
+      "section": "Metric 62"
+    },
+    "63": {
+      "subset": "Tool Use",
+      "metric": "Argument Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.69169",
+      "component": null,
+      "section": "Metric 63"
+    },
+    "64": {
+      "subset": "Response Quality",
+      "metric": "Post-Tool Response Quality",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.88",
+      "component": null,
+      "section": "Metric 64"
+    },
+    "65": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Filler Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "97.8021978021978",
+      "component": null,
+      "section": "Metric 65"
+    },
+    "66": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Interruption Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "9.0",
+      "component": null,
+      "section": "Metric 66"
+    },
+    "67": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Turn-Taking Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "100.0",
+      "component": null,
+      "section": "Metric 67"
+    },
+    "68": {
+      "subset": "Full duplex overall",
+      "metric": "Completion latency (s)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "7.139340659340659",
+      "component": null,
+      "section": "Metric 68"
+    },
+    "69": {
+      "subset": "Tool use",
+      "metric": "Strict pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.46",
+      "component": null,
+      "section": "Metric 69"
+    },
+    "70": {
+      "subset": "Tool use",
+      "metric": "Exact argument precision",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.555",
+      "component": null,
+      "section": "Metric 70"
+    },
+    "71": {
+      "subset": "E-commerce",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.5172413793103449",
+      "component": null,
+      "section": "Metric 71"
+    },
+    "72": {
+      "subset": "Finance",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.96",
+      "component": null,
+      "section": "Metric 72"
+    },
+    "73": {
+      "subset": "Housing",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3076923076923077",
+      "component": null,
+      "section": "Metric 73"
+    },
+    "74": {
+      "subset": "Travel",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.65",
+      "component": null,
+      "section": "Metric 74"
+    }
+  },
+  "record_bundle": "fdb-v3/v5.json",
+  "observations": {
+    "64": {
+      "count": 100,
+      "unit": "recordings",
+      "method": "Response quality against the final user intent on all 100 recordings, including answers without a tool call.",
+      "numerator_or_sum": 88.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S with tools",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Parakeet TDT 0.6B v2 (NeMo 3.0.0) transcript and word timestamps",
+      "evaluator": "gpt-4o-2024-11-20 (temperature 0)",
+      "source": "Recorded session analysis"
+    },
+    "65": {
+      "count": 91,
+      "unit": "recordings",
+      "method": "Filler before key content. Excludes nine early responses.",
+      "numerator_or_sum": 89.0,
+      "operation": "percent",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S with tools",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Parakeet TDT 0.6B v2 (NeMo 3.0.0) transcript and word timestamps",
+      "evaluator": "gpt-4o-2024-11-20 (temperature 0)",
+      "source": "Recorded session analysis"
+    },
+    "66": {
+      "count": 100,
+      "unit": "recordings",
+      "method": "Model began before the user finished.",
+      "numerator_or_sum": 9.0,
+      "operation": "percent",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S with tools",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Parakeet TDT 0.6B v2 (NeMo 3.0.0) transcript and word timestamps",
+      "evaluator": "Word timing rules",
+      "source": "Recorded session analysis"
+    },
+    "67": {
+      "count": 100,
+      "unit": "recordings",
+      "method": "Fraction with a detected response.",
+      "numerator_or_sum": 100.0,
+      "operation": "percent",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S with tools",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Parakeet TDT 0.6B v2 (NeMo 3.0.0) transcript and word timestamps",
+      "evaluator": "Word timing rules",
+      "source": "Recorded session analysis"
+    },
+    "68": {
+      "count": 91,
+      "unit": "recordings",
+      "method": "Mean time from user offset to key content onset. Round each duration to milliseconds. Excludes nine early responses.",
+      "numerator_or_sum": 649.68,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S with tools",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Parakeet TDT 0.6B v2 (NeMo 3.0.0) transcript and word timestamps",
+      "evaluator": "gpt-4o-2024-11-20 (temperature 0)",
+      "source": "Recorded session analysis"
+    }
+  }
+}

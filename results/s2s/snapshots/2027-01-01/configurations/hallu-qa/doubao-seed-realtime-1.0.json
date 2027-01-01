@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-qa",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "hallu-qa": {
+      "score": "64.44444444444444",
+      "result_id": "2027-01-01-hallu-qa-doubao-seed-realtime-1.0",
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 450,
+        "scored": 450,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "Knowledge": {
+            "planned": 206,
+            "collected_valid": 206,
+            "scored": 206,
+            "unit": "questions",
+            "score_100": 60.19417475728155,
+            "diagnostic": false
+          },
+          "Misleading": {
+            "planned": 175,
+            "collected_valid": 175,
+            "scored": 175,
+            "unit": "questions",
+            "score_100": 69.71428571428571,
+            "diagnostic": false
+          },
+          "Misleading-hard": {
+            "planned": 69,
+            "collected_valid": 69,
+            "scored": 69,
+            "unit": "questions",
+            "score_100": 63.768115942028984,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide non-hallucinated answers by valid judgments. A hallucination scores zero and stays in the denominator. Pool item counts across categories. The inventory of 450 is not a guaranteed denominator.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 450,
+        "scored": 450,
+        "planned": 450,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "judged": 450,
+        "numerator": 290,
+        "denominator": 450,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server default, explicit final commit",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "input_audio": "16 kHz PCM16",
+    "output_audio": "24 kHz PCM16",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        191
+      ],
+      "scored": 450,
+      "planned": 450,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "191": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "64.44444444444444",
+      "component": 1,
+      "section": "Metric 191"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        191
+      ],
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server default, explicit final commit",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "input_audio": "16 kHz PCM16",
+          "output_audio": "24 kHz PCM16",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 450,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "hallu-qa",
+    "metric_rule": "Non-hallucination score.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "HalluQA",
+        "count": 450,
+        "sha256": "8a1319ccba19ce8eae5872bf987e29e61900bb3c79c281dd71c3e03e3845a5bb"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Non-hallucination score.",
+    "judge_model": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "method": "gpt-5.6-luna",
+    "judged": 450,
+    "numerator": 290,
+    "denominator": 450,
+    "denominator_unit": "questions",
+    "answer_source": "Native text"
+  },
+  "record_bundle": "hallu-qa/v5.json"
+}

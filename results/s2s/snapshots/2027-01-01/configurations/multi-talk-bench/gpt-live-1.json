@@ -1,0 +1,290 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "multi-talk-bench",
+  "model": "gpt-live-1 (sol, low)",
+  "model_id": "gpt-live-1",
+  "groups": {
+    "multi-talk-bench": {
+      "score": "57.46346153846154",
+      "result_id": "2027-01-01-multi-talk-bench-gpt-live-1",
+      "protocol_id": "multi-talk-bench-b3184602f116",
+      "config_id": "gpt-live-1-4d9ab1b57761",
+      "evaluation": {
+        "planned": 104,
+        "collected_valid": 104,
+        "scored": 104,
+        "unit": "sessions",
+        "scoring_input": "Native transcripts and timeline",
+        "asr": "No external ASR",
+        "evaluator": "qwen3.5-27b",
+        "source": "Session receipts, Per-example traces, Collection code, Request settings, Run settings and protocol",
+        "subsets": {},
+        "routing": {
+          "basis": "collected",
+          "delegated": 83,
+          "direct": 21,
+          "silent_without_delegation": 0
+        }
+      },
+      "comparison": "Mixed sessions",
+      "sample_accounting": {
+        "unit": "role sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average valid meeting and target-role sessions. Keep valid silent and zero-score sessions. A handoff or a replacement judgment does not create a new role session.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 104,
+        "scored": 104,
+        "planned": 104,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "20 single connections and 84 sessions with text context transfer. One existing measurement is included.",
+    "Repeat role judgments count only requests with an added format instruction. Retries of identical requests are excluded."
+  ],
+  "components": [
+    {
+      "inputs": [
+        171
+      ],
+      "protocol_id": "multi-talk-bench-b3184602f116",
+      "config_id": "gpt-live-1-4d9ab1b57761",
+      "configuration": {
+        "model_id": "gpt-live-1",
+        "label": "gpt-live-1 (sol, low)",
+        "settings": {
+          "model": "gpt-live-1",
+          "requested_model": "gpt-live-1",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (VAD not sent)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.1-sol",
+          "reasoning_effort": "low",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "gpt-live-1",
+          "input_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "audio/pcm"
+          },
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 104,
+        "valid": 104,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 2,
+        "variants": [
+          {
+            "count": 2,
+            "settings": {
+              "backend": "gpt-6.1-sol",
+              "delegation": "responses",
+              "input_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "audio/pcm"
+              },
+              "reasoning_effort": "low",
+              "session_model": "gpt-live-1",
+              "voice": "marin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "multi-talk-bench",
+    "metric_rule": "Mean score across valid role sessions.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Test · meeting × target role",
+        "count": 104,
+        "sha256": "8803e2aa0683da0d757720bee2146bd449092b20f1e4953d555ac95b3e903a95"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-live-1",
+    "requested_model": "gpt-live-1",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (VAD not sent)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "gpt-live-1",
+    "input_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "audio/pcm"
+    },
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Mean score across valid role sessions.",
+    "judge_model": "qwen3.5-27b",
+    "asr": "No external ASR",
+    "revision": "bailian-qwen35-27b-nonthinking-v1",
+    "sessions_scored": 104,
+    "method": "qwen3.5-27b",
+    "answer_source": "Native transcripts and timeline"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        171
+      ],
+      "planned": 104,
+      "scored": 104,
+      "coverage_percent": 100.0
+    },
+    "Multi-Party Dialogue": {
+      "rows": [
+        172,
+        173,
+        174
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Valid role sessions": {
+      "rows": [
+        175
+      ],
+      "planned": 104,
+      "scored": 104,
+      "coverage_percent": 100.0
+    },
+    "Session diagnostics": {
+      "rows": [
+        176,
+        177,
+        178
+      ],
+      "planned": 104,
+      "scored": 104,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "171": {
+      "subset": "Overall",
+      "metric": "Mean score per session",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "57.46346153846154",
+      "component": 1,
+      "section": "Metric 171"
+    },
+    "172": {
+      "subset": "Multi-Party Dialogue",
+      "metric": "General",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "64.513",
+      "component": null,
+      "section": "Metric 172"
+    },
+    "173": {
+      "subset": "Multi-Party Dialogue",
+      "metric": "Multi-Party Interaction (MPIQ)",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "54.976",
+      "component": null,
+      "section": "Metric 173"
+    },
+    "174": {
+      "subset": "Multi-Party Dialogue",
+      "metric": "Role-Specific",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "52.898",
+      "component": null,
+      "section": "Metric 174"
+    },
+    "175": {
+      "subset": "Valid role sessions",
+      "metric": "Scored sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "104",
+      "component": null,
+      "section": "Metric 175"
+    },
+    "176": {
+      "subset": "Session diagnostics",
+      "metric": "Silent sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 176"
+    },
+    "177": {
+      "subset": "Session diagnostics",
+      "metric": "Zero-score sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 177"
+    },
+    "178": {
+      "subset": "Session diagnostics",
+      "metric": "Sessions rescored for role formatting",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 178"
+    }
+  },
+  "observations": {
+    "178": {
+      "count": 104,
+      "unit": "scored sessions",
+      "method": "Count a repeat role judgment only if the accepted request added formatting instructions. Identical retries do not count."
+    }
+  },
+  "record_bundle": "multi-talk-bench/v5.json"
+}

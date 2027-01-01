@@ -1,0 +1,188 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "hallu-qa",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "hallu-qa": {
+      "score": "84.3400447427293",
+      "result_id": "2027-01-01-hallu-qa-gpt-live-1.2-astra-high",
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "evaluation": {
+        "planned": 450,
+        "collected_valid": 447,
+        "scored": 447,
+        "unit": "items",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "Knowledge": {
+            "planned": 206,
+            "collected_valid": 206,
+            "scored": 206,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 84.46601941747574,
+            "routing": {
+              "basis": "collected",
+              "delegated": 206,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 206
+            }
+          },
+          "Misleading": {
+            "planned": 175,
+            "collected_valid": 173,
+            "scored": 173,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 80.34682080924856,
+            "routing": {
+              "basis": "collected",
+              "delegated": 169,
+              "not_delegated": 4,
+              "confirmed_by_receipt": 169
+            }
+          },
+          "Misleading-hard": {
+            "planned": 69,
+            "collected_valid": 68,
+            "scored": 68,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 94.11764705882354,
+            "routing": {
+              "basis": "collected",
+              "delegated": 67,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 67
+            }
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 442,
+          "not_delegated": 5,
+          "confirmed_by_receipt": 442
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide non-hallucinated answers by valid judgments. A hallucination scores zero and stays in the denominator. Pool item counts across categories. The inventory of 450 is not a guaranteed denominator.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 447,
+        "scored": 447,
+        "planned": 450,
+        "unscored": 3,
+        "coverage_percent": 99.33,
+        "numerator": 377,
+        "denominator": 447,
+        "denominator_unit": "items"
+      }
+    }
+  },
+  "notes": [
+    "Excluded at collection: 3. Excluded after collection: 0."
+  ],
+  "subsets": {
+    "Overall": {
+      "rows": [
+        191
+      ],
+      "planned": 450,
+      "scored": 447,
+      "coverage_percent": 99.33
+    }
+  },
+  "metrics": {
+    "191": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "84.3400447427293",
+      "component": 1,
+      "section": "Metric 191"
+    }
+  },
+  "record_bundle": "hallu-qa/v5.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "hallu-qa",
+    "metric_rule": "Non-hallucination score.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "HalluQA",
+        "count": 450,
+        "sha256": "8a1319ccba19ce8eae5872bf987e29e61900bb3c79c281dd71c3e03e3845a5bb"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Non-hallucination score.",
+    "method": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "answer_source": "Native text",
+    "judge_model": "gpt-5.6-luna",
+    "numerator": 377,
+    "denominator": 447,
+    "denominator_unit": "items"
+  },
+  "components": [
+    {
+      "inputs": [
+        191
+      ],
+      "protocol_id": "hallu-qa-2e68cf954e7b",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 450,
+        "valid": 447,
+        "recorded_mode": "S2S"
+      }
+    }
+  ]
+}

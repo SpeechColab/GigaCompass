@@ -1,0 +1,228 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "bba",
+  "model": "seeduplex-1.2.6.1",
+  "model_id": "seeduplex",
+  "groups": {
+    "bba": {
+      "score": "90.8",
+      "result_id": "2027-01-01-bba-seeduplex",
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "seeduplex-73192ebaba24",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "questions",
+        "scoring_input": "Speech transcript",
+        "asr": "Whisper large-v3",
+        "evaluator": "gpt-4o-mini-2024-07-18",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "formal_fallacies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 87.6,
+            "diagnostic": false
+          },
+          "navigate": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 92.8,
+            "diagnostic": false
+          },
+          "object_counting": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 96.4,
+            "diagnostic": false
+          },
+          "web_of_lies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 86.4,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Correct answers out of eligible BBA speech questions. Each profile starts with 1,000. GPT Live 1.2 scored 999 after one filtered response. All profiles use Whisper large-v3 transcripts.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 1000,
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "judged": 1000,
+        "numerator": 908,
+        "denominator": 1000,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "Spoken input and output. The judge uses Whisper large-v3 transcripts of speech."
+  ],
+  "components": [
+    {
+      "inputs": [
+        17
+      ],
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "seeduplex-73192ebaba24",
+      "configuration": {
+        "model_id": "seeduplex",
+        "label": "seeduplex-1.2.6.1",
+        "settings": {
+          "model": "seeduplex",
+          "requested_model": "1.2.6.1",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server VAD, commit after 2 s silence",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.2.6.1",
+          "mode": "Native front end",
+          "input_audio": {
+            "rate": 16000,
+            "type": "pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "pcm_s16le"
+          },
+          "request_scope": "Scored conversations",
+          "frame_ms": 20
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "Scored conversations",
+        "records": 1000,
+        "variants": [
+          {
+            "count": 1000,
+            "settings": {
+              "session_model": "1.2.6.1",
+              "voice": "zh_female_vv_jupiter_bigtts",
+              "mode": "Native front end",
+              "delegation": false,
+              "input_audio": {
+                "rate": 16000,
+                "type": "pcm"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "pcm_s16le"
+              },
+              "frame_ms": 20
+            }
+          }
+        ],
+        "delegated_flags": 0
+      },
+      "statistics": {
+        "scored": 1000,
+        "judge": "gpt-4o-mini-2024-07-18",
+        "delegated": 0,
+        "asr": "Whisper"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "bba",
+    "metric_rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "BigBenchAudio-AA",
+        "count": 1000,
+        "sha256": "f663714af1eafcf319abae349aa0688f230c56ad73e0fcbabaeeaa540afed679"
+      }
+    ]
+  },
+  "inference": {
+    "model": "seeduplex",
+    "requested_model": "1.2.6.1",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server VAD, commit after 2 s silence",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.2.6.1",
+    "mode": "Native front end",
+    "input_audio": {
+      "rate": 16000,
+      "type": "pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "pcm_s16le"
+    },
+    "request_scope": "Scored conversations",
+    "frame_ms": 20
+  },
+  "scoring": {
+    "rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "method": "gpt-4o-mini-2024-07-18",
+    "asr": "Whisper large-v3",
+    "answer_source": "Speech transcript",
+    "judge_model": "gpt-4o-mini-2024-07-18",
+    "judged": 1000,
+    "numerator": 908,
+    "denominator": 1000,
+    "denominator_unit": "questions",
+    "judge_revision": "gpt-4o-mini-2024-07-18"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        17
+      ],
+      "planned": 1000,
+      "scored": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "17": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "90.8",
+      "component": 1,
+      "section": "Metric 17"
+    }
+  },
+  "record_bundle": "bba/v6.json"
+}

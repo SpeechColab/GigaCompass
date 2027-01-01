@@ -1,0 +1,7 @@
+metric,value
+group_scores_100.async-voice-bench,100.0
+metrics.counts.follow_up.correct,1
+metrics.counts.follow_up.total,1
+metrics.groups.all,1
+metrics.mean,1
+metrics.ratios.follow_up,1.0

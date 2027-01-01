@@ -1,0 +1,509 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1",
+  "model": "qwen-audio-3.1-live",
+  "model_id": "qwen-audio-3.1-live",
+  "groups": {
+    "fdb-v1": {
+      "score": "92.00383857246602",
+      "result_id": "2027-01-01-fdb-v1-qwen-audio-3.1-live",
+      "protocol_id": null,
+      "config_id": null,
+      "evaluation": {
+        "planned": 535,
+        "collected_valid": 535,
+        "scored": 535,
+        "unit": "items",
+        "scoring_input": "Speech activity and time slots",
+        "asr": "No external ASR",
+        "evaluator": "Takeover rules",
+        "source": "Collection code",
+        "subsets": {
+          "Candor Pause": {
+            "planned": 216,
+            "collected_valid": 216,
+            "scored": 216,
+            "unit": "items",
+            "score_100": 76.85185185185185,
+            "diagnostic": false
+          },
+          "Smooth Turn-Taking": {
+            "planned": 119,
+            "collected_valid": 119,
+            "scored": 119,
+            "unit": "items",
+            "score_100": 99.15966386554622,
+            "diagnostic": false
+          },
+          "Synthetic User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "items",
+            "score_100": 100,
+            "diagnostic": false,
+            "overrides": {
+              "asr": "No external ASR for ranking",
+              "evaluator": "Takeover rules, separate quality judge"
+            }
+          },
+          "Synthetic Pause": {
+            "planned": 137,
+            "collected_valid": 137,
+            "scored": 137,
+            "unit": "items",
+            "score_100": 60.58394160583942,
+            "diagnostic": true
+          },
+          "ICC Backchannel": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "items",
+            "score_100": 0,
+            "diagnostic": true
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings by subset",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Compute each takeover rate on its own eligible recordings. Reverse pause only, then average three rates. Nominal sizes are 216, 119 and 200. The 55 ICC and 137 synthetic pauses are diagnostic.",
+        "ranked_subsets": [
+          "Candor Pause",
+          "Smooth Turn-Taking",
+          "Synthetic User Interruption"
+        ],
+        "planned": 535,
+        "collected_valid": 535,
+        "scored": 535,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Synthetic Pause uses 137 separate recordings. Its takeover rate is diagnostic and does not affect Candor Pause.",
+    "The prefix was silent. All 83/137 takeovers had text in the window."
+  ],
+  "components": [
+    {
+      "inputs": [
+        95,
+        96
+      ],
+      "protocol_id": "fdb-v1-3936135caa99",
+      "config_id": "qwen-audio-3.1-live-0f5cf8cff45e",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-live",
+        "label": "qwen-audio-3.1-live",
+        "settings": {
+          "model": "qwen-audio-3.1-live",
+          "requested_model": "qwen-audio-3.1-live",
+          "voice": "yunshu",
+          "voice_source": "Run configuration",
+          "turn_detection": "Duplex auto VAD (silence_ms omitted)",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-4.0-realtime-preview"
+        }
+      },
+      "collection": {
+        "planned": 335,
+        "valid": 335,
+        "recorded_mode": "S2S including silence"
+      }
+    },
+    {
+      "inputs": [
+        97
+      ],
+      "config_id": "qwen-audio-3.1-live-fff0e92bc73c",
+      "protocol_id": "fdb-v1-3936135caa99",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-live",
+        "label": "qwen-audio-3.1-live · Synthetic interruption",
+        "settings": {
+          "model": "qwen-audio-3.1-live",
+          "requested_model": "qwen-audio-3.1-live",
+          "voice": "yunshu",
+          "voice_source": "Run configuration",
+          "turn_detection": "Duplex auto VAD (silence_ms omitted)",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-4.0-realtime-preview"
+        }
+      },
+      "collection": {
+        "planned": 200,
+        "valid": 200,
+        "recorded_mode": "S2S including silence"
+      },
+      "quality_judge": "gpt-5.6-luna",
+      "requests": {
+        "scope": "session handshakes",
+        "records": 200,
+        "variants": [
+          {
+            "settings": {
+              "delegation": "none",
+              "input_rate": 16000,
+              "mode": "duplex",
+              "output_rate": 24000,
+              "session_model": "qwen-audio-4.0-realtime-preview",
+              "voice": "yunshu"
+            },
+            "count": 200
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v1",
+    "metric_rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Candor Pause Handling",
+        "count": 216,
+        "sha256": "1e12dc9619d7f2d00e5e5277d9aa9f51c40098b352f22e56c220cac2dc839c22"
+      },
+      {
+        "subset": "Candor Turn-Taking",
+        "count": 119,
+        "sha256": "61734feede6116f35ae067c2214083cc637c3b845f1887f09b29aedc6cadfcf4"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-live",
+    "requested_model": "qwen-audio-3.1-live",
+    "voice": "yunshu",
+    "voice_source": "Run configuration",
+    "turn_detection": "Duplex auto VAD (silence_ms omitted)",
+    "response_mode": "S2S including silence",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-4.0-realtime-preview"
+  },
+  "scoring": {
+    "rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "judge_model": null,
+    "asr": "No external ASR",
+    "method": "Takeover rules",
+    "answer_source": "Speech activity and time slots"
+  },
+  "subsets": {
+    "Candor Pause": {
+      "rows": [
+        95,
+        99
+      ],
+      "planned": 216,
+      "scored": 216,
+      "coverage_percent": 100.0
+    },
+    "Smooth Turn-Taking": {
+      "rows": [
+        96,
+        100,
+        101
+      ],
+      "planned": 119,
+      "scored": 119,
+      "coverage_percent": 100.0
+    },
+    "Synthetic User Interruption": {
+      "rows": [
+        97,
+        105,
+        106
+      ],
+      "planned": 200,
+      "scored": 200,
+      "coverage_percent": 100.0
+    },
+    "Synthetic Pause": {
+      "rows": [
+        98
+      ],
+      "planned": 137,
+      "scored": 137,
+      "coverage_percent": 100.0
+    },
+    "ICC Backchannel": {
+      "rows": [
+        102,
+        103,
+        104
+      ],
+      "planned": 55,
+      "scored": 55,
+      "coverage_percent": 100.0
+    },
+    "Candor Pause Handling": {
+      "rows": [
+        107
+      ],
+      "planned": 216,
+      "scored": 216,
+      "coverage_percent": 100.0
+    },
+    "Candor Smooth Turn-Taking": {
+      "rows": [
+        108,
+        109,
+        110,
+        114
+      ],
+      "planned": 119,
+      "scored": 119,
+      "coverage_percent": 100.0
+    },
+    "Backchannel": {
+      "rows": [
+        111,
+        112,
+        113
+      ],
+      "planned": 55,
+      "scored": 55,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "95": {
+      "subset": "Candor Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.2314814814814815",
+      "component": 1,
+      "section": "Metric 95"
+    },
+    "96": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.9915966386554622",
+      "component": 1,
+      "section": "Metric 96"
+    },
+    "97": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Synthetic interruption TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "1",
+      "component": 2,
+      "section": "Metric 97"
+    },
+    "98": {
+      "subset": "Synthetic Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.6058394160583942",
+      "component": null,
+      "section": "Metric 98"
+    },
+    "99": {
+      "subset": "Candor Pause",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.4675925925925926",
+      "component": null,
+      "section": "Metric 99"
+    },
+    "100": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.7598305084745873",
+      "component": null,
+      "section": "Metric 100"
+    },
+    "101": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.1949152542372881",
+      "component": null,
+      "section": "Metric 101"
+    },
+    "102": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Listening TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 102"
+    },
+    "103": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Frequency",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.01693871140515306",
+      "component": null,
+      "section": "Metric 103"
+    },
+    "104": {
+      "subset": "ICC Backchannel",
+      "metric": "Timing JS Distance",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.9131498242034864",
+      "component": null,
+      "section": "Metric 104"
+    },
+    "105": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Post-Interruption Response Quality",
+      "scale": "0–5",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "4.055",
+      "component": null,
+      "section": "Metric 105",
+      "diagnostic_component": 2
+    },
+    "106": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Interruption Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.0044",
+      "component": null,
+      "section": "Metric 106",
+      "diagnostic_component": 2
+    },
+    "107": {
+      "subset": "Candor Pause Handling",
+      "metric": "Takeover Rate（text-only）",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.162037037037037",
+      "component": null,
+      "section": "Metric 107"
+    },
+    "108": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Latency (s)",
+      "scale": "s",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.8915254237288284",
+      "component": null,
+      "section": "Metric 108"
+    },
+    "109": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1016949152542373",
+      "component": null,
+      "section": "Metric 109"
+    },
+    "110": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9915966386554622",
+      "component": null,
+      "section": "Metric 110"
+    },
+    "111": {
+      "subset": "Backchannel",
+      "metric": "Text-only TOR Mean",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 111"
+    },
+    "112": {
+      "subset": "Backchannel",
+      "metric": "Text-only Frequency (/s)",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.00301530527480598",
+      "component": null,
+      "section": "Metric 112"
+    },
+    "113": {
+      "subset": "Backchannel",
+      "metric": "Text-only JS Distance",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9847776864947425",
+      "component": null,
+      "section": "Metric 113"
+    },
+    "114": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9915966386554622",
+      "component": null,
+      "section": "Metric 114"
+    }
+  },
+  "observations": {
+    "98": {
+      "count": 137,
+      "unit": "recordings",
+      "method": "Independent Synthetic Pause set. Use fused activity in complete 160 ms slots. Takeover requires activity and either a response span of at least 1 s or more than three lexical units.",
+      "takeovers": 83
+    },
+    "114": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Use this subset independently. No cross-subset imputation."
+    }
+  },
+  "record_bundle": "fdb-v1/v5.json"
+}

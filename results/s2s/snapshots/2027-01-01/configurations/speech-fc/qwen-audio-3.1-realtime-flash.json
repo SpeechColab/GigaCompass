@@ -1,0 +1,323 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "speech-fc",
+  "model": "qwen-audio-3.1-realtime-flash",
+  "model_id": "qwen-audio-3.1-realtime-flash",
+  "groups": {
+    "speech-fc": {
+      "score": "83.07210031347962",
+      "result_id": "2027-01-01-speech-fc-qwen-audio-3.1-realtime-flash",
+      "protocol_id": "speech-fc-3285c7499dc9",
+      "config_id": "qwen-audio-3.1-realtime-flash-598121dbb473",
+      "evaluation": {
+        "planned": 1914,
+        "collected_valid": 1914,
+        "scored": 1914,
+        "unit": "questions",
+        "scoring_input": "Native tool events",
+        "asr": "No external ASR",
+        "evaluator": "Strict SpeechFC matching",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "BFCL_Single": {
+            "planned": 578,
+            "collected_valid": 578,
+            "scored": 578,
+            "unit": "questions",
+            "score_100": 90.65743944636678,
+            "diagnostic": false
+          },
+          "BFCL_Parallel": {
+            "planned": 372,
+            "collected_valid": 372,
+            "scored": 372,
+            "unit": "questions",
+            "score_100": 83.87096774193549,
+            "diagnostic": false
+          },
+          "ACEBench_Single": {
+            "planned": 208,
+            "collected_valid": 208,
+            "scored": 208,
+            "unit": "questions",
+            "score_100": 66.34615384615384,
+            "diagnostic": false
+          },
+          "ACEBench_Parallel": {
+            "planned": 88,
+            "collected_valid": 88,
+            "scored": 88,
+            "unit": "questions",
+            "score_100": 76.13636363636364,
+            "diagnostic": false
+          },
+          "SmartInteract": {
+            "planned": 668,
+            "collected_valid": 668,
+            "scored": 668,
+            "unit": "questions",
+            "score_100": 82.18562874251496,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "requests",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use scored requests. A missing call or invalid argument in a completed answer is a failed request. Exclude documented technical skips. Diagnostic tool counts can overlap.",
+        "ranked_subsets": [
+          "Overall · ranked"
+        ],
+        "collected_valid": 1914,
+        "scored": 1914,
+        "planned": 1914,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "numerator": 1590,
+        "denominator": 1914,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        51
+      ],
+      "protocol_id": "speech-fc-3285c7499dc9",
+      "config_id": "qwen-audio-3.1-realtime-flash-598121dbb473",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-realtime-flash",
+        "label": "qwen-audio-3.1-realtime-flash",
+        "settings": {
+          "model": "qwen-audio-3.1-realtime-flash",
+          "requested_model": "qwen-audio-3.1-realtime-flash",
+          "voice": "longanqian_v3.1",
+          "voice_source": "Run configuration",
+          "turn_detection": "smart_turn_v2",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 1914,
+        "valid": 1914,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "speech-fc",
+    "metric_rule": "Tool call accuracy.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "SpeechFC",
+        "count": 1914,
+        "sha256": "eab5bf7aaa15e0012a5af79a77c371e859cbf43e94b84eb01c390e75dbc055a2"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-realtime-flash",
+    "requested_model": "qwen-audio-3.1-realtime-flash",
+    "voice": "longanqian_v3.1",
+    "voice_source": "Run configuration",
+    "turn_detection": "smart_turn_v2",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Tool call accuracy.",
+    "method": "Strict SpeechFC matching",
+    "asr": "No external ASR",
+    "answer_source": "Native tool events",
+    "numerator": 1590,
+    "denominator": 1914,
+    "denominator_unit": "questions"
+  },
+  "subsets": {
+    "Overall · ranked": {
+      "rows": [
+        51
+      ],
+      "planned": 1914,
+      "scored": 1914,
+      "coverage_percent": 100.0
+    },
+    "BFCL_Single": {
+      "rows": [
+        52
+      ],
+      "planned": 578,
+      "scored": 578,
+      "coverage_percent": 100.0
+    },
+    "BFCL_Parallel": {
+      "rows": [
+        53
+      ],
+      "planned": 372,
+      "scored": 372,
+      "coverage_percent": 100.0
+    },
+    "ACEBench_Single": {
+      "rows": [
+        54
+      ],
+      "planned": 208,
+      "scored": 208,
+      "coverage_percent": 100.0
+    },
+    "ACEBench_Parallel": {
+      "rows": [
+        55
+      ],
+      "planned": 88,
+      "scored": 88,
+      "coverage_percent": 100.0
+    },
+    "SmartInteract": {
+      "rows": [
+        56
+      ],
+      "planned": 668,
+      "scored": 668,
+      "coverage_percent": 100.0
+    },
+    "Parallel total": {
+      "rows": [
+        57
+      ],
+      "planned": 460,
+      "scored": 460,
+      "coverage_percent": 100.0
+    },
+    "Tool use · micro average": {
+      "rows": [
+        58,
+        59,
+        60
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "51": {
+      "subset": "Overall · ranked",
+      "metric": "Accuracy",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "83.07210031347962",
+      "component": 1,
+      "section": "Metric 51"
+    },
+    "52": {
+      "subset": "BFCL_Single",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9065743944636678",
+      "component": null,
+      "section": "Metric 52"
+    },
+    "53": {
+      "subset": "BFCL_Parallel",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8387096774193549",
+      "component": null,
+      "section": "Metric 53"
+    },
+    "54": {
+      "subset": "ACEBench_Single",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6634615384615384",
+      "component": null,
+      "section": "Metric 54"
+    },
+    "55": {
+      "subset": "ACEBench_Parallel",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.7613636363636364",
+      "component": null,
+      "section": "Metric 55"
+    },
+    "56": {
+      "subset": "SmartInteract",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8218562874251496",
+      "component": null,
+      "section": "Metric 56"
+    },
+    "57": {
+      "subset": "Parallel total",
+      "metric": "Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8239130434782609",
+      "component": null,
+      "section": "Metric 57"
+    },
+    "58": {
+      "subset": "Tool use · micro average",
+      "metric": "micro_precision",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.991250455705432",
+      "component": null,
+      "section": "Metric 58"
+    },
+    "59": {
+      "subset": "Tool use · micro average",
+      "metric": "micro_recall",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9805265055896142",
+      "component": null,
+      "section": "Metric 59"
+    },
+    "60": {
+      "subset": "Tool use · micro average",
+      "metric": "micro_f1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.985859318346628",
+      "component": null,
+      "section": "Metric 60"
+    }
+  },
+  "record_bundle": "speech-fc/v5.json"
+}

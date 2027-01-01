@@ -1,0 +1,80 @@
+{
+  "available": 1,
+  "benchmark": "dna",
+  "dataset_sha256": "9e622ed57b76515c52c55e757812b1c5e593bb9a396d0bda0533534d7d558b7a",
+  "eligible_for_leaderboard": false,
+  "execution": "wav-session-v1",
+  "judge": {
+    "model": "offline-scripted",
+    "rubric": "synthetic-example",
+    "version": "1"
+  },
+  "mode": "simulate",
+  "model": {
+    "backend": "gpt-6.1-sol",
+    "capabilities": {
+      "audio_input": true,
+      "delegation": true,
+      "duplex": true,
+      "mock_tool_reply": true,
+      "tool_calling": true
+    },
+    "delegate": false,
+    "id": "gpt-live-1",
+    "model": "gpt-live-1",
+    "provider": "openai-live",
+    "provider_version": "1",
+    "revision": "duplex-probe-v1"
+  },
+  "planned": 1,
+  "profile": {
+    "effective": {
+      "adapter_revision": "duplex-probe-v1",
+      "model": "gpt-live-1",
+      "parameters": {
+        "delegation": {
+          "backend": "gpt-6.1-sol",
+          "reasoning_effort": "low",
+          "type": "responses"
+        },
+        "voice": "marin"
+      },
+      "provider": "openai-live",
+      "provider_version": "1",
+      "schema_version": 2
+    },
+    "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc",
+    "sources": {
+      "delegation.backend": "profile",
+      "delegation.reasoning_effort": "provider_default",
+      "delegation.type": "provider_default",
+      "voice": "provider_default"
+    }
+  },
+  "protocol": "s2s-local-run-v1",
+  "provider": {
+    "adapter_revision": "duplex-probe-v1",
+    "auth": {
+      "api_key_env": "OPENAI_API_KEY"
+    },
+    "capabilities": {
+      "audio_input": true,
+      "delegation": true,
+      "duplex": true,
+      "mock_tool_reply": true,
+      "tool_calling": true
+    },
+    "entrypoint": "gigacompass.duplex:DuplexProvider",
+    "id": "openai-live",
+    "input_rate": 24000,
+    "output_rate": 24000,
+    "runners": [
+      "fdb-v3-probe"
+    ],
+    "version": "1"
+  },
+  "run_id": "demo",
+  "samples_sha256": "9e622ed57b76515c52c55e757812b1c5e593bb9a396d0bda0533534d7d558b7a",
+  "scorer": "dna-observations-v1",
+  "simulated": true
+}

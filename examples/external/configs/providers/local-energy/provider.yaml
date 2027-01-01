@@ -1,0 +1,5 @@
+{
+  "id": "local-energy", "version": "1",
+  "entrypoint": "local_energy:EnergyGate",
+  "capabilities": {"audio_input": true, "text_output": true, "streaming": true}
+}

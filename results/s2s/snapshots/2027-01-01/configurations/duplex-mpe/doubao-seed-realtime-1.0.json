@@ -1,0 +1,356 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "duplex-mpe",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "duplex-mpe": {
+      "score": "55.66564295338939",
+      "result_id": "2027-01-01-duplex-mpe-doubao-seed-realtime-1.0",
+      "protocol_id": "duplex-mpe-170a705c456e",
+      "config_id": "doubao-seed-realtime-1.0-d9b063c15001",
+      "evaluation": {
+        "planned": 4000,
+        "collected_valid": 4000,
+        "scored": 4000,
+        "unit": "items",
+        "scoring_input": "Speech windows and transcripts",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "qwen4-max and timing rules",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "Explicit": {
+            "planned": 2000,
+            "collected_valid": 2000,
+            "scored": 2000,
+            "unit": "items",
+            "score_100": 56.29191468885305,
+            "diagnostic": false
+          },
+          "Implicit": {
+            "planned": 2000,
+            "collected_valid": 2000,
+            "scored": 2000,
+            "unit": "items",
+            "score_100": 55.032075070679824,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Pool explicit and implicit counts per measure. Initiation, conditional accuracy, silence and yield use their respective opportunities. Silence on a required response is not a technical exclusion.",
+        "ranked_subsets": [
+          "Explicit + Implicit"
+        ],
+        "collected_valid": 4000,
+        "scored": 4000,
+        "planned": 4000,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server turn detection, VAD not sent",
+    "response_mode": "S2S including silence",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "input_audio": "16 kHz PCM16",
+    "output_audio": "24 kHz PCM16",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "Explicit + Implicit": {
+      "rows": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "scored": 4000,
+      "planned": 4000,
+      "coverage_percent": 100.0
+    },
+    "Explicit": {
+      "rows": [
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "scored": 2000,
+      "planned": 2000,
+      "coverage_percent": 100.0
+    },
+    "Implicit": {
+      "rows": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "scored": 2000,
+      "planned": 2000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "155": {
+      "subset": "Explicit + Implicit",
+      "metric": "Response Initiation",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.82275",
+      "component": 1,
+      "section": "Metric 155"
+    },
+    "156": {
+      "subset": "Explicit + Implicit",
+      "metric": "Conditional Answer Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.8331248436327245",
+      "component": 1,
+      "section": "Metric 156"
+    },
+    "157": {
+      "subset": "Explicit + Implicit",
+      "metric": "Silence Preservation",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.3920923379174853",
+      "component": 1,
+      "section": "Metric 157"
+    },
+    "158": {
+      "subset": "Explicit + Implicit",
+      "metric": "Answering Window Yield",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.1786585365853658",
+      "component": 1,
+      "section": "Metric 158"
+    },
+    "159": {
+      "subset": "Explicit",
+      "metric": "Initial response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.821",
+      "component": null,
+      "section": "Metric 159"
+    },
+    "160": {
+      "subset": "Explicit",
+      "metric": "Conditional accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8428428428428428",
+      "component": null,
+      "section": "Metric 160"
+    },
+    "161": {
+      "subset": "Explicit",
+      "metric": "Silence retention",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3919449901768173",
+      "component": null,
+      "section": "Metric 161"
+    },
+    "162": {
+      "subset": "Explicit",
+      "metric": "Response window output",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1958887545344619",
+      "component": null,
+      "section": "Metric 162"
+    },
+    "163": {
+      "subset": "Explicit",
+      "metric": "Response coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.999",
+      "component": null,
+      "section": "Metric 163"
+    },
+    "164": {
+      "subset": "Explicit",
+      "metric": "Window response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "1",
+      "component": null,
+      "section": "Metric 164"
+    },
+    "165": {
+      "subset": "Implicit",
+      "metric": "Initial response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8245",
+      "component": null,
+      "section": "Metric 165"
+    },
+    "166": {
+      "subset": "Implicit",
+      "metric": "Conditional accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8234117058529264",
+      "component": null,
+      "section": "Metric 166"
+    },
+    "167": {
+      "subset": "Implicit",
+      "metric": "Silence retention",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.3922396856581533",
+      "component": null,
+      "section": "Metric 167"
+    },
+    "168": {
+      "subset": "Implicit",
+      "metric": "Response window output",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1611316113161132",
+      "component": null,
+      "section": "Metric 168"
+    },
+    "169": {
+      "subset": "Implicit",
+      "metric": "Response coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9995",
+      "component": null,
+      "section": "Metric 169"
+    },
+    "170": {
+      "subset": "Implicit",
+      "metric": "Window response rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "1",
+      "component": null,
+      "section": "Metric 170"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "protocol_id": "duplex-mpe-170a705c456e",
+      "config_id": "doubao-seed-realtime-1.0-d9b063c15001",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server turn detection, VAD not sent",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "input_audio": "16 kHz PCM16",
+          "output_audio": "24 kHz PCM16",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 4000,
+        "valid": 4000,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "duplex-mpe",
+    "metric_rule": "Pool explicit and implicit counts, then average the four rates.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Explicit / Implicit",
+        "count": 4000,
+        "sha256": "4d35e8138b18b481ee0be3419cb7c514ae71f0c773a352b5feb6eaf3ce59859a"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Pool explicit and implicit counts, then average the four rates.",
+    "judge_model": "qwen4-max and timing rules",
+    "asr": "Qwen3-ASR-1.7B",
+    "method": "qwen4-max and timing rules",
+    "metric_counts": {
+      "155": {
+        "numerator": 3291,
+        "denominator": 4000
+      },
+      "156": {
+        "numerator": 3330,
+        "denominator": 3997
+      },
+      "157": {
+        "numerator": 15966,
+        "denominator": 40720
+      },
+      "158": {
+        "numerator": 293,
+        "denominator": 1640
+      }
+    },
+    "answer_source": "Speech windows and transcripts"
+  },
+  "record_bundle": "duplex-mpe/v4.json"
+}

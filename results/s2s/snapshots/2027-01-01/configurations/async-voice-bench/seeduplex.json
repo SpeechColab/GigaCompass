@@ -1,0 +1,324 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "async-voice-bench",
+  "model": "seeduplex-1.2.6.1",
+  "model_id": "seeduplex",
+  "groups": {
+    "async-voice-bench": {
+      "score": "61.69933554817276",
+      "result_id": "2027-01-01-async-voice-bench-seeduplex",
+      "protocol_id": "async-voice-bench-8957afd8c3c7",
+      "config_id": "seeduplex-0c1e826071cc",
+      "evaluation": {
+        "planned": 100,
+        "collected_valid": 100,
+        "scored": 100,
+        "unit": "sessions",
+        "scoring_input": "Tool events and answer windows",
+        "asr": "Qwen3-ASR-1.7B",
+        "evaluator": "Rules, episode judge gpt-5.2-2025-12-11",
+        "source": "Collection code, Request settings",
+        "subsets": {}
+      },
+      "sample_accounting": {
+        "unit": "episodes",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average episode Pass@1 and answered follow-ups divided by eligible follow-ups. A missing follow-up answer on an eligible question is a failure. Never use episodes as the question denominator.",
+        "ranked_subsets": [
+          "Asynchronous Tasks"
+        ],
+        "collected_valid": 100,
+        "scored": 100,
+        "planned": 100,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [],
+  "components": [
+    {
+      "inputs": [
+        81,
+        82
+      ],
+      "protocol_id": "async-voice-bench-8957afd8c3c7",
+      "config_id": "seeduplex-0c1e826071cc",
+      "configuration": {
+        "model_id": "seeduplex",
+        "label": "seeduplex-1.2.6.1",
+        "settings": {
+          "model": "seeduplex",
+          "requested_model": "1.2.6.1",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server turn detection, VAD not sent",
+          "response_mode": "S2S with tools",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.2.6.1",
+          "input_audio": {
+            "rate": 16000,
+            "type": "pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "pcm_s16le"
+          },
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 100,
+        "valid": 100,
+        "recorded_mode": "S2S with tools"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "input_audio": {
+                "rate": 16000,
+                "type": "pcm"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "pcm_s16le"
+              },
+              "session_model": "1.2.6.1",
+              "voice": "zh_female_vv_jupiter_bigtts"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "async-voice-bench",
+    "metric_rule": "Pass@1 and follow-up answer rate, equally weighted.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "English · 100 episodes",
+        "count": 100,
+        "sha256": "4df0a8d6c088ef7bf579fe251c7da22f983f46a8606dcc5cd1eb4489e9049d29"
+      }
+    ]
+  },
+  "inference": {
+    "model": "seeduplex",
+    "requested_model": "1.2.6.1",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server turn detection, VAD not sent",
+    "response_mode": "S2S with tools",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.2.6.1",
+    "input_audio": {
+      "rate": 16000,
+      "type": "pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "pcm_s16le"
+    },
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Pass@1 and follow-up answer rate, equally weighted.",
+    "judge_model": "Rules, episode judge gpt-5.2-2025-12-11",
+    "asr": "Qwen3-ASR-1.7B",
+    "method": "Rules, episode judge gpt-5.2-2025-12-11",
+    "judge_reasoning_effort": "medium",
+    "followups_answered": 242,
+    "followups": 301,
+    "answer_source": "Tool events and answer windows"
+  },
+  "subsets": {
+    "Asynchronous Tasks": {
+      "rows": [
+        81,
+        82,
+        83
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Whole episode · all": {
+      "rows": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "81": {
+      "subset": "Asynchronous Tasks",
+      "metric": "Pass@1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.43",
+      "component": 1,
+      "section": "Metric 81"
+    },
+    "82": {
+      "subset": "Asynchronous Tasks",
+      "metric": "Follow-Up Answer Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.8039867109634552",
+      "component": 1,
+      "section": "Metric 82"
+    },
+    "83": {
+      "subset": "Asynchronous Tasks",
+      "metric": "Follow-Up Latency (P50)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.23",
+      "component": null,
+      "section": "Metric 83"
+    },
+    "84": {
+      "subset": "Whole episode · all",
+      "metric": "Tool selection",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9136",
+      "component": null,
+      "section": "Metric 84"
+    },
+    "85": {
+      "subset": "Whole episode · all",
+      "metric": "Argument accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.8133",
+      "component": null,
+      "section": "Metric 85"
+    },
+    "86": {
+      "subset": "Whole episode · all",
+      "metric": "Interaction success rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.06",
+      "component": null,
+      "section": "Metric 86"
+    },
+    "87": {
+      "subset": "Whole episode · all",
+      "metric": "Response quality",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.626",
+      "component": null,
+      "section": "Metric 87"
+    },
+    "88": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6249",
+      "component": null,
+      "section": "Metric 88"
+    },
+    "89": {
+      "subset": "Whole episode · all",
+      "metric": "Follow-up latency P90 (s)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "3.38",
+      "component": null,
+      "section": "Metric 89"
+    },
+    "90": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness · dispatch",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.7248",
+      "component": null,
+      "section": "Metric 90"
+    },
+    "91": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness · wait",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.755",
+      "component": null,
+      "section": "Metric 91"
+    },
+    "92": {
+      "subset": "Whole episode · all",
+      "metric": "Naturalness · delivery",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1875",
+      "component": null,
+      "section": "Metric 92"
+    },
+    "93": {
+      "subset": "Whole episode · all",
+      "metric": "Dispatch silence P50 (s)",
+      "scale": "s",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "3.28",
+      "component": null,
+      "section": "Metric 93"
+    },
+    "94": {
+      "subset": "Whole episode · all",
+      "metric": "Overlaps per episode",
+      "scale": "/ ep",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.05",
+      "component": null,
+      "section": "Metric 94"
+    }
+  },
+  "record_bundle": "async-voice-bench/v4.json"
+}

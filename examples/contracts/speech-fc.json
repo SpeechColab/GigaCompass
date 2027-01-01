@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "task_id": "s2s",
+  "benchmark_id": "speech-fc",
+  "verified_run": null,
+  "configurations": [
+    {
+      "id": "gpt-live-1-responses-gpt-6-1-sol-low",
+      "version": "1",
+      "model_id": "gpt-live-1"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "shorter-pauses",
+      "version": "1"
+    }
+  ],
+  "runs": [
+    {
+      "id": "adjusted",
+      "version": "1",
+      "config_id": "gpt-live-1-responses-gpt-6-1-sol-low",
+      "protocol_id": "shorter-pauses",
+      "adjustments": {
+        "retried": 460,
+        "shorter_pauses": 313
+      },
+      "metrics": [
+        {
+          "legacy_row": 51,
+          "numerator": 1197,
+          "denominator": 1914
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "speech-fc-primary",
+      "version": "1",
+      "model_id": "gpt-live-1",
+      "release_id": "contract-example-v1",
+      "mode": "system",
+      "role": "primary",
+      "comparison_group": "adjusted-audio",
+      "eligibility": "reference",
+      "verification": "recorded",
+      "flags": [
+        "A"
+      ],
+      "components": [
+        {
+          "run_id": "adjusted",
+          "scope": [
+            "accuracy"
+          ]
+        }
+      ],
+      "value": 62.539184952978054,
+      "rule": "100 * correct / valid"
+    }
+  ],
+  "releases": [
+    {
+      "id": "contract-example-v1",
+      "version": "1",
+      "example_only": true
+    }
+  ],
+  "gaps": [
+    "Original audio baseline and sample-level adjustment list require review."
+  ]
+}

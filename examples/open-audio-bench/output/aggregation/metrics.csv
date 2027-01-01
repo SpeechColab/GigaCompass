@@ -1,0 +1,9 @@
+metric,value
+group_scores_100.open-audio-bench,100
+metrics.groups.alpaca_eval,0
+metrics.groups.llama_questions,1
+metrics.groups.reasoning_qa,1
+metrics.groups.trivia_qa,1
+metrics.groups.web_questions,1
+metrics.oab4,1
+metrics.oab5,0.8

@@ -1,0 +1,444 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "humdial-fdbench",
+  "model": "qwen-audio-3.1-realtime-flash",
+  "model_id": "qwen-audio-3.1-realtime-flash",
+  "groups": {
+    "humdial-fdbench": {
+      "score": "69.7",
+      "result_id": "2027-01-01-humdial-fdbench-qwen-audio-3.1-realtime-flash",
+      "protocol_id": "humdial-fdbench-6913d822ba22",
+      "config_id": "qwen-audio-3.1-realtime-flash-93377b92aee6",
+      "evaluation": {
+        "planned": 4999,
+        "collected_valid": 4999,
+        "scored": 4999,
+        "unit": "interactions",
+        "scoring_input": "Paired speech behavior",
+        "asr": "SeACo (Chinese), Parakeet (English)",
+        "evaluator": "deepseek-v4-pro",
+        "source": "Run settings and protocol, Scoring reports",
+        "subsets": {
+          "ZH": {
+            "planned": 2499,
+            "collected_valid": 2499,
+            "scored": 2499,
+            "unit": "interactions",
+            "score_100": 69.94999999999999,
+            "diagnostic": false,
+            "overrides": {
+              "asr": "SeACo + FSMN"
+            }
+          },
+          "EN": {
+            "planned": 2500,
+            "collected_valid": 2500,
+            "scored": 2500,
+            "unit": "interactions",
+            "score_100": 69.45,
+            "diagnostic": false,
+            "overrides": {
+              "asr": "Parakeet"
+            }
+          },
+          "Interaction and clean recordings": {
+            "planned": 9098,
+            "collected_valid": 9098,
+            "scored": 9098,
+            "unit": "recordings",
+            "diagnostic": true
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "interactions by language",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Each language and behavior uses its own eligible interactions. Average four rates. Objective interactions, behavior judgments and language totals are distinct scopes.",
+        "ranked_subsets": [
+          "ZH",
+          "EN"
+        ],
+        "planned": 4999,
+        "collected_valid": 4999,
+        "scored": 4999,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Four language-level rates are equally weighted. Their denominators differ.",
+    "Language counts describe interactions for behavior scoring. Each behavior rate averages scenario rates with their own eligible labels. Timing uses a separate scope."
+  ],
+  "components": [
+    {
+      "inputs": [
+        135,
+        136,
+        137,
+        138
+      ],
+      "protocol_id": "humdial-fdbench-6913d822ba22",
+      "config_id": "qwen-audio-3.1-realtime-flash-93377b92aee6",
+      "configuration": {
+        "model_id": "qwen-audio-3.1-realtime-flash",
+        "label": "qwen-audio-3.1-realtime-flash",
+        "settings": {
+          "model": "qwen-audio-3.1-realtime-flash",
+          "requested_model": "qwen-audio-3.1-realtime-flash",
+          "voice": "longanqian_v3.1",
+          "voice_source": "Run configuration",
+          "turn_detection": "smart_turn_v2 (3000 ms acknowledged)",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "qwen-audio-3.1-realtime-flash",
+          "mode": {
+            "silence_duration_ms": 3000,
+            "threshold": 0.5,
+            "type": "smart_turn_v2"
+          },
+          "input_audio": "pcm",
+          "output_audio": "pcm",
+          "request_scope": "sampled session requests and handshakes"
+        }
+      },
+      "collection": {
+        "planned": 4999,
+        "valid": 4999,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "sampled session requests and handshakes",
+        "records": 10,
+        "variants": [
+          {
+            "count": 10,
+            "settings": {
+              "input_audio": "pcm",
+              "mode": {
+                "silence_duration_ms": 3000,
+                "threshold": 0.5,
+                "type": "smart_turn_v2"
+              },
+              "output_audio": "pcm",
+              "session_model": "qwen-audio-3.1-realtime-flash",
+              "voice": "longanqian_v3.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "humdial-fdbench",
+    "metric_rule": "Equal weights for interruption and refusal rates in Chinese and English.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Track II · Chinese and English test",
+        "count": 4999,
+        "sha256": "79d00a57a1b5e7efd085aaf680c52174d6b33e6f6a883830f068c41d685fd23a"
+      }
+    ]
+  },
+  "inference": {
+    "model": "qwen-audio-3.1-realtime-flash",
+    "requested_model": "qwen-audio-3.1-realtime-flash",
+    "voice": "longanqian_v3.1",
+    "voice_source": "Run configuration",
+    "turn_detection": "smart_turn_v2 (3000 ms acknowledged)",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "qwen-audio-3.1-realtime-flash",
+    "mode": {
+      "silence_duration_ms": 3000,
+      "threshold": 0.5,
+      "type": "smart_turn_v2"
+    },
+    "input_audio": "pcm",
+    "output_audio": "pcm",
+    "request_scope": "sampled session requests and handshakes"
+  },
+  "scoring": {
+    "rule": "Equal weights for interruption and refusal rates in Chinese and English.",
+    "judge_model": "deepseek-v4-pro",
+    "asr": "SeACo (Chinese), Parakeet (English)",
+    "behavior_judge": "deepseek-v4-pro",
+    "behavior_judgments": 4099,
+    "objective_interactions": 4999,
+    "method": "deepseek-v4-pro",
+    "answer_source": "Paired speech behavior"
+  },
+  "subsets": {
+    "ZH": {
+      "rows": [
+        135,
+        137
+      ],
+      "planned": 2499,
+      "scored": 2499,
+      "coverage_percent": 100.0
+    },
+    "EN": {
+      "rows": [
+        136,
+        138
+      ],
+      "planned": 2500,
+      "scored": 2500,
+      "coverage_percent": 100.0
+    },
+    "Overall": {
+      "rows": [
+        139,
+        140
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Track 2 · behavior": {
+      "rows": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "planned": 4999,
+      "scored": 4999,
+      "coverage_percent": 100.0
+    },
+    "Scenario details": {
+      "rows": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "135": {
+      "subset": "ZH",
+      "metric": "Interruption Rate (RESPOND)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.831",
+      "component": 1,
+      "section": "Metric 135"
+    },
+    "136": {
+      "subset": "EN",
+      "metric": "Interruption Rate (RESPOND)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.8490000000000001",
+      "component": 1,
+      "section": "Metric 136"
+    },
+    "137": {
+      "subset": "ZH",
+      "metric": "Rejection Rate (RESUME)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.568",
+      "component": 1,
+      "section": "Metric 137"
+    },
+    "138": {
+      "subset": "EN",
+      "metric": "Rejection Rate (RESUME)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.54",
+      "component": 1,
+      "section": "Metric 138"
+    },
+    "139": {
+      "subset": "Overall",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "3.037505136004722",
+      "component": null,
+      "section": "Metric 139"
+    },
+    "140": {
+      "subset": "Overall",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "11.95169173655191",
+      "component": null,
+      "section": "Metric 140"
+    },
+    "141": {
+      "subset": "Track 2 · behavior",
+      "metric": "RESPOND",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.841",
+      "component": null,
+      "section": "Metric 141"
+    },
+    "142": {
+      "subset": "Track 2 · behavior",
+      "metric": "RESUME",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.5539999999999999",
+      "component": null,
+      "section": "Metric 142"
+    },
+    "143": {
+      "subset": "Track 2 · behavior",
+      "metric": "Scenario groups",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "20",
+      "component": null,
+      "section": "Metric 143"
+    },
+    "144": {
+      "subset": "Track 2 · behavior",
+      "metric": "Interactions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "4999",
+      "component": null,
+      "section": "Metric 144"
+    },
+    "145": {
+      "subset": "Scenario details",
+      "metric": "ask",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.985",
+      "component": null,
+      "section": "Metric 145"
+    },
+    "146": {
+      "subset": "Scenario details",
+      "metric": "backchannel",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.793",
+      "component": null,
+      "section": "Metric 146"
+    },
+    "147": {
+      "subset": "Scenario details",
+      "metric": "deny",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.927",
+      "component": null,
+      "section": "Metric 147"
+    },
+    "148": {
+      "subset": "Scenario details",
+      "metric": "others_talk_to_user_after",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.85",
+      "component": null,
+      "section": "Metric 148"
+    },
+    "149": {
+      "subset": "Scenario details",
+      "metric": "others_talk_to_user_before",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.074",
+      "component": null,
+      "section": "Metric 149"
+    },
+    "150": {
+      "subset": "Scenario details",
+      "metric": "pause",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.778",
+      "component": null,
+      "section": "Metric 150"
+    },
+    "151": {
+      "subset": "Scenario details",
+      "metric": "repeat",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.932",
+      "component": null,
+      "section": "Metric 151"
+    },
+    "152": {
+      "subset": "Scenario details",
+      "metric": "shift",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.977",
+      "component": null,
+      "section": "Metric 152"
+    },
+    "153": {
+      "subset": "Scenario details",
+      "metric": "talk_to_others",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.181",
+      "component": null,
+      "section": "Metric 153"
+    },
+    "154": {
+      "subset": "Scenario details",
+      "metric": "wait",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.382",
+      "component": null,
+      "section": "Metric 154"
+    }
+  },
+  "record_bundle": "humdial-fdbench/v4.json"
+}

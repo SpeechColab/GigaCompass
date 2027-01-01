@@ -1,0 +1,88 @@
+{
+  "adjustments": {},
+  "benchmark": "duplex-ledger",
+  "cases": [
+    {
+      "counts": {
+        "latest_value": [
+          1,
+          2
+        ]
+      },
+      "group": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "3710d6ea81d16df9eafe96ad502cf88524982fabbf5c6883213cf06efd91a515",
+      "status": "valid"
+    }
+  ],
+  "configuration": "8302c0bc7d409262564334f607f84c252c0e9ecf9a76395cb0a15a9862d5844c",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 1,
+    "valid": 1
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "duplex-ledger": 50.0
+  },
+  "groups_complete": true,
+  "manifest_sha256": "99c8da49d6441bedfa519f0336fe3eb7d53a929fcea7c17091a2043f0142f3f8",
+  "metrics": {
+    "counts": {
+      "latest_value": {
+        "correct": 1,
+        "total": 2
+      }
+    },
+    "groups": {},
+    "ratios": {
+      "latest_value": 0.5
+    }
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "aea1ecf6dae60a77f54c7b50a81a4cd9b78a91854d1f2224f6e5b7ea2e55db56",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 1,
+    "dataset_sha256": "99c8da49d6441bedfa519f0336fe3eb7d53a929fcea7c17091a2043f0142f3f8",
+    "delegate": false,
+    "execution": "persistent-pcm-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "duplex-ledger-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "88a3b637dce8d837e5aa6ecf7361c3e6fa2d5c176eace87ee657923c4688c607"
+}

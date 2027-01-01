@@ -1,0 +1,422 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "audio-mc",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "audio-mc": {
+      "score": "41.45474148516183",
+      "result_id": "2027-01-01-audio-mc-doubao-seed-realtime-1.0",
+      "protocol_id": "audio-mc-27a0604aeb86",
+      "config_id": "doubao-seed-realtime-1.0-9ff2836cf8f5",
+      "evaluation": {
+        "planned": 452,
+        "collected_valid": 452,
+        "scored": 452,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "qwen3.8-flash",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "Inference Memory": {
+            "planned": 132,
+            "collected_valid": 132,
+            "scored": 132,
+            "unit": "questions",
+            "score_100": 39.10563973063973,
+            "diagnostic": false
+          },
+          "Instruction Retention": {
+            "planned": 120,
+            "collected_valid": 120,
+            "scored": 120,
+            "unit": "questions",
+            "score_100": 38.925925925925924,
+            "diagnostic": false
+          },
+          "Self-Coherence": {
+            "planned": 83,
+            "collected_valid": 83,
+            "scored": 83,
+            "unit": "questions",
+            "score_100": 43.390881207146265,
+            "diagnostic": false
+          },
+          "Voice Editing": {
+            "planned": 117,
+            "collected_valid": 117,
+            "scored": 117,
+            "unit": "questions",
+            "score_100": 45.32516628670475,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "conversations",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average overall APR and ARS. Retain scored failures. Use each measure's eligible conversations or turns. Diagnostic axes overlap and cannot be added.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 452,
+        "scored": 452,
+        "planned": 452,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "APR and ARS use overlapping groups by axis, audio cue and complete history. Group counts cannot be summed."
+  ],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server VAD, commit after 2 s silence",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "input_audio": "16 kHz PCM16",
+    "output_audio": "24 kHz PCM16",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        18,
+        19
+      ],
+      "scored": 452,
+      "planned": 452,
+      "coverage_percent": 100.0
+    },
+    "Inference Memory": {
+      "rows": [
+        20,
+        21
+      ],
+      "scored": 132,
+      "planned": 132,
+      "coverage_percent": 100.0
+    },
+    "Instruction Retention": {
+      "rows": [
+        22,
+        23
+      ],
+      "scored": 120,
+      "planned": 120,
+      "coverage_percent": 100.0
+    },
+    "Self-Coherence": {
+      "rows": [
+        24,
+        25
+      ],
+      "scored": 83,
+      "planned": 83,
+      "coverage_percent": 100.0
+    },
+    "Voice Editing": {
+      "rows": [
+        26,
+        27
+      ],
+      "scored": 117,
+      "planned": 117,
+      "coverage_percent": 100.0
+    },
+    "Audio Cue Inference Memory": {
+      "rows": [
+        28,
+        29
+      ],
+      "scored": 42,
+      "planned": null,
+      "coverage_percent": null
+    },
+    "Complete History": {
+      "rows": [
+        30,
+        31
+      ],
+      "scored": 451,
+      "planned": null,
+      "coverage_percent": null
+    }
+  },
+  "metrics": {
+    "18": {
+      "subset": "Overall",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "29.86725663716814",
+      "component": 1,
+      "section": "Metric 18"
+    },
+    "19": {
+      "subset": "Overall",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "53.04222633315553",
+      "component": 1,
+      "section": "Metric 19"
+    },
+    "20": {
+      "subset": "Inference Memory",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "34.84848484848485",
+      "component": null,
+      "section": "Metric 20"
+    },
+    "21": {
+      "subset": "Inference Memory",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "43.36279461279461",
+      "component": null,
+      "section": "Metric 21"
+    },
+    "22": {
+      "subset": "Instruction Retention",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "28.33333333333333",
+      "component": null,
+      "section": "Metric 22"
+    },
+    "23": {
+      "subset": "Instruction Retention",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "49.51851851851852",
+      "component": null,
+      "section": "Metric 23"
+    },
+    "24": {
+      "subset": "Self-Coherence",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "32.53012048192771",
+      "component": null,
+      "section": "Metric 24"
+    },
+    "25": {
+      "subset": "Self-Coherence",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "54.25164193236483",
+      "component": null,
+      "section": "Metric 25"
+    },
+    "26": {
+      "subset": "Voice Editing",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "23.93162393162393",
+      "component": null,
+      "section": "Metric 26"
+    },
+    "27": {
+      "subset": "Voice Editing",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "66.71870864178557",
+      "component": null,
+      "section": "Metric 27"
+    },
+    "28": {
+      "subset": "Audio Cue Inference Memory",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "26.19047619047619",
+      "component": null,
+      "section": "Metric 28"
+    },
+    "29": {
+      "subset": "Audio Cue Inference Memory",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "29.36507936507937",
+      "component": null,
+      "section": "Metric 29"
+    },
+    "30": {
+      "subset": "Complete History",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "29.93348115299335",
+      "component": null,
+      "section": "Metric 30"
+    },
+    "31": {
+      "subset": "Complete History",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "53.08592676109306",
+      "component": null,
+      "section": "Metric 31"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        18,
+        19
+      ],
+      "protocol_id": "audio-mc-27a0604aeb86",
+      "config_id": "doubao-seed-realtime-1.0-9ff2836cf8f5",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server VAD, commit after 2 s silence",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "input_audio": "16 kHz PCM16",
+          "output_audio": "24 kHz PCM16",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 452,
+        "valid": 452,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "audio-mc",
+    "metric_rule": "Equal weights for overall APR and ARS.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Audio MultiChallenge",
+        "count": 452,
+        "sha256": "1e820e76a503b7a05f351ff3ebbc8f1e848d56d7b89baeb41d31cef954ba2154"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Equal weights for overall APR and ARS.",
+    "judge_model": "qwen3.8-flash",
+    "asr": "No external ASR",
+    "method": "qwen3.8-flash",
+    "answer_source": "Native text"
+  },
+  "observations": {
+    "20": {
+      "count": 132,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "21": {
+      "count": 132,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "22": {
+      "count": 120,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "23": {
+      "count": 120,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "24": {
+      "count": 83,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "25": {
+      "count": 83,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "26": {
+      "count": 117,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "27": {
+      "count": 117,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "28": {
+      "count": 42,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "29": {
+      "count": 42,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "30": {
+      "count": 451,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    },
+    "31": {
+      "count": 451,
+      "unit": "conversations",
+      "method": "Group by axis, audio cue or complete history. These groups can overlap."
+    }
+  },
+  "record_bundle": "audio-mc/v5.json"
+}

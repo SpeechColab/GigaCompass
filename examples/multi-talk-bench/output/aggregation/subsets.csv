@@ -1,0 +1,6 @@
+group,subset,planned,valid,coverage,metric,value
+selection,all,2,2,1.0,groups.single,40
+selection,all,2,2,1.0,mean,40
+selection,all,2,2,1.0,role_retries,1
+selection,all,2,2,1.0,silent,1
+selection,all,2,2,1.0,zeros,1

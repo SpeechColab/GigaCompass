@@ -1,0 +1,37 @@
+{
+  "available": 2,
+  "benchmark": "audio-mc",
+  "collected": 2,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "audio-mc": 50.0
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 2,
+  "metrics": {
+    "apr": 0.5,
+    "ars": 0.5,
+    "axes": {
+      "memory": {
+        "apr": 0.5,
+        "ars": 0.5,
+        "n": 2
+      }
+    },
+    "cues": 1
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 2,
+  "run_id": "demo",
+  "scorer": "audio-mc-local-replay-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 2
+  },
+  "valid": 2
+}

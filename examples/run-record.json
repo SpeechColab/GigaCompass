@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "task": "s2s",
+  "benchmark_id": null,
+  "run_id": null,
+  "source_type": null,
+  "source_url": null,
+  "source_run_id": null,
+  "comparison_group": null,
+  "model": {
+    "provider": null,
+    "model_id": null,
+    "revision": null
+  },
+  "data": {
+    "revision": null,
+    "split": null,
+    "manifest_id": null,
+    "audio_variant": null
+  },
+  "protocol": {
+    "id": null,
+    "adapter_revision": null,
+    "input_mode": null,
+    "output_channel": null,
+    "prompt_revision": null,
+    "playback": null,
+    "vad": null,
+    "asr": null,
+    "judge": null,
+    "scorer_revision": null,
+    "retry_policy": null,
+    "missing_policy": null
+  },
+  "counts": {
+    "attempted": null,
+    "valid": null,
+    "failed": null
+  },
+  "metrics": [
+    {
+      "metric_id": null,
+      "raw_value": null,
+      "unit": null
+    }
+  ],
+  "reproduction": {
+    "commit": null,
+    "command": null,
+    "artifact_id": null
+  },
+  "notes": null
+}

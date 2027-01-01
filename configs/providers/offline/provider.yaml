@@ -1,0 +1,12 @@
+{
+  "id": "offline",
+  "version": "1",
+  "entrypoint": "gigacompass.benchmarks.exact_text:FixtureProvider",
+  "capabilities": {
+    "audio_input": true,
+    "text_input": true,
+    "text_output": true
+  },
+  "adapter_revision": "1",
+  "pinned_model": "fixed-response"
+}

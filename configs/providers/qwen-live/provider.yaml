@@ -1,0 +1,16 @@
+{
+  "id": "qwen-live",
+  "version": "1",
+  "entrypoint": "gigacompass.qwen_live:QwenLive",
+  "auth": {
+    "api_key_env": "DASHSCOPE_API_KEY"
+  },
+  "capabilities": {
+    "audio_input": true,
+    "tool_calling": true,
+    "duplex": true,
+    "mock_tool_reply": true
+  },
+  "adapter_revision": "frontend-probe-v1",
+  "pinned_model": "qwen-audio-3.1-live"
+}

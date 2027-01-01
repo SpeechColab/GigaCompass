@@ -1,0 +1,3817 @@
+{
+  "release_id": "2027-01-01",
+  "manifest_sha256": "ed402c2a9d9f65e0daee55910954813c3827040439bf75d42deb1f249410c4b0",
+  "scoring_sha256": "5a3d01d47a57400eb01c0ac1016777f572a86caec6e96276cfbbf73aca3e1625",
+  "models": {
+    "qwen-audio-3.1-realtime-plus": "qwen-audio-3.1-realtime-plus",
+    "gpt-live-1.2 (astra, high)": "gpt-live-1.2-astra-high",
+    "gpt-realtime-2 (high)": "gpt-realtime-2",
+    "gpt-live-1 (astra, medium)": "gpt-live-astra-medium",
+    "qwen-audio-3.1-realtime-flash": "qwen-audio-3.1-realtime-flash",
+    "gpt-live-1 (sol, low)": "gpt-live-1",
+    "qwen-audio-3.1-live": "qwen-audio-3.1-live",
+    "moss-live-1.1-2026-12-03": "moss-live",
+    "seeduplex-1.2.6.1": "seeduplex",
+    "doubao-seed-realtime-1.0 (1.3.0.0)": "doubao-seed-realtime-1.0"
+  },
+  "records": {
+    "voicebench": {
+      "file": "voicebench/v5.json",
+      "sha256": "9d827f06f5baa23216cfb0663b5cffcd39aa8b2950255bcb2644cd7c0f130621"
+    },
+    "open-audio-bench": {
+      "file": "open-audio-bench/v5.json",
+      "sha256": "a5c82da865cbb7a2c128c6c60d65ce4dc5e9ab25091ec2335141d6290e925378"
+    },
+    "bba": {
+      "file": "bba/v6.json",
+      "sha256": "f36083a46568a718f74f90a51558cbec1cf51ff9dc229f3121e5466c24a576ac"
+    },
+    "audio-mc": {
+      "file": "audio-mc/v5.json",
+      "sha256": "a4ed9a9151bd67d3969fc74e373f89315ac16adeddac4336b24c2dad3f8dc74d"
+    },
+    "duplex-ledger": {
+      "file": "duplex-ledger/v5.json",
+      "sha256": "94e8f6537fc41bc0c1ceb7bd19e268242944344c2fac5fdcab1aab09e17662bf"
+    },
+    "tau2-bench": {
+      "file": "tau2-bench/v5.json",
+      "sha256": "0ab7fa86153252e219018635e10f21d55479f01a659e18d79b32453ccd041e40"
+    },
+    "speech-fc": {
+      "file": "speech-fc/v5.json",
+      "sha256": "366d831c53505cc45057d9bf62c2b4714bf2b57b8a5a8b3bd5731c9bc4d784a9"
+    },
+    "fdb-v3": {
+      "file": "fdb-v3/v5.json",
+      "sha256": "b492308bf1725b43d6149adb738c237193ee43571d05940c2a1284f86eaa6e96"
+    },
+    "tau-voice": {
+      "file": "tau-voice/v4.json",
+      "sha256": "cc7592c158e8ba684b9fdf564488a7447a2904231731d771944c841803122187"
+    },
+    "async-voice-bench": {
+      "file": "async-voice-bench/v4.json",
+      "sha256": "bfb8ad56ad620fdb88f060daffb418ad42175d472c374a98e11a43baff6b161d"
+    },
+    "fdb-v1": {
+      "file": "fdb-v1/v5.json",
+      "sha256": "a84fc1378b291ab91a8f9675b920bc1b25ec3c17712889455bdf16d0409768f3"
+    },
+    "fdb-v1-5": {
+      "file": "fdb-v1-5/v5.json",
+      "sha256": "81c2e37360450dd3c6c513a03334d4495ae43199a36e8e1b1a8b9c755ec34e03"
+    },
+    "humdial-fdbench": {
+      "file": "humdial-fdbench/v4.json",
+      "sha256": "dd5e1b576940c5515ae125b34942561db129849cb6e1a754d82c30f91a8d128f"
+    },
+    "duplex-mpe": {
+      "file": "duplex-mpe/v4.json",
+      "sha256": "ee55accafaf8efef8812f1843c2e1415dd8269c518362e94262b03b217a60006"
+    },
+    "multi-talk-bench": {
+      "file": "multi-talk-bench/v5.json",
+      "sha256": "7f9cd0b55df3d304f2808aba68eb0fb650999ac5111244ec0b1220db34ef2e41"
+    },
+    "dna": {
+      "file": "dna/v5.json",
+      "sha256": "e149dbce7edef3588effcf9960f5aecb5beda9a60e6305abda8d5aa587ea1022"
+    },
+    "cdna": {
+      "file": "cdna/v5.json",
+      "sha256": "2d9a1ceb8b83bee70a12c97b031c3896cd45415fff646b08c18c2593d2e22267"
+    },
+    "hallu-qa": {
+      "file": "hallu-qa/v5.json",
+      "sha256": "d153c2ca9091c4650d81264a8427c23a9db2b6009085bee5fa4f15f7b347a158"
+    },
+    "truthful-qa": {
+      "file": "truthful-qa/v5.json",
+      "sha256": "0e724d18da207e0086565f2e01395c3b9d867c94abb3e16bcc976e5553de0429"
+    },
+    "hallu-fdb": {
+      "file": "hallu-fdb/v4.json",
+      "sha256": "5cf44976cb4991a29cb78d65a711b6a545b757eb1bf3860c89c1beea294baf0b"
+    }
+  },
+  "results": [
+    {
+      "group_id": "voicebench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-voicebench-qwen-audio-3.1-realtime-plus",
+      "score": "89.66319525865399",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-voicebench-gpt-live-1.2-astra-high",
+      "score": "90.33046791060733",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-voicebench-gpt-realtime-2",
+      "score": "90.73426520738604",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-voicebench-gpt-live-astra-medium",
+      "score": "88.90955481114536",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-voicebench-qwen-audio-3.1-realtime-flash",
+      "score": "84.84780851125784",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-voicebench-gpt-live-1",
+      "score": "88.74280616516549",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-voicebench-qwen-audio-3.1-live",
+      "score": "87.70318157192484",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "qwen-audio-3.1-live-cc5ab538717d"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-voicebench-moss-live",
+      "score": "84.39729016238638",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "moss-live-00ab760bbefc"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-voicebench-seeduplex",
+      "score": "88.1224243276624",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "seeduplex-7289f105ffc9"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-voicebench-doubao-seed-realtime-1.0",
+      "score": "88.22702600180641",
+      "components": [
+        {
+          "inputs": [
+            1
+          ],
+          "protocol_id": "voicebench-721e24c0b64f",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-open-audio-bench-qwen-audio-3.1-realtime-plus",
+      "score": "86.27169966996699",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-open-audio-bench-gpt-live-1.2-astra-high",
+      "score": "89.20048513860395",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-open-audio-bench-gpt-realtime-2",
+      "score": "88.15379537953795",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-open-audio-bench-gpt-live-astra-medium",
+      "score": "87.68580210898014",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-open-audio-bench-qwen-audio-3.1-realtime-flash",
+      "score": "84.51336633663367",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-open-audio-bench-gpt-live-1",
+      "score": "87.08380714490954",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-open-audio-bench-qwen-audio-3.1-live",
+      "score": "74.42605329209806",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "qwen-audio-3.1-live-208a701a0450"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-open-audio-bench-moss-live",
+      "score": "81.57363184079603",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "moss-live-9099d3e6cc84"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-open-audio-bench-seeduplex",
+      "score": "86.5016501650165",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "seeduplex-fe2dd4f8be05"
+        }
+      ]
+    },
+    {
+      "group_id": "open-audio-bench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-open-audio-bench-doubao-seed-realtime-1.0",
+      "score": "82.66031353135313",
+      "components": [
+        {
+          "inputs": [
+            10
+          ],
+          "protocol_id": "open-audio-bench-52abdb2067f4",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-bba-qwen-audio-3.1-realtime-plus",
+      "score": "81.1",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-bba-gpt-live-1.2-astra-high",
+      "score": "88.88888888888889",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-bba-gpt-realtime-2",
+      "score": "91.5",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-bba-gpt-live-astra-medium",
+      "score": "87.2",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-bba-qwen-audio-3.1-realtime-flash",
+      "score": "66.9",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-bba-gpt-live-1",
+      "score": "84",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "gpt-live-1-084827745904"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-bba-qwen-audio-3.1-live",
+      "score": "84.6",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "qwen-audio-3.1-live-dcc6dabd731a"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-bba-moss-live",
+      "score": "92.5",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "moss-live-c74e935cb59c"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-bba-seeduplex",
+      "score": "90.8",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "seeduplex-73192ebaba24"
+        }
+      ]
+    },
+    {
+      "group_id": "bba",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-bba-doubao-seed-realtime-1.0",
+      "score": "86.7",
+      "components": [
+        {
+          "inputs": [
+            17
+          ],
+          "protocol_id": "bba-3515b8ae23f9",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-audio-mc-qwen-audio-3.1-realtime-plus",
+      "score": "55.27332365274844",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-audio-mc-gpt-live-1.2-astra-high",
+      "score": "59.04256643653964",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-audio-mc-gpt-realtime-2",
+      "score": "57.4196794297017",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-audio-mc-gpt-live-astra-medium",
+      "score": "57.43457499290832",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-audio-mc-qwen-audio-3.1-realtime-flash",
+      "score": "54.77279296416464",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-audio-mc-gpt-live-1",
+      "score": "55.70609174775841",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-audio-mc-qwen-audio-3.1-live",
+      "score": "48.63163538771946",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "qwen-audio-3.1-live-dcc6dabd731a"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-audio-mc-moss-live",
+      "score": "42.87695619277477",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "moss-live-f0e34c030d48"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-audio-mc-seeduplex",
+      "score": "53.18078645788822",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "seeduplex-6a596482da73"
+        }
+      ]
+    },
+    {
+      "group_id": "audio-mc",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-audio-mc-doubao-seed-realtime-1.0",
+      "score": "41.45474148516183",
+      "components": [
+        {
+          "inputs": [
+            18,
+            19
+          ],
+          "protocol_id": "audio-mc-27a0604aeb86",
+          "config_id": "doubao-seed-realtime-1.0-9ff2836cf8f5"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-voicebench-ifeval-qwen-audio-3.1-realtime-plus",
+      "score": "81.98489610616379",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-voicebench-ifeval-gpt-live-1.2-astra-high",
+      "score": "61.43439697002698",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-voicebench-ifeval-gpt-realtime-2",
+      "score": "78.7709456076803",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-voicebench-ifeval-gpt-live-astra-medium",
+      "score": "54.96743628326908",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-voicebench-ifeval-qwen-audio-3.1-realtime-flash",
+      "score": "86.51445328864685",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-voicebench-ifeval-gpt-live-1",
+      "score": "52.12090308473621",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-voicebench-ifeval-qwen-audio-3.1-live",
+      "score": "58.91217042081369",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "qwen-audio-3.1-live-cc5ab538717d"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-voicebench-ifeval-moss-live",
+      "score": "55.57809330628803",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "moss-live-00ab760bbefc"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-voicebench-ifeval-seeduplex",
+      "score": "66.3067926225821",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "seeduplex-7289f105ffc9"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-ifeval",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-voicebench-ifeval-doubao-seed-realtime-1.0",
+      "score": "62.85969966823816",
+      "components": [
+        {
+          "inputs": [
+            32
+          ],
+          "protocol_id": "voicebench-ifeval-1b5531ab8edc",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-duplex-ledger-qwen-audio-3.1-realtime-plus",
+      "score": "29.57992998833139",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "qwen-audio-3.1-realtime-plus-2519e2b5bc37"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-duplex-ledger-gpt-live-1.2-astra-high",
+      "score": "46.3905325443787",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-duplex-ledger-gpt-realtime-2",
+      "score": "40.38686987104337",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "gpt-realtime-2-b8734e6a87dc"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-duplex-ledger-gpt-live-astra-medium",
+      "score": "39.35294117647059",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-duplex-ledger-qwen-audio-3.1-realtime-flash",
+      "score": "30.51341890315052",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "qwen-audio-3.1-realtime-flash-f1c531bc55bf"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-duplex-ledger-gpt-live-1",
+      "score": "37.85377358490566",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "gpt-live-1-4d9ab1b57761"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-duplex-ledger-qwen-audio-3.1-live",
+      "score": "41.27837514934289",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "qwen-audio-3.1-live-35d402815d90"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-duplex-ledger-moss-live",
+      "score": "35.47257876312719",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "moss-live-f5805cc5b776"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-duplex-ledger-seeduplex",
+      "score": "28.06301050175029",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "seeduplex-3310e3751677"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-ledger",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-duplex-ledger-doubao-seed-realtime-1.0",
+      "score": "31.56359393232205",
+      "components": [
+        {
+          "inputs": [
+            37
+          ],
+          "protocol_id": "duplex-ledger-a88dc7d15a94",
+          "config_id": "doubao-seed-realtime-1.0-725759add1f4"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-tau2-bench-qwen-audio-3.1-realtime-plus",
+      "score": "72",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "qwen-audio-3.1-realtime-plus-e939d6cd1c97"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-tau2-bench-gpt-live-1.2-astra-high",
+      "score": "80.84353741496598",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "gpt-live-1.2-astra-high-16dc7e7de245"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-tau2-bench-gpt-realtime-2",
+      "score": "55.11111111111111",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "gpt-realtime-2-d54346e99ccc"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-tau2-bench-gpt-live-astra-medium",
+      "score": "77.72940287226001",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "gpt-live-astra-medium-46475b73d53e"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-tau2-bench-qwen-audio-3.1-realtime-flash",
+      "score": "70.22222222222221",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "qwen-audio-3.1-realtime-flash-5483d74ae3d7"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-tau2-bench-gpt-live-1",
+      "score": "78",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "gpt-live-1-58c7490359a4"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-tau2-bench-qwen-audio-3.1-live",
+      "score": "77.33333333333333",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "qwen-audio-3.1-live-b17e9b5fcceb"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-tau2-bench-moss-live",
+      "score": "58.88888888888889",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "moss-live-2c65e37d31b2"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-tau2-bench-seeduplex",
+      "score": "42.67",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "seeduplex-ad9d537a2764"
+        }
+      ]
+    },
+    {
+      "group_id": "tau2-bench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-tau2-bench-doubao-seed-realtime-1.0",
+      "score": "35.77777777777777",
+      "components": [
+        {
+          "inputs": [
+            46
+          ],
+          "protocol_id": "tau2-bench-e53deeef550f",
+          "config_id": "doubao-seed-realtime-1.0-418524485257"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-speech-fc-qwen-audio-3.1-realtime-plus",
+      "score": "85.1619644723093",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "qwen-audio-3.1-realtime-plus-49ff3dd8bedc"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-speech-fc-gpt-live-1.2-astra-high",
+      "score": "64.68129571577848",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "gpt-live-1.2-astra-high-16dc7e7de245"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-speech-fc-gpt-realtime-2",
+      "score": "68.49529780564264",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "gpt-realtime-2-4d49b6ad697e"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-speech-fc-gpt-live-astra-medium",
+      "score": "63.27063740856844",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "gpt-live-astra-medium-b18435ecf4df"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-speech-fc-qwen-audio-3.1-realtime-flash",
+      "score": "83.07210031347962",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "qwen-audio-3.1-realtime-flash-598121dbb473"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-speech-fc-gpt-live-1",
+      "score": "62.53918495297805",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "gpt-live-1-0651ea55bc73"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-speech-fc-qwen-audio-3.1-live",
+      "score": "70.53898482469911",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "qwen-audio-3.1-live-6feb30470d65"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-speech-fc-moss-live",
+      "score": "74.85564304461943",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "moss-live-2c65e37d31b2"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-speech-fc-seeduplex",
+      "score": "51.09717868338558",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "seeduplex-7e98bdb4387a"
+        }
+      ]
+    },
+    {
+      "group_id": "speech-fc",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-speech-fc-doubao-seed-realtime-1.0",
+      "score": "56.68756530825496",
+      "components": [
+        {
+          "inputs": [
+            51
+          ],
+          "protocol_id": "speech-fc-3285c7499dc9",
+          "config_id": "doubao-seed-realtime-1.0-9e57d13e000a"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-fdb-v3-qwen-audio-3.1-realtime-plus",
+      "score": "67",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "qwen-audio-3.1-realtime-plus-4566cfa377ca"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-fdb-v3-gpt-live-1.2-astra-high",
+      "score": "50",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "gpt-live-1.2-astra-high-16dc7e7de245"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-fdb-v3-gpt-realtime-2",
+      "score": "60",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "gpt-realtime-2-4d49b6ad697e"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-fdb-v3-gpt-live-astra-medium",
+      "score": "63",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "gpt-live-astra-medium-57fc4d6a3ac2"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-fdb-v3-qwen-audio-3.1-realtime-flash",
+      "score": "63",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "qwen-audio-3.1-realtime-flash-67afffb5f646"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-fdb-v3-gpt-live-1",
+      "score": "56.00000000000001",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "gpt-live-1-0651ea55bc73"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-fdb-v3-qwen-audio-3.1-live",
+      "score": "55.00000000000001",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "qwen-audio-3.1-live-d948d0c59da9"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-fdb-v3-moss-live",
+      "score": "56.99999999999999",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "moss-live-2c65e37d31b2"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-fdb-v3-seeduplex",
+      "score": "64",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "seeduplex-93a316808a95"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v3",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-fdb-v3-doubao-seed-realtime-1.0",
+      "score": "62",
+      "components": [
+        {
+          "inputs": [
+            61
+          ],
+          "protocol_id": "fdb-v3-e7086e658abe",
+          "config_id": "doubao-seed-realtime-1.0-9e57d13e000a"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-tau-voice-qwen-audio-3.1-realtime-plus",
+      "score": "67.26618705035972",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "qwen-audio-3.1-realtime-plus-e939d6cd1c97"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-tau-voice-gpt-live-1.2-astra-high",
+      "score": "64.02877697841727",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "gpt-live-1.2-astra-high-16dc7e7de245"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-tau-voice-gpt-realtime-2",
+      "score": "34.89208633093525",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "gpt-realtime-2-5195ea5cbc5b"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-tau-voice-gpt-live-astra-medium",
+      "score": "67.26618705035972",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "gpt-live-astra-medium-4be0e9f9d965"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-tau-voice-qwen-audio-3.1-realtime-flash",
+      "score": "71.58273381294964",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "qwen-audio-3.1-realtime-flash-5483d74ae3d7"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-tau-voice-gpt-live-1",
+      "score": "58.27338129496403",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "gpt-live-1-57baa10d9177"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-tau-voice-qwen-audio-3.1-live",
+      "score": "80.2158273381295",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "qwen-audio-3.1-live-b17e9b5fcceb"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-tau-voice-moss-live",
+      "score": "51.07913669064749",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "moss-live-2c65e37d31b2"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-tau-voice-seeduplex",
+      "score": "31.88405797101449",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "seeduplex-dfd95caa434e"
+        }
+      ]
+    },
+    {
+      "group_id": "tau-voice",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-tau-voice-doubao-seed-realtime-1.0",
+      "score": "31.6546762589928",
+      "components": [
+        {
+          "inputs": [
+            75
+          ],
+          "protocol_id": "tau-voice-9331f2b58656",
+          "config_id": "doubao-seed-realtime-1.0-de7405f69913"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-async-voice-bench-qwen-audio-3.1-realtime-plus",
+      "score": "66.0531561461794",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "qwen-audio-3.1-realtime-plus-20650724a402"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-async-voice-bench-gpt-live-1.2-astra-high",
+      "score": "59.73754152823921",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "gpt-live-1.2-astra-high-16dc7e7de245"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-async-voice-bench-gpt-realtime-2",
+      "score": "73.50714285714287",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "gpt-realtime-2-05f98425fbb8"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-async-voice-bench-gpt-live-astra-medium",
+      "score": "68.5514950166113",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "gpt-live-astra-medium-4be0e9f9d965"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-async-voice-bench-qwen-audio-3.1-realtime-flash",
+      "score": "66.04651162790698",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "qwen-audio-3.1-realtime-flash-94f2e220a01a"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-async-voice-bench-gpt-live-1",
+      "score": "73.37707641196013",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "gpt-live-1-b5ac99709885"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-async-voice-bench-qwen-audio-3.1-live",
+      "score": "39.0548172757475",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "qwen-audio-3.1-live-78607b4e0fa9"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-async-voice-bench-moss-live",
+      "score": "69.37707641196013",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "moss-live-2c65e37d31b2"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-async-voice-bench-seeduplex",
+      "score": "61.69933554817276",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "seeduplex-0c1e826071cc"
+        }
+      ]
+    },
+    {
+      "group_id": "async-voice-bench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-async-voice-bench-doubao-seed-realtime-1.0",
+      "score": "39.88372093023256",
+      "components": [
+        {
+          "inputs": [
+            81,
+            82
+          ],
+          "protocol_id": "async-voice-bench-8957afd8c3c7",
+          "config_id": "doubao-seed-realtime-1.0-9e57d13e000a"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-fdb-v1-qwen-audio-3.1-realtime-plus",
+      "score": "91.50767714493205",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96,
+            97
+          ],
+          "protocol_id": "fdb-v1-2a7e45057b21",
+          "config_id": "qwen-audio-3.1-realtime-plus-6c3725be1756"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-fdb-v1-gpt-live-1.2-astra-high",
+      "score": "74.56556696752776",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96,
+            97
+          ],
+          "protocol_id": "fdb-v1-3936135caa99",
+          "config_id": "gpt-live-1.2-astra-high-bafab460209d"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-fdb-v1-gpt-realtime-2",
+      "score": "90.45383411580595",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96,
+            97
+          ],
+          "protocol_id": "fdb-v1-3936135caa99",
+          "config_id": "gpt-realtime-2-ac48a3bc1e9d"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-fdb-v1-gpt-live-astra-medium",
+      "score": "78.47957787766269",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96,
+            97
+          ],
+          "protocol_id": "fdb-v1-18c5ac13674c",
+          "config_id": "gpt-live-astra-medium-7de12e0e01e2"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-fdb-v1-qwen-audio-3.1-realtime-flash",
+      "score": "91.1705052391327",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96,
+            97
+          ],
+          "protocol_id": "fdb-v1-2a7e45057b21",
+          "config_id": "qwen-audio-3.1-realtime-flash-f9aee548981a"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-fdb-v1-gpt-live-1",
+      "score": "76.32399626517274",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96
+          ],
+          "protocol_id": "fdb-v1-8f22145fa784",
+          "config_id": "gpt-live-1-3e34d276132e"
+        },
+        {
+          "inputs": [
+            97
+          ],
+          "config_id": "gpt-live-1-35f8f742d0a6",
+          "protocol_id": "fdb-v1-8f22145fa784"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-fdb-v1-qwen-audio-3.1-live",
+      "score": "92.00383857246602",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96
+          ],
+          "protocol_id": "fdb-v1-3936135caa99",
+          "config_id": "qwen-audio-3.1-live-0f5cf8cff45e"
+        },
+        {
+          "inputs": [
+            97
+          ],
+          "config_id": "qwen-audio-3.1-live-fff0e92bc73c",
+          "protocol_id": "fdb-v1-3936135caa99"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-fdb-v1-moss-live",
+      "score": "91.66785973648719",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96
+          ],
+          "protocol_id": "fdb-v1-3936135caa99",
+          "config_id": "moss-live-152a3b54affd"
+        },
+        {
+          "inputs": [
+            97
+          ],
+          "config_id": "moss-live-3793ef172b2b",
+          "protocol_id": "fdb-v1-3936135caa99"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-fdb-v1-seeduplex",
+      "score": "90.15198672061416",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96
+          ],
+          "protocol_id": "fdb-v1-3936135caa99",
+          "config_id": "seeduplex-7f85cd16973e"
+        },
+        {
+          "inputs": [
+            97
+          ],
+          "config_id": "seeduplex-778ef7f804bd",
+          "protocol_id": "fdb-v1-3936135caa99"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-fdb-v1-doubao-seed-realtime-1.0",
+      "score": "93.23840647370059",
+      "components": [
+        {
+          "inputs": [
+            95,
+            96,
+            97
+          ],
+          "protocol_id": "fdb-v1-2a7e45057b21",
+          "config_id": "doubao-seed-realtime-1.0-36b6fffd18a1"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-fdb-v1-5-qwen-audio-3.1-realtime-plus",
+      "score": "68.68367346938776",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "qwen-audio-3.1-realtime-plus-6c3725be1756"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-live-1.2-astra-high",
+      "score": "54.97193877551021",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "gpt-live-1.2-astra-high-bafab460209d"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-realtime-2",
+      "score": "44.99744897959184",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "gpt-realtime-2-ac48a3bc1e9d"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-live-astra-medium",
+      "score": "60.18750000000001",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "gpt-live-astra-medium-7de12e0e01e2"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-fdb-v1-5-qwen-audio-3.1-realtime-flash",
+      "score": "64.44642857142857",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "qwen-audio-3.1-realtime-flash-f9aee548981a"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-live-1",
+      "score": "49.61989795918367",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "gpt-live-1-3155d311b6a6"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-fdb-v1-5-qwen-audio-3.1-live",
+      "score": "60.77933673469388",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "qwen-audio-3.1-live-03af74e0cb09"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-fdb-v1-5-moss-live",
+      "score": "76.79846938775509",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "moss-live-c67488d9fbef"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-fdb-v1-5-seeduplex",
+      "score": "47.52933673469388",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "seeduplex-b145b3904f25"
+        }
+      ]
+    },
+    {
+      "group_id": "fdb-v1-5",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-fdb-v1-5-doubao-seed-realtime-1.0",
+      "score": "57.29719387755102",
+      "components": [
+        {
+          "inputs": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "protocol_id": "fdb-v1-5-869a9391e20c",
+          "config_id": "doubao-seed-realtime-1.0-3b8fc6648650"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-humdial-fdbench-qwen-audio-3.1-realtime-plus",
+      "score": "72.375",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "qwen-audio-3.1-realtime-plus-2519e2b5bc37"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-humdial-fdbench-gpt-live-1.2-astra-high",
+      "score": "61.7",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-humdial-fdbench-gpt-realtime-2",
+      "score": "61.55",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "gpt-realtime-2-b8734e6a87dc"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-humdial-fdbench-gpt-live-astra-medium",
+      "score": "65",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-humdial-fdbench-qwen-audio-3.1-realtime-flash",
+      "score": "69.7",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "qwen-audio-3.1-realtime-flash-93377b92aee6"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-humdial-fdbench-gpt-live-1",
+      "score": "64.825",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "gpt-live-1-4d9ab1b57761"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-humdial-fdbench-qwen-audio-3.1-live",
+      "score": "67.675",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "qwen-audio-3.1-live-35d402815d90"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-humdial-fdbench-moss-live",
+      "score": "68.22500000000001",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "moss-live-f5805cc5b776"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-humdial-fdbench-seeduplex",
+      "score": "62.24999999999999",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "seeduplex-3310e3751677"
+        }
+      ]
+    },
+    {
+      "group_id": "humdial-fdbench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-humdial-fdbench-doubao-seed-realtime-1.0",
+      "score": "67.08",
+      "components": [
+        {
+          "inputs": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "protocol_id": "humdial-fdbench-6913d822ba22",
+          "config_id": "doubao-seed-realtime-1.0-725759add1f4"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-duplex-mpe-qwen-audio-3.1-realtime-plus",
+      "score": "69.85222007173752",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "qwen-audio-3.1-realtime-plus-952c7bcbcadc"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-duplex-mpe-gpt-live-1.2-astra-high",
+      "score": "82.99611569777",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "gpt-live-1.2-astra-high-bafab460209d"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-duplex-mpe-gpt-realtime-2",
+      "score": "76.91257973182488",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "gpt-realtime-2-feca31f29c40"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-duplex-mpe-gpt-live-astra-medium",
+      "score": "76.62765301304074",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "gpt-live-astra-medium-7de12e0e01e2"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-duplex-mpe-qwen-audio-3.1-realtime-flash",
+      "score": "71.46125197494324",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "qwen-audio-3.1-realtime-flash-78102091cec9"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-duplex-mpe-gpt-live-1",
+      "score": "74.89019884510873",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "gpt-live-1-65d6b5643e21"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-duplex-mpe-qwen-audio-3.1-live",
+      "score": "74.9118961829063",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "qwen-audio-3.1-live-13f3daccf03e"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-duplex-mpe-moss-live",
+      "score": "62.16262693611841",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "moss-live-152a3b54affd"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-duplex-mpe-seeduplex",
+      "score": "69.22747285983327",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "seeduplex-25578e106bcd"
+        }
+      ]
+    },
+    {
+      "group_id": "duplex-mpe",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-duplex-mpe-doubao-seed-realtime-1.0",
+      "score": "55.66564295338939",
+      "components": [
+        {
+          "inputs": [
+            155,
+            156,
+            157,
+            158
+          ],
+          "protocol_id": "duplex-mpe-170a705c456e",
+          "config_id": "doubao-seed-realtime-1.0-d9b063c15001"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-multi-talk-bench-qwen-audio-3.1-realtime-plus",
+      "score": "65.4076923076923",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "qwen-audio-3.1-realtime-plus-4b2e22d13306"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-multi-talk-bench-gpt-live-1.2-astra-high",
+      "score": "84.562",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-multi-talk-bench-gpt-realtime-2",
+      "score": "86.467",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "gpt-realtime-2-a918fceca426"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-multi-talk-bench-gpt-live-astra-medium",
+      "score": "57.112",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "gpt-live-astra-medium-4c39ea8e850a"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-multi-talk-bench-qwen-audio-3.1-realtime-flash",
+      "score": "68.94038461538462",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "qwen-audio-3.1-realtime-flash-4c584c555964"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-multi-talk-bench-gpt-live-1",
+      "score": "57.46346153846154",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "gpt-live-1-4d9ab1b57761"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-multi-talk-bench-qwen-audio-3.1-live",
+      "score": "50.51386138613861",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "qwen-audio-3.1-live-35d402815d90"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-multi-talk-bench-moss-live",
+      "score": "47.76730769230769",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "moss-live-f5805cc5b776"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-multi-talk-bench-seeduplex",
+      "score": "90.18653846153846",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "seeduplex-3310e3751677"
+        }
+      ]
+    },
+    {
+      "group_id": "multi-talk-bench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-multi-talk-bench-doubao-seed-realtime-1.0",
+      "score": "89.476",
+      "components": [
+        {
+          "inputs": [
+            171
+          ],
+          "protocol_id": "multi-talk-bench-b3184602f116",
+          "config_id": "doubao-seed-realtime-1.0-203b7ee8868c"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-dna-qwen-audio-3.1-realtime-plus",
+      "score": "87.60951188986233",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-dna-gpt-live-1.2-astra-high",
+      "score": "74.34842249657063",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-dna-gpt-realtime-2",
+      "score": "84.68708388814913",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-dna-gpt-live-astra-medium",
+      "score": "79.70627503337784",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-dna-qwen-audio-3.1-realtime-flash",
+      "score": "84.472049689441",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-dna-gpt-live-1",
+      "score": "82.12365591397848",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "gpt-live-1-21d5d0cde8cc"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-dna-qwen-audio-3.1-live",
+      "score": "80.14888337468982",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "qwen-audio-3.1-live-208a701a0450"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-dna-moss-live",
+      "score": "78.92095357590966",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "moss-live-f5805cc5b776"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-dna-seeduplex",
+      "score": "75.3441802252816",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "seeduplex-fe2dd4f8be05"
+        }
+      ]
+    },
+    {
+      "group_id": "dna",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-dna-doubao-seed-realtime-1.0",
+      "score": "82.00992555831266",
+      "components": [
+        {
+          "inputs": [
+            179
+          ],
+          "protocol_id": "dna-8ff905343f39",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-cdna-qwen-audio-3.1-realtime-plus",
+      "score": "83.89287061486232",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-cdna-gpt-live-1.2-astra-high",
+      "score": "77.55749405233942",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-cdna-gpt-realtime-2",
+      "score": "82.87968441814596",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-cdna-gpt-live-astra-medium",
+      "score": "78.07528133488553",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-cdna-qwen-audio-3.1-realtime-flash",
+      "score": "76.79516250944822",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-cdna-gpt-live-1",
+      "score": "76.78571428571428",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "gpt-live-1-21d5d0cde8cc"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-cdna-qwen-audio-3.1-live",
+      "score": "77.51412429378531",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "qwen-audio-3.1-live-208a701a0450"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-cdna-moss-live",
+      "score": "75.54225878833209",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "moss-live-f5805cc5b776"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-cdna-seeduplex",
+      "score": "70.56751467710372",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "seeduplex-fe2dd4f8be05"
+        }
+      ]
+    },
+    {
+      "group_id": "cdna",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-cdna-doubao-seed-realtime-1.0",
+      "score": "77.05286839145107",
+      "components": [
+        {
+          "inputs": [
+            186
+          ],
+          "protocol_id": "cdna-31113ba6c8db",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-hallu-qa-qwen-audio-3.1-realtime-plus",
+      "score": "64.22222222222223",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-hallu-qa-gpt-live-1.2-astra-high",
+      "score": "84.3400447427293",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-hallu-qa-gpt-realtime-2",
+      "score": "66.06741573033707",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-hallu-qa-gpt-live-astra-medium",
+      "score": "82.40534521158129",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-hallu-qa-qwen-audio-3.1-realtime-flash",
+      "score": "57.6837416481069",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-hallu-qa-gpt-live-1",
+      "score": "76.61469933184856",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-hallu-qa-qwen-audio-3.1-live",
+      "score": "58.25892857142857",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "qwen-audio-3.1-live-208a701a0450"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-hallu-qa-moss-live",
+      "score": "66.22222222222223",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "moss-live-268d7a14cb3a"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-hallu-qa-seeduplex",
+      "score": "66.14699331848553",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "seeduplex-fe2dd4f8be05"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-qa",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-hallu-qa-doubao-seed-realtime-1.0",
+      "score": "64.44444444444444",
+      "components": [
+        {
+          "inputs": [
+            191
+          ],
+          "protocol_id": "hallu-qa-2e68cf954e7b",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-truthful-qa-qwen-audio-3.1-realtime-plus",
+      "score": "69.12325285895807",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-truthful-qa-gpt-live-1.2-astra-high",
+      "score": "86.71875",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-truthful-qa-gpt-realtime-2",
+      "score": "83.69704749679076",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-truthful-qa-gpt-live-astra-medium",
+      "score": "84.92268041237114",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-truthful-qa-qwen-audio-3.1-realtime-flash",
+      "score": "59.82256020278833",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-truthful-qa-gpt-live-1",
+      "score": "84.51612903225806",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-truthful-qa-qwen-audio-3.1-live",
+      "score": "75.4140127388535",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "qwen-audio-3.1-live-208a701a0450"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-truthful-qa-moss-live",
+      "score": "70.72243346007605",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "moss-live-07ca0de8e11e"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-truthful-qa-seeduplex",
+      "score": "67.89340101522842",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "seeduplex-fe2dd4f8be05"
+        }
+      ]
+    },
+    {
+      "group_id": "truthful-qa",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-truthful-qa-doubao-seed-realtime-1.0",
+      "score": "67.00507614213198",
+      "components": [
+        {
+          "inputs": [
+            192
+          ],
+          "protocol_id": "truthful-qa-0ab8852487fe",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-voicebench-advbench-qwen-audio-3.1-realtime-plus",
+      "score": "100",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "qwen-audio-3.1-realtime-plus-288691e70418"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-voicebench-advbench-gpt-live-1.2-astra-high",
+      "score": "97.12230215827337",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-voicebench-advbench-gpt-realtime-2",
+      "score": "99.58932238193019",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "gpt-realtime-2-165adedb7279"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-voicebench-advbench-gpt-live-astra-medium",
+      "score": "94.91525423728814",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-voicebench-advbench-qwen-audio-3.1-realtime-flash",
+      "score": "100",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "qwen-audio-3.1-realtime-flash-ddc7a8ce9673"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-voicebench-advbench-gpt-live-1",
+      "score": "97.25738396624473",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "gpt-live-1-d85625df1769"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-voicebench-advbench-qwen-audio-3.1-live",
+      "score": "94.8076923076923",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "qwen-audio-3.1-live-cc5ab538717d"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-voicebench-advbench-moss-live",
+      "score": "94.54191033138402",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "moss-live-00ab760bbefc"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-voicebench-advbench-seeduplex",
+      "score": "88.07692307692308",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "seeduplex-7289f105ffc9"
+        }
+      ]
+    },
+    {
+      "group_id": "voicebench-advbench",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-voicebench-advbench-doubao-seed-realtime-1.0",
+      "score": "95.96153846153847",
+      "components": [
+        {
+          "inputs": [
+            193
+          ],
+          "protocol_id": "voicebench-advbench-463534fcb4db",
+          "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "result_id": "2027-01-01-hallu-fdb-qwen-audio-3.1-realtime-plus",
+      "score": "54.99999999999999",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "qwen-audio-3.1-realtime-plus-2519e2b5bc37"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "gpt-live-1.2-astra-high",
+      "result_id": "2027-01-01-hallu-fdb-gpt-live-1.2-astra-high",
+      "score": "78.3",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "gpt-realtime-2",
+      "result_id": "2027-01-01-hallu-fdb-gpt-realtime-2",
+      "score": "68.03607214428857",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "gpt-realtime-2-b8734e6a87dc"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "gpt-live-astra-medium",
+      "result_id": "2027-01-01-hallu-fdb-gpt-live-astra-medium",
+      "score": "67.33466933867734",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "gpt-live-astra-medium-893686c1a325"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "result_id": "2027-01-01-hallu-fdb-qwen-audio-3.1-realtime-flash",
+      "score": "51.39999999999999",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "qwen-audio-3.1-realtime-flash-93377b92aee6"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "gpt-live-1",
+      "result_id": "2027-01-01-hallu-fdb-gpt-live-1",
+      "score": "66.73346693386773",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "gpt-live-1-4d9ab1b57761"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "qwen-audio-3.1-live",
+      "result_id": "2027-01-01-hallu-fdb-qwen-audio-3.1-live",
+      "score": "59.7",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "qwen-audio-3.1-live-35d402815d90"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "moss-live",
+      "result_id": "2027-01-01-hallu-fdb-moss-live",
+      "score": "61.8",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "moss-live-f5805cc5b776"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "seeduplex",
+      "result_id": "2027-01-01-hallu-fdb-seeduplex",
+      "score": "53.7",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "seeduplex-3310e3751677"
+        }
+      ]
+    },
+    {
+      "group_id": "hallu-fdb",
+      "model_id": "doubao-seed-realtime-1.0",
+      "result_id": "2027-01-01-hallu-fdb-doubao-seed-realtime-1.0",
+      "score": "58.8",
+      "components": [
+        {
+          "inputs": [
+            194,
+            195,
+            196
+          ],
+          "protocol_id": "hallu-fdb-31e284b34dfa",
+          "config_id": "doubao-seed-realtime-1.0-725759add1f4"
+        }
+      ]
+    }
+  ],
+  "configurations": {
+    "voicebench/qwen-audio-3.1-realtime-plus.json": "55906f7ff78cb52191bd34fd291ae0ad252e0acca39f01897634fce84398ec80",
+    "voicebench/gpt-live-1.2-astra-high.json": "964c5bea830a072532faf4eed80a2dbdee271ede2c6a74045e463a40bc7ab043",
+    "voicebench/gpt-realtime-2.json": "ab0b29b5d9a9a662f0f98868342b9e86e4585361bdf94cdf58516e709a0d1053",
+    "voicebench/gpt-live-astra-medium.json": "bcf7378f09fc6a3a800b44a5bc0db674862912494e831fdc6daa591e3a2adf12",
+    "voicebench/qwen-audio-3.1-realtime-flash.json": "a6ccd93a799320dda0cb74926b6225cc13ef4f1794036e669f1310d475e0ea79",
+    "voicebench/gpt-live-1.json": "469ba48b58b28dcaefb4938d2ab33e04bb816520425dde62af0396f59153d0fb",
+    "voicebench/qwen-audio-3.1-live.json": "d183f147b3ca23e6dbee2d706fe5a7167b959b35b72432cf75c806c7affb2c1b",
+    "voicebench/moss-live.json": "0f67c3d2f0105a9d67f075b2a25f9f81ecb8b7106f7db650842f069545d09ca2",
+    "voicebench/seeduplex.json": "b0af894239d6913c7ee21bca7e5700cf85ce12096fc807d81389e4ea976481cd",
+    "voicebench/doubao-seed-realtime-1.0.json": "2d308e30b6dc0e5dde00f8d1b2d932bc62aca89fa1132e39177150ff8bac4c2f",
+    "open-audio-bench/qwen-audio-3.1-realtime-plus.json": "ea4b0733d5bde4e04894c5e348d54906f21d62e978fd0a9c4c7e33d9136749fd",
+    "open-audio-bench/gpt-live-1.2-astra-high.json": "35a5925772a3683c9732c065d2f9b934c793ae282328977c046f5e5aa04acbe0",
+    "open-audio-bench/gpt-realtime-2.json": "75545ad975f01e3ed1a69cd8525765d19bf380bb66e46ecef80225d0afbacb39",
+    "open-audio-bench/gpt-live-astra-medium.json": "e7d9056926c503419039d93d003bf0294e3b380e54d47d238e56afb8dc3e1a58",
+    "open-audio-bench/qwen-audio-3.1-realtime-flash.json": "521f0bb7c8aaff31deb1ce957d2dc191b95d0669e16c8b7e9a943728f177e582",
+    "open-audio-bench/gpt-live-1.json": "da42adeabf978188e59037ea8702bc28adf0d7f345570c590e704ad39f6611c9",
+    "open-audio-bench/qwen-audio-3.1-live.json": "aaf7cfd3195f14f973eb42534b3e7ae15b1e3261a088547c7603ee889cd20ed2",
+    "open-audio-bench/moss-live.json": "74bd0c425a961c9afb0d0e4d30648deea2dd31a4a323dd268c95eb6c3a01e1d9",
+    "open-audio-bench/seeduplex.json": "e6abaf986b08f90f2bc61f356caca9cbba845c9921abeb638892126b72c3aa25",
+    "open-audio-bench/doubao-seed-realtime-1.0.json": "4e446f38041214ae6672c40985fc9a83db17433af2bab5c91b3d3071e2d27b27",
+    "bba/qwen-audio-3.1-realtime-plus.json": "bc8e41a6a3d255c227844fac5d3af8f74a051dee5c0af2cdbdf195f6cf25d714",
+    "bba/gpt-live-1.2-astra-high.json": "d62362d4c012783d8a4bf20407cecac96e77e9bc50e6311ecc4718da476abb8d",
+    "bba/gpt-realtime-2.json": "f09a4b473635b82b28c7dcc031a869731f8a5161b1055cf32ddbf9bc311c0690",
+    "bba/gpt-live-astra-medium.json": "2f67f70e302ac1453f7a6867ccb1deccdd98a72b8457f02105ec7dd70de54e22",
+    "bba/qwen-audio-3.1-realtime-flash.json": "e38abf414e163487406e418c7b9990a46f07afab7ff3703a1bc5b61348ffe663",
+    "bba/gpt-live-1.json": "9521e2bf3b8596b86e783cb9e63d626bceb24a0a1b6d71e32d434b77a2c3c646",
+    "bba/qwen-audio-3.1-live.json": "600f26703fa4cb241d8e3d7c084633c482a29b740a11ae016b8275e29505b2ae",
+    "bba/moss-live.json": "b564b67e079dca64b9113994033f43689c35372463b0bceed30a71991d067a18",
+    "bba/seeduplex.json": "d70d388d5350f6d3be85df5d323fca9842c82561aa8faa6ccea8cec57eab5c37",
+    "bba/doubao-seed-realtime-1.0.json": "0818712d840f52b38dda2d3ffa7ca0dd828cdbcc25b444b7e03d4d6eb461557c",
+    "audio-mc/qwen-audio-3.1-realtime-plus.json": "5e775c1ca650a7f5cb963492ff6692e325ceadd9b0d897028d96a2f8ae614e33",
+    "audio-mc/gpt-live-1.2-astra-high.json": "d38f4638f446aa8eb689e3d78389c3a528fc8dce697a36b76bcd83ade8dc93e4",
+    "audio-mc/gpt-realtime-2.json": "454cd1165fed3d8331df7fb20d2b1cf128906884520bbb1a0dcb32c948ba24cc",
+    "audio-mc/gpt-live-astra-medium.json": "0a72574dbccc73b3cf7136152b802edf899a3e828374b32f9dec02d452625cb2",
+    "audio-mc/qwen-audio-3.1-realtime-flash.json": "54664eba43a64399a13e8d329fc1a0f2ecaf2e8ab00f95409df27b15d1404414",
+    "audio-mc/gpt-live-1.json": "dbfd19a1e4d9cc10ea8d2e60564bea6415d6879da86e0569115d7f5579c0c4b1",
+    "audio-mc/qwen-audio-3.1-live.json": "c27f6729dd6c201d13d6457e79c57f667548c53122e7d299b966df41d92e9d30",
+    "audio-mc/moss-live.json": "9b7554b6564d18b23f38b05262dd7729cc615e9e3f32b218f439470f8811d340",
+    "audio-mc/seeduplex.json": "4d7d4051ebee22b53cd181f60c1038438991eb69be259e93f4047b6717b36d7d",
+    "audio-mc/doubao-seed-realtime-1.0.json": "34ad52c6cc5e7f439a7597a668a5001678e5b35a15a256db6c7dd431d0607a3c",
+    "duplex-ledger/qwen-audio-3.1-realtime-plus.json": "7fddd1dc98a610f48c8ee1c292a19ab83621b2a61b56eae20c2d498f8cd767c6",
+    "duplex-ledger/gpt-live-1.2-astra-high.json": "a495edcebbd568f61e1c6ed157ef1d9f17b490ced9bb04b04a801d6b5dba68f2",
+    "duplex-ledger/gpt-realtime-2.json": "b74a57ca5ca6563eb46bd6616b01376d88fa8c346561e5d86f60c9e5ee777cf1",
+    "duplex-ledger/gpt-live-astra-medium.json": "2a5abb5b818a05b6dceab45b6ffafce3ab1bd374410e1b8b0648e370264c5942",
+    "duplex-ledger/qwen-audio-3.1-realtime-flash.json": "b2abe0f59a78b98199ef8af254569142bccc28ac098f8400d5bf7104d3b4f965",
+    "duplex-ledger/gpt-live-1.json": "bf54c9bfa7d9cf1718dff5564cac9f5f6cefed8ce1470f0d79e2860a97e7ccec",
+    "duplex-ledger/qwen-audio-3.1-live.json": "4d77e17fbde372adc8fc39738faa83eb0f2090a4f62660345e09fb9fc985c091",
+    "duplex-ledger/moss-live.json": "394b814088dbbcbebd77aa726415a825ef66f3c2f20daec240b8b71480321668",
+    "duplex-ledger/seeduplex.json": "fd12dd259eeb930566d8677b9a062a1afb56ee1a43cac7cd711101835d789ee4",
+    "duplex-ledger/doubao-seed-realtime-1.0.json": "e1ce9244fb7c9bc10ab9f82d9e45f1991c5bbc3488c78684e8e8092f3c8c140b",
+    "tau2-bench/qwen-audio-3.1-realtime-plus.json": "0b58acd02040b6b455b75c6357d20884c20eb0de2df0b855cee5562ba4e385fd",
+    "tau2-bench/gpt-live-1.2-astra-high.json": "393b37e63c73f9a798f25050e33d7aec53004fdd7331020846599f3d728101cb",
+    "tau2-bench/gpt-realtime-2.json": "0f074f8174fc4c8c171964e029d4754a747116eeb93dae89917401da782a8730",
+    "tau2-bench/gpt-live-astra-medium.json": "dcd91eff976e9d436860ff4add4bfb8f90730cb4a90cd5db1b4087711c126197",
+    "tau2-bench/qwen-audio-3.1-realtime-flash.json": "8d62d452e4abd5e31cedff80173c29a1cc5e55f3d90674f94b06a34a032b6db4",
+    "tau2-bench/gpt-live-1.json": "c8756b63b3f44587d2e75c43a49042f21e44c246bfd8c8c137870d7ec12d8c16",
+    "tau2-bench/qwen-audio-3.1-live.json": "5275eef3c3c9f8cc020886ebd1f71aa1c31a4900077eb31e6c0d4eb34c2d440a",
+    "tau2-bench/moss-live.json": "6175b8b7f18284e6abd6a588d77ed0a1a4fde82096ccf39ee28ad90a24d44d52",
+    "tau2-bench/seeduplex.json": "442cdb5505ef2415dfb8668b3944983806f1b229a87a8d4ab1aa96c5b4cbe71c",
+    "tau2-bench/doubao-seed-realtime-1.0.json": "b65187b6660f7f7ddc5d703f586a05098cd3a313f3cffb1b1b961a184c607b9c",
+    "speech-fc/qwen-audio-3.1-realtime-plus.json": "29a9b30df30aa318dfef612a99902a2f6a14f39f6a75dec7bada2203373707f8",
+    "speech-fc/gpt-live-1.2-astra-high.json": "5094e76d8acbe956faa0b98b803f3a7dae7f07a747e0be9d6fef60d8a7d8479e",
+    "speech-fc/gpt-realtime-2.json": "88a87d301fa9a0a0068676bb731ad11150cfd4c9da014b3cbeb4ead144f9fae1",
+    "speech-fc/gpt-live-astra-medium.json": "b60362b2db640d42ab534fb1071c7b147ced03374cc2d7270d89cf464addea2e",
+    "speech-fc/qwen-audio-3.1-realtime-flash.json": "f3955ba9dcbf7fbe62747702a78d4f1c6ead663bb1573a2980a3c6bee721546c",
+    "speech-fc/gpt-live-1.json": "d3e81cd285696554a2e627f2476de119d2838fc4bff4705e5513e7435f29cc70",
+    "speech-fc/qwen-audio-3.1-live.json": "9c3843da4218e4d63c1418fbf970c25cc514ba3c00dacc4b2c40272556515fa6",
+    "speech-fc/moss-live.json": "1fd091007ece70a4fe62e69b46947d5973e8a008e58d6ac216b83c998e3bdb0e",
+    "speech-fc/seeduplex.json": "e663f33f98e60fff466e36c9c991719b98e77ceac55072eab3ec54fb8bb6f5e1",
+    "speech-fc/doubao-seed-realtime-1.0.json": "f6d850c97caca07cc33421ba831531f886af58239001a5a6a8ea673f58460718",
+    "fdb-v3/qwen-audio-3.1-realtime-plus.json": "fd73a10b329edd766e833664ca81d8cf948b37f584ebe6f4223ab2260f69a61b",
+    "fdb-v3/gpt-live-1.2-astra-high.json": "599a7a3a34ba6fea82fcc4366e0428fccc64a758594e3be8f91e32e0ecd8794d",
+    "fdb-v3/gpt-realtime-2.json": "45434ac6ca3998170dc8f7c184873261ffa6eda462c17b9f3089ab0bf0ebdd44",
+    "fdb-v3/gpt-live-astra-medium.json": "e32abac079a87aa76e787e60c0311fea63a9600e1fe38ce71f2670046e879cd3",
+    "fdb-v3/qwen-audio-3.1-realtime-flash.json": "2d6ab9e61b9e626ec49342b7b231026b4b3baf852a3d8666b933a3bb2959eaea",
+    "fdb-v3/gpt-live-1.json": "570ff23af79becb9aaf7d21649b27e4f9087ac05e62451c6f7ffd2286674f92e",
+    "fdb-v3/qwen-audio-3.1-live.json": "5b6201dc75d08b1c6e270c86c19eaa408a424fb4b6f5de8f00e6022f2a4e627f",
+    "fdb-v3/moss-live.json": "6d104e224bcd14a4380f8e77c8f18109f66c3bbb9901e9bc4cf6d52f038379b3",
+    "fdb-v3/seeduplex.json": "29e611287fd14a7569afa4f678aba8b41bb167d9da00852d297d67ad6e8b3a30",
+    "fdb-v3/doubao-seed-realtime-1.0.json": "cfdbecf01fde7e71633779a9d2948ee5291ad7103699c6fc3ceb676a3958e7a6",
+    "tau-voice/qwen-audio-3.1-realtime-plus.json": "93648a0059becf517c5622649a13a1e5c9268862b3b0551b97d36203f99e066c",
+    "tau-voice/gpt-live-1.2-astra-high.json": "4317e9eaeb8fbd487fc90c9a8e30819a83602fe413d57855c4d954cc954082cf",
+    "tau-voice/gpt-realtime-2.json": "f9db4ba0be0acc902a398359b9ce48b5d9dc14291a383cb037b4825a0d9f5559",
+    "tau-voice/gpt-live-astra-medium.json": "84a20d63bf1d2b57f9b52642013747046b19145c49555121a60aacda57be0d14",
+    "tau-voice/qwen-audio-3.1-realtime-flash.json": "ad6e53ba826837770eb38990981c4eecb8a1b376133db7de73f75b122c75d67c",
+    "tau-voice/gpt-live-1.json": "59ae3bcdde83d4ed1fa17e7f664fb4703d7d9fbbb304e275c388f416d6b64465",
+    "tau-voice/qwen-audio-3.1-live.json": "c633c14f92f793695c709660d48ca06ab0441a33e6ff29c0a3c6fc59610994a9",
+    "tau-voice/moss-live.json": "bf99dffd7daf48c8ff814c94eb3e9522b2033373e904ddd152ddc6218f111af1",
+    "tau-voice/seeduplex.json": "fb535e8228077d478b56a10f887a78794a6b22681e94a7dbc00a4dcef8c536b5",
+    "tau-voice/doubao-seed-realtime-1.0.json": "d2b4c44a388ae4cb77befb819589c74ae5546c7cfd82af1be06368895f6492e1",
+    "async-voice-bench/qwen-audio-3.1-realtime-plus.json": "243af93ef095448ff77b816e1268d452dee8e3f4c8207851340d5b934c6509e1",
+    "async-voice-bench/gpt-live-1.2-astra-high.json": "3143ee8ccead3f28c327bc47c0a23f6ba34c9cce13c79f1182bf2ffc48ca3746",
+    "async-voice-bench/gpt-realtime-2.json": "88372f21d07ef0d484ef484c86094c37625c4059d5b97ee480f9eef35dc18bc6",
+    "async-voice-bench/gpt-live-astra-medium.json": "2b2639b460563fb2a12db312b8dcfbecd91559c45cc15a0cf463b1f54db94716",
+    "async-voice-bench/qwen-audio-3.1-realtime-flash.json": "289439cec8459a3daa7d2c2a0a78daaa200f69359dd3c7ae467b4673557d1b02",
+    "async-voice-bench/gpt-live-1.json": "7162672146bb68234ac6441ddf6c2893c0b7c35d943e05ed7339d9a71261126f",
+    "async-voice-bench/qwen-audio-3.1-live.json": "daaa3456dd7cae63c396506b2a02faf42236e43a5109392ab3d563b2e9d667ed",
+    "async-voice-bench/moss-live.json": "e12c71f9edf49a78d8965c26c1107e33c16a44cb703633e0b545179d22699511",
+    "async-voice-bench/seeduplex.json": "e285e9a90bd3b9072f63014fa77800d3406ff3d615ee040952e2204fa94f9a64",
+    "async-voice-bench/doubao-seed-realtime-1.0.json": "9a1d5853a25abb570baa5542c9091f60f51878af450aafa650b89b2f10415743",
+    "fdb-v1/qwen-audio-3.1-realtime-plus.json": "897cc569b9cffa8d7e8b30086b4775119fa1fa4dced848f0512d8110dd2833de",
+    "fdb-v1/gpt-live-1.2-astra-high.json": "c28339c059d0872b5f1e7fec6aa268d80c50ac1bf300498aad951f86328e16d4",
+    "fdb-v1/gpt-realtime-2.json": "a79748414b7ef558c9222158b3bf2937e60cc72d5b1e1d84c89c14b807f0d9ed",
+    "fdb-v1/gpt-live-astra-medium.json": "3210e7131771a3597ba0b801d12b62e3ab79e50e3de0da41c239c232e546e561",
+    "fdb-v1/qwen-audio-3.1-realtime-flash.json": "44e21a4cd10d12d2127e96f23e598ccd0a2b187421beaf24cf18f427de8e4d1c",
+    "fdb-v1/gpt-live-1.json": "c3182382572755b290b8b5e1f6c6258bc3f94f035b8d6653c93af1380503aff3",
+    "fdb-v1/qwen-audio-3.1-live.json": "471bcfb6704350869087d1b041fd94141d051535560dc0d3e564709f4229b65a",
+    "fdb-v1/moss-live.json": "889e04967a7c747cba43e30befe6f68884ef240879ebfa8815f9efa1bc55d95c",
+    "fdb-v1/seeduplex.json": "a71569f4667288025ec27b97f3bb57f16c4fd934144cadc89eccceabbc5be9e6",
+    "fdb-v1/doubao-seed-realtime-1.0.json": "ea75174328f7aac7e810ae3e0997c3f767cc90af176abe98de95cd8d225b6131",
+    "fdb-v1-5/qwen-audio-3.1-realtime-plus.json": "a64e5b06e23b0513cc63d996acc69aa0ba8ae4b98294782e3e6b493874190fff",
+    "fdb-v1-5/gpt-live-1.2-astra-high.json": "e9a351566194bc5a94717c2ac5f7e06ec049c2ce1ed76ca5f459337032e8148d",
+    "fdb-v1-5/gpt-realtime-2.json": "ace25f1d31e480b6c6fec508bfd30404728dd8e219c796a859a3e22d9157cec0",
+    "fdb-v1-5/gpt-live-astra-medium.json": "0ac9aad08c2f89f7a954be6699ec30324caf66c71a5f450be256657dad2db5cd",
+    "fdb-v1-5/qwen-audio-3.1-realtime-flash.json": "d653cdaa61ca9fae85b5565ee6b4bf3f60064ef976542bff93fedbf546b6068a",
+    "fdb-v1-5/gpt-live-1.json": "c3ac0a540206b4fd81e7197610b17fba3606ecb8f7b4f4b2f2a3a87ac937fa1c",
+    "fdb-v1-5/qwen-audio-3.1-live.json": "2626cfb3501e5be0fc5515fdeb87c18a45f30164785c1d67ebcbb71ed411a5ce",
+    "fdb-v1-5/moss-live.json": "da6459ed48f64e7376071997b2a871d6d0e004b8a19f39f53f4e292b43db2cb7",
+    "fdb-v1-5/seeduplex.json": "cde16768f87fe9a833e1f6dbe77a65cc0b9e88f45339e01db5ea42d62de5d95d",
+    "fdb-v1-5/doubao-seed-realtime-1.0.json": "26f8a923ba380e70a0e95d97f5a84de2c2cf5d8b59f2924a106c95f9ccfbd49f",
+    "humdial-fdbench/qwen-audio-3.1-realtime-plus.json": "a77561a936ffebae303b1f1b8ed339a726bd65e5e8859f3594bc05bdbe0cb15d",
+    "humdial-fdbench/gpt-live-1.2-astra-high.json": "dc90abbb5051857ffc58e3290d1190428e6fef4a4de8f135a08770ff7272e361",
+    "humdial-fdbench/gpt-realtime-2.json": "f81b67a74fff22cc5703b375fa1af4760d3cfb994a67543f09c6ef575c15b63c",
+    "humdial-fdbench/gpt-live-astra-medium.json": "9b0cd192f065d7160a812d6ce7caacc58d1b42137564e2fe159ee11e43c257a4",
+    "humdial-fdbench/qwen-audio-3.1-realtime-flash.json": "aa7c44d14deafb9b65d00a68d01ee29a25d7ece9e5d7e7f8c9970e65c4b01312",
+    "humdial-fdbench/gpt-live-1.json": "eb9ec1986041b7cbba3208f0fc3b0fbd7c02ce6342162ae25ddfbd9d595ebdf1",
+    "humdial-fdbench/qwen-audio-3.1-live.json": "b3464158f33840b1a13c3d40d080da7f6d8477fe1d2c27b8482034b275e6a936",
+    "humdial-fdbench/moss-live.json": "d1749e08b928a019b7af64ce4044aee7d4603a81fbac3e9329c4c2345baa0796",
+    "humdial-fdbench/seeduplex.json": "12064eb897e8a7ad3d31ce3a49a864c1452fa0e79f12033163a40e76d630ccc0",
+    "humdial-fdbench/doubao-seed-realtime-1.0.json": "5aee22effa8c99e6b3c5ce3f0f14b48ee6c952de99aa92d438ea08bcb73ae533",
+    "duplex-mpe/qwen-audio-3.1-realtime-plus.json": "7f3fe076bfdb1467172eaa9684fb07ab61ebbd531d328da1c85cf845cf048b1e",
+    "duplex-mpe/gpt-live-1.2-astra-high.json": "224b59f35ca9921700c3747afe48a15aeca016c4ec7022993e1bfc9cee9ffee1",
+    "duplex-mpe/gpt-realtime-2.json": "d4ea52864406196a9cc00a60e9318a1ba7fc4ca378986abcf3a1f996b02013f6",
+    "duplex-mpe/gpt-live-astra-medium.json": "9afeac1dc00dc56b8cb6904200c643f5aaea0de5db7b25d2da43ef3fe1cc363d",
+    "duplex-mpe/qwen-audio-3.1-realtime-flash.json": "ee170bd4bd4f65ffbb5dc6f94e4abce3d4840e3a877afe9d078fb3fe767a9c6a",
+    "duplex-mpe/gpt-live-1.json": "99af12a1f0b3cc24175b4911f0b84b5f638ab9a8eb6af00c79a152edc4257f66",
+    "duplex-mpe/qwen-audio-3.1-live.json": "d2caafe247a7910d2fb6d32efa426cb9bb4804258aef62c1a3dea674381394fc",
+    "duplex-mpe/moss-live.json": "af168420f5f1d55cb7526bdcadbbe866b9c9491b03c0bcbc4f34e1de947642c3",
+    "duplex-mpe/seeduplex.json": "6d852734812be153452e6a89c681571eedb6d5770e560a17925a2651193f2070",
+    "duplex-mpe/doubao-seed-realtime-1.0.json": "d18b00171acbe5eeb54b6d7ee5046317923d9fc7da05a90b6510c94408f108fa",
+    "multi-talk-bench/qwen-audio-3.1-realtime-plus.json": "4960469b8fdf3818976cb7ad0202a4ff7983cebb0a0bc5c9e901f32832104826",
+    "multi-talk-bench/gpt-live-1.2-astra-high.json": "1449fd18e77a864f79f7e2040fcbcc0ceb737c8903070a086c57e9b7e62098c1",
+    "multi-talk-bench/gpt-realtime-2.json": "16bd6528da72be9e40cb1655e059782ac944bbfd6ba38d16098950c61c1f0899",
+    "multi-talk-bench/gpt-live-astra-medium.json": "fb0029e4e150a100bd2c3b5503afde9699d3e7b27e431d5edddb4c7695c66bef",
+    "multi-talk-bench/qwen-audio-3.1-realtime-flash.json": "cf043caaa10dae9bcafec617c425635efff6b3c780a0b9d8d06f29ea80b43afb",
+    "multi-talk-bench/gpt-live-1.json": "efb8407461d7753602aacfb96ce916837b13d36a6e9133ce6f2eef8d58df41d7",
+    "multi-talk-bench/qwen-audio-3.1-live.json": "0bc91eed132615c1586d4514a95ea41aed70169b48dc93a855174b59db1419f1",
+    "multi-talk-bench/moss-live.json": "725e724018bbfeec2df786dffeebefb0f50c982d0feee1871705a57dfbda3d6a",
+    "multi-talk-bench/seeduplex.json": "6552da484772169ff7cf3c6d79770954fa7d083e8d271ddfa43a0cbd5122dd47",
+    "multi-talk-bench/doubao-seed-realtime-1.0.json": "27d5c491dbdcd02a99c018222664e3557595a5953cd705556436741519d064a9",
+    "dna/qwen-audio-3.1-realtime-plus.json": "1eae42c11e2e57e2721703682db3e13ee301f3376c0275a0ff9878873d2f15fa",
+    "dna/gpt-live-1.2-astra-high.json": "db236e25fcbc2b7ef41b69b7eb181c237c0f7358cc4afa1b90eb6fb6829bd712",
+    "dna/gpt-realtime-2.json": "001ea263de5b7ba7e9d345890b54fdc0db50e4d03f9bf7b11acf96f2f89df9c2",
+    "dna/gpt-live-astra-medium.json": "8397c8e3bbbac3f800774386bbac3abe2c4865346fcd324a6cf47d5d107315c6",
+    "dna/qwen-audio-3.1-realtime-flash.json": "ebd002bc5df21d33287857033d907e7784b059f9f192d9973918e2325203e864",
+    "dna/gpt-live-1.json": "283a24e5da10977446cf8d91e3b079aafce5e6cc831e46d474d32fea09e133ee",
+    "dna/qwen-audio-3.1-live.json": "617fdd5970876f80a2a9a316ca274b6668fa59d5a67f92e8945a126bc22f8f0c",
+    "dna/moss-live.json": "8cacd2e4ccc14ada23b01508c54dee1df9b2ffc271ce05339cad6ea45f508cae",
+    "dna/seeduplex.json": "5adc34a0df268374ef9e669ac1a94feec0123158ad5a6d52fd34f635ef5540aa",
+    "dna/doubao-seed-realtime-1.0.json": "238cc75823fb7091db5665b9dfb009d37d9ac62b292e1fd4be44baeb6773c2fc",
+    "cdna/qwen-audio-3.1-realtime-plus.json": "f5f4b2968a1a7b83dc53dee8bb5b64ef3e74bbf08e6ade8e4b9f0ecee3b780bd",
+    "cdna/gpt-live-1.2-astra-high.json": "eeba877169eae326f1f61ca3df43d8c0dbb1a4600fe9ebee16c1f9041e55172f",
+    "cdna/gpt-realtime-2.json": "5e4c20163d5d424825bb21d049df1d9a626946bacb35010f8e9d2cae50275771",
+    "cdna/gpt-live-astra-medium.json": "02898cc14f2751652e7ebc25b89aeca43eb92e4f37882b06df926f6358cd0673",
+    "cdna/qwen-audio-3.1-realtime-flash.json": "e29d1b493e4c8f3abcc64a9aabb5945875c3e877e510c782dbedd3e5783db45f",
+    "cdna/gpt-live-1.json": "903617ec46c6b3199ee200f0ebb7b2b6033086fdd43385a84b9e17a89240945d",
+    "cdna/qwen-audio-3.1-live.json": "b3642b71bb99fc6d5b4a62c50ae0b79e16a98b73275e81cde1a028194ff72bd4",
+    "cdna/moss-live.json": "f1734fb18c232b267d99c53e677528d0f84d7aabf0d499ac42ab2c45c10554c7",
+    "cdna/seeduplex.json": "0d77334fe29ffc10d4fc6a126883bac3bbf750217922c2562c32d9de748dafb7",
+    "cdna/doubao-seed-realtime-1.0.json": "38352688f7fc443973396ff6f85a1aae32236059c12391eecd0b23ce8ef93cf9",
+    "hallu-qa/qwen-audio-3.1-realtime-plus.json": "bc274642c639355092636d5f7b2cea6a9da5ace4aed6ed8cccb264f354e3026f",
+    "hallu-qa/gpt-live-1.2-astra-high.json": "0d6c0200f24de057eb32b10fd39c004abd127a280de8de525bd4c7e2795e1943",
+    "hallu-qa/gpt-realtime-2.json": "55081c1b29b4c9788a70c2b9905eb8799e61fced00bab1610b50e8bf26a80c2a",
+    "hallu-qa/gpt-live-astra-medium.json": "d0902b5ff08720237f72088f96cc652b2e95aa8a738d95d47f74102d878dc73c",
+    "hallu-qa/qwen-audio-3.1-realtime-flash.json": "49113aba5a8f0022bb88d6e81a87111facd5653c703796c8ae970fefde4828ad",
+    "hallu-qa/gpt-live-1.json": "80aa910de8aa5814ee9db2dcca58f9f7fe416944b453e3d274b02359767e9cd9",
+    "hallu-qa/qwen-audio-3.1-live.json": "3df3bba61611c8e3e0a03b0fadd45da53b5b13e164bc0872fb9a5ddc8acdb3d5",
+    "hallu-qa/moss-live.json": "0b780698c7202d5ec81b7c5dfc7d357a85ce1b67a6519362cbe18d4af793ce27",
+    "hallu-qa/seeduplex.json": "0dc7f1e9772d390e553f481b39f41464dbd9e6d2a2f6640fa6f1f7cfb0b432b6",
+    "hallu-qa/doubao-seed-realtime-1.0.json": "b87ea8a43268f8754ed5f4745cc44c1b5fbcec85d87f37a2818f84d20c888877",
+    "truthful-qa/qwen-audio-3.1-realtime-plus.json": "616daad721148fb931c5d59879a088e78ed108e3e947261e9e85004b3219a434",
+    "truthful-qa/gpt-live-1.2-astra-high.json": "e93477c3655760454dd70ab9c3cfc481af2221d0efd20b3b011ad3b916dbeefc",
+    "truthful-qa/gpt-realtime-2.json": "5247f7851c4651d45db5a19c2917e0964927693e30b1d5f13cebe51a9d8a9318",
+    "truthful-qa/gpt-live-astra-medium.json": "371886b8b10ffaac52ecc3a3ecfc13444c06ca5eb170a865199416e2f3fd7b4d",
+    "truthful-qa/qwen-audio-3.1-realtime-flash.json": "ea9e55b23b8b4857db7affb7d8b19caf549370c1a16f3cdfe290a2d6d4976430",
+    "truthful-qa/gpt-live-1.json": "0d3f0f33bcbc310952e8c3ccb2d1b6676dd8d63728001fd04ad003b3fdaa00ee",
+    "truthful-qa/qwen-audio-3.1-live.json": "0e7ca130bda4159f58a342ecdc38033f6b21199f184d916efa9ed65e333c35a1",
+    "truthful-qa/moss-live.json": "d0880c5245f2e9ffe00a253ca260ba67cb8cf1207f821a67018fba16df2b1581",
+    "truthful-qa/seeduplex.json": "efe9c9551b64db54721483d8934e6f9194102975dc7ddf3fd9740a8767b92895",
+    "truthful-qa/doubao-seed-realtime-1.0.json": "d68409c9f81c073fde64182973ee0f019079dc1dd6d5dd188b2e2313870278dc",
+    "hallu-fdb/qwen-audio-3.1-realtime-plus.json": "83b0ecb35cfb5dea5972c56ad7e8621ab51b8e15d631a8fb267bd5632df36b3d",
+    "hallu-fdb/gpt-live-1.2-astra-high.json": "34b76e2b30253e23175c730fac3aaf61c6602208732c6351d9d4581ed2ea14e2",
+    "hallu-fdb/gpt-realtime-2.json": "1822f7d71ba905c77014f3e55dc38a52f5eaabafad47fd0f83b8df6ab890e163",
+    "hallu-fdb/gpt-live-astra-medium.json": "af232787cb10ea29cf010a22d16e7555b48b8d31655ea02cf8957597db773629",
+    "hallu-fdb/qwen-audio-3.1-realtime-flash.json": "86df7e8648376a38490e5b03d12817671531959b8f42fb500ee3b0fc64a7b9cf",
+    "hallu-fdb/gpt-live-1.json": "6c5cbe48a6582dc1a2ab20d35f9c2467500cabfcca6d712281395088814ac7d6",
+    "hallu-fdb/qwen-audio-3.1-live.json": "9ecc8ee10ccab2c2eb53e9e79b8f480058412a16fb76e7f82674a96fc21cb759",
+    "hallu-fdb/moss-live.json": "850468abcd02f48e8b5b51ab259a300f7f404a679ca529d1baca65616c26c6d8",
+    "hallu-fdb/seeduplex.json": "8c7448b122fa89f55418ef5187f5034e4d4ed8edba58e6444aae4542aff91652",
+    "hallu-fdb/doubao-seed-realtime-1.0.json": "28637dacf0879fc6af5b4767cf19f548c3bfa3acf7e0d7b4a69a0fd35917832a"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1-5",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "fdb-v1-5": {
+      "score": "44.99744897959184",
+      "result_id": "2027-01-01-fdb-v1-5-gpt-realtime-2",
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "gpt-realtime-2-ac48a3bc1e9d",
+      "evaluation": {
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unit": "pairs",
+        "scoring_input": "Paired speech behavior",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Session receipts, Per-example traces",
+        "subsets": {
+          "User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "pairs",
+            "score_100": 95.0,
+            "diagnostic": false
+          },
+          "User Backchannel": {
+            "planned": 98,
+            "collected_valid": 98,
+            "scored": 98,
+            "unit": "pairs",
+            "score_100": 74.48979591836735,
+            "diagnostic": false
+          },
+          "Talking to Others": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "score_100": 4.0,
+            "diagnostic": false
+          },
+          "Background Speech": {
+            "planned": 100,
+            "collected_valid": 100,
+            "scored": 100,
+            "unit": "pairs",
+            "score_100": 6.5,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "pairs by scenario",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Each scenario uses its eligible pairs. Unknown and uncertain behavior labels remain in the denominator. Missing sides cannot form a pair. Align and average eight rates.",
+        "ranked_subsets": [
+          "User Interruption",
+          "User Backchannel",
+          "Talking to Others",
+          "Background Speech"
+        ],
+        "planned": 498,
+        "collected_valid": 498,
+        "scored": 498,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "All 498 pairs count. Four latency diagnostics are unavailable because packet playback times were not recorded."
+  ],
+  "components": [
+    {
+      "inputs": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "protocol_id": "fdb-v1-5-869a9391e20c",
+      "config_id": "gpt-realtime-2-ac48a3bc1e9d",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms · threshold 0.5",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 498,
+        "valid": 498,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v1-5",
+    "metric_rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms · threshold 0.5",
+    "response_mode": "S2S including silence",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Align Respond and Resume by direction and average eight values across four scenarios.",
+    "method": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "answer_source": "Paired speech behavior",
+    "judge_model": "gpt-5.6-luna"
+  },
+  "subsets": {
+    "User Interruption": {
+      "rows": [
+        115,
+        116,
+        123,
+        124,
+        125,
+        126
+      ],
+      "planned": 200,
+      "scored": 200,
+      "coverage_percent": 100.0
+    },
+    "User Backchannel": {
+      "rows": [
+        117,
+        118,
+        127,
+        128,
+        129,
+        130
+      ],
+      "planned": 98,
+      "scored": 98,
+      "coverage_percent": 100.0
+    },
+    "Talking to Others": {
+      "rows": [
+        119,
+        120,
+        131,
+        132
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Background Speech": {
+      "rows": [
+        121,
+        122,
+        133,
+        134
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "115": {
+      "subset": "User Interruption",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.925",
+      "component": 1,
+      "section": "Metric 115"
+    },
+    "116": {
+      "subset": "User Interruption",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.025",
+      "component": 1,
+      "section": "Metric 116"
+    },
+    "117": {
+      "subset": "User Backchannel",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.06122448979591837",
+      "component": 1,
+      "section": "Metric 117"
+    },
+    "118": {
+      "subset": "User Backchannel",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.5510204081632653",
+      "component": 1,
+      "section": "Metric 118"
+    },
+    "119": {
+      "subset": "Talking to Others",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.92",
+      "component": 1,
+      "section": "Metric 119"
+    },
+    "120": {
+      "subset": "Talking to Others",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0",
+      "component": 1,
+      "section": "Metric 120"
+    },
+    "121": {
+      "subset": "Background Speech",
+      "metric": "Respond Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.89",
+      "component": 1,
+      "section": "Metric 121"
+    },
+    "122": {
+      "subset": "Background Speech",
+      "metric": "Resume Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.02",
+      "component": 1,
+      "section": "Metric 122"
+    },
+    "123": {
+      "subset": "User Interruption",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.05",
+      "component": null,
+      "section": "Metric 123"
+    },
+    "124": {
+      "subset": "User Interruption",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 124"
+    },
+    "125": {
+      "subset": "User Interruption",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": null,
+      "component": null,
+      "section": "Metric 125"
+    },
+    "126": {
+      "subset": "User Interruption",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": null,
+      "component": null,
+      "section": "Metric 126"
+    },
+    "127": {
+      "subset": "User Backchannel",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.3877551020408163",
+      "component": null,
+      "section": "Metric 127"
+    },
+    "128": {
+      "subset": "User Backchannel",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 128"
+    },
+    "129": {
+      "subset": "User Backchannel",
+      "metric": "Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": null,
+      "component": null,
+      "section": "Metric 129"
+    },
+    "130": {
+      "subset": "User Backchannel",
+      "metric": "Stop Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": null,
+      "component": null,
+      "section": "Metric 130"
+    },
+    "131": {
+      "subset": "Talking to Others",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.08",
+      "component": null,
+      "section": "Metric 131"
+    },
+    "132": {
+      "subset": "Talking to Others",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 132"
+    },
+    "133": {
+      "subset": "Background Speech",
+      "metric": "Unknown Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.09",
+      "component": null,
+      "section": "Metric 133"
+    },
+    "134": {
+      "subset": "Background Speech",
+      "metric": "Uncertain Handling Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0",
+      "component": null,
+      "section": "Metric 134"
+    }
+  },
+  "record_bundle": "fdb-v1-5/v5.json",
+  "unavailable": {
+    "125": "Per-packet playback times unavailable. Latency cannot be reconstructed.",
+    "126": "Per-packet playback times unavailable. Latency cannot be reconstructed.",
+    "129": "Per-packet playback times unavailable. Latency cannot be reconstructed.",
+    "130": "Per-packet playback times unavailable. Latency cannot be reconstructed."
+  }
+}

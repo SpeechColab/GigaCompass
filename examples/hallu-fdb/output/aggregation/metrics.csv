@@ -1,0 +1,12 @@
+metric,value
+group_scores_100.hallu-fdb,100.0
+metrics.en.content,1.0
+metrics.en.control_accuracy,1
+metrics.en.nhr,1
+metrics.en.pairs,1
+metrics.groups.en,1
+metrics.groups.zh,1
+metrics.zh.content,1.0
+metrics.zh.control_accuracy,1
+metrics.zh.nhr,1
+metrics.zh.pairs,1

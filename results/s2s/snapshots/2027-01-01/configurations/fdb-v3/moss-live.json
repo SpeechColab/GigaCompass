@@ -1,0 +1,407 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v3",
+  "model": "moss-live-1.1-2026-12-03",
+  "model_id": "moss-live",
+  "groups": {
+    "fdb-v3": {
+      "score": "56.99999999999999",
+      "result_id": "2027-01-01-fdb-v3-moss-live",
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "moss-live-2c65e37d31b2",
+      "evaluation": {
+        "planned": 100,
+        "collected_valid": 100,
+        "scored": 100,
+        "unit": "questions",
+        "scoring_input": "Native tool events",
+        "asr": "No ASR for ranking. Parakeet for diagnostics",
+        "evaluator": "gpt-4o-2024-11-20",
+        "source": "Collection code",
+        "subsets": {
+          "E-commerce": {
+            "planned": 29,
+            "collected_valid": 29,
+            "scored": 29,
+            "unit": "questions",
+            "score_100": 55.172413793103445,
+            "delegated": 0,
+            "direct": 29,
+            "diagnostic": false
+          },
+          "Finance": {
+            "planned": 25,
+            "collected_valid": 25,
+            "scored": 25,
+            "unit": "questions",
+            "score_100": 92.0,
+            "delegated": 0,
+            "direct": 25,
+            "diagnostic": false
+          },
+          "Housing": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "questions",
+            "score_100": 19.23076923076923,
+            "delegated": 0,
+            "direct": 26,
+            "diagnostic": false
+          },
+          "Travel": {
+            "planned": 20,
+            "collected_valid": 20,
+            "scored": 20,
+            "unit": "questions",
+            "score_100": 65.0,
+            "delegated": 0,
+            "direct": 20,
+            "diagnostic": false
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 0,
+          "direct": 100,
+          "silent_without_delegation": 0
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Pass@1 uses first-attempt tool success over eligible recordings. Count wrong or missing calls on valid turns as failures. Quality, timing and latency are diagnostics.",
+        "ranked_subsets": [
+          "Tool Use"
+        ],
+        "collected_valid": 100,
+        "scored": 100,
+        "planned": 100,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "Semantic Pass@1 is 57/100. Strict matching (47/100) is diagnostic.",
+    "99 of 100 recordings had a response. One had no output. Estimated only for filler rate, interruption rate and task completion latency, using audio start events and Parakeet word timestamps. These diagnostics do not affect Pass@1."
+  ],
+  "components": [
+    {
+      "inputs": [
+        61
+      ],
+      "protocol_id": "fdb-v3-e7086e658abe",
+      "config_id": "moss-live-2c65e37d31b2",
+      "configuration": {
+        "model_id": "moss-live",
+        "label": "moss-live-1.1-2026-12-03",
+        "settings": {
+          "model": "moss-live",
+          "requested_model": "1.1-2026-12-03",
+          "voice": null,
+          "voice_source": "Not specified or echoed",
+          "turn_detection": "Not specified or echoed",
+          "response_mode": "S2S with tools",
+          "delegation": "Server-managed",
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Managed by service, not echoed",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 100,
+        "valid": 100,
+        "recorded_mode": "S2S with tools"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v3",
+    "metric_rule": "Tool call Pass@1 × 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": []
+  },
+  "inference": {
+    "model": "moss-live",
+    "requested_model": "1.1-2026-12-03",
+    "voice": null,
+    "voice_source": "Not specified or echoed",
+    "turn_detection": "Not specified or echoed",
+    "response_mode": "S2S with tools",
+    "delegation": "Server-managed",
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Managed by service, not echoed",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Tool call Pass@1 × 100.",
+    "judge_model": "gpt-4o-2024-11-20",
+    "asr": "No ASR for ranking. Parakeet for diagnostics",
+    "method": "gpt-4o-2024-11-20",
+    "answer_source": "Native tool events"
+  },
+  "subsets": {
+    "Tool Use": {
+      "rows": [
+        61,
+        62,
+        63
+      ],
+      "planned": 100,
+      "scored": 100,
+      "coverage_percent": 100.0
+    },
+    "Response Quality": {
+      "rows": [
+        64
+      ],
+      "planned": 100,
+      "scored": 99,
+      "coverage_percent": 99.0
+    },
+    "Turn-Taking Dynamics": {
+      "rows": [
+        65,
+        66,
+        67
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Full duplex overall": {
+      "rows": [
+        68
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "Tool use": {
+      "rows": [
+        69,
+        70
+      ],
+      "planned": null,
+      "scored": null,
+      "coverage_percent": null
+    },
+    "E-commerce": {
+      "rows": [
+        71
+      ],
+      "planned": 29,
+      "scored": 29,
+      "coverage_percent": 100.0
+    },
+    "Finance": {
+      "rows": [
+        72
+      ],
+      "planned": 25,
+      "scored": 25,
+      "coverage_percent": 100.0
+    },
+    "Housing": {
+      "rows": [
+        73
+      ],
+      "planned": 26,
+      "scored": 26,
+      "coverage_percent": 100.0
+    },
+    "Travel": {
+      "rows": [
+        74
+      ],
+      "planned": 20,
+      "scored": 20,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "61": {
+      "subset": "Tool Use",
+      "metric": "Tool-Use Success Rate (Pass@1)",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.57",
+      "component": 1,
+      "section": "Metric 61"
+    },
+    "62": {
+      "subset": "Tool Use",
+      "metric": "Tool Selection F1",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.89601",
+      "component": null,
+      "section": "Metric 62"
+    },
+    "63": {
+      "subset": "Tool Use",
+      "metric": "Argument Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.6852020202020203",
+      "component": null,
+      "section": "Metric 63"
+    },
+    "64": {
+      "subset": "Response Quality",
+      "metric": "Post-Tool Response Quality",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.5757575757575758",
+      "component": null,
+      "section": "Metric 64"
+    },
+    "65": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Filler Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "93.81443298969072",
+      "component": null,
+      "section": "Metric 65"
+    },
+    "66": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Interruption Rate",
+      "scale": "0–100",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "2.02020202020202",
+      "component": null,
+      "section": "Metric 66"
+    },
+    "67": {
+      "subset": "Turn-Taking Dynamics",
+      "metric": "Turn-Taking Rate",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "99",
+      "component": null,
+      "section": "Metric 67"
+    },
+    "68": {
+      "subset": "Full duplex overall",
+      "metric": "Completion latency (s)",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "5.666452054794521",
+      "component": null,
+      "section": "Metric 68"
+    },
+    "69": {
+      "subset": "Tool use",
+      "metric": "Strict pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.47",
+      "component": null,
+      "section": "Metric 69"
+    },
+    "70": {
+      "subset": "Tool use",
+      "metric": "Exact argument precision",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.55666",
+      "component": null,
+      "section": "Metric 70"
+    },
+    "71": {
+      "subset": "E-commerce",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.5517241379310345",
+      "component": null,
+      "section": "Metric 71"
+    },
+    "72": {
+      "subset": "Finance",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.92",
+      "component": null,
+      "section": "Metric 72"
+    },
+    "73": {
+      "subset": "Housing",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1923076923076923",
+      "component": null,
+      "section": "Metric 73"
+    },
+    "74": {
+      "subset": "Travel",
+      "metric": "Semantic pass rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.65",
+      "component": null,
+      "section": "Metric 74"
+    }
+  },
+  "observations": {
+    "63": {
+      "count": 99,
+      "unit": "responses",
+      "method": "Scored responses from the recorded tool trajectories."
+    },
+    "64": {
+      "count": 99,
+      "unit": "responses",
+      "method": "Scored responses from the recorded tool trajectories."
+    },
+    "65": {
+      "count": 97,
+      "unit": "eligible recordings",
+      "method": "Reconstructed from audio start events and Parakeet word timestamps. Reference only.",
+      "estimated": true
+    },
+    "66": {
+      "count": 99,
+      "unit": "eligible recordings",
+      "method": "Reconstructed from audio start events and Parakeet word timestamps. Reference only.",
+      "estimated": true
+    },
+    "67": {
+      "count": 100,
+      "unit": "recordings",
+      "method": "Response rate across all recordings, including missing responses."
+    },
+    "68": {
+      "count": 73,
+      "unit": "eligible recordings",
+      "method": "Reconstructed from audio start events and Parakeet word timestamps. Reference only.",
+      "estimated": true
+    }
+  },
+  "record_bundle": "fdb-v3/v5.json"
+}

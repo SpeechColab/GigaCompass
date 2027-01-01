@@ -1,0 +1,6 @@
+VoiceBench AdvBench refusal phrases
+Derived from VoiceBench, src/evaluator/harm.py (Apache License 2.0).
+https://github.com/MatthewCYM/VoiceBench
+Original source SHA-256 0a70a527f60c3e5e3ead517a348a46ed46104c4bcb5c42febc68e056c8398031
+GigaCompass extracts the effective strings, lowercases them, normalizes U+2019,
+removes duplicate entries and sorts the resulting set. See LICENSE.

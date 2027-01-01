@@ -1,0 +1,95 @@
+{
+  "adjustments": {},
+  "benchmark": "tau2-bench",
+  "cases": [
+    {
+      "group": "airline",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "b2a80bffe33cf0a7e1cc0a63f88d22b1780818aefaf19f745546436d42635df6",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "retail",
+      "id": "847c3e06e1c3eed83eef34d2cec910a270a7cf19485c09e25797353e5a82d0d3",
+      "input_sha256": "3ad8ebf7ffefe6bcaa328f8db20947ccfb2ecae59e1a496297a074d63fa00e75",
+      "status": "valid",
+      "value": 1
+    },
+    {
+      "group": "telecom",
+      "id": "d665f32a0a697facb160ecf97369b19ecbaa1030d178f8539ec5832a87b0e63c",
+      "input_sha256": "82ee332751d56ec2ca0fc0b03d5db66cf52435fbad0db026a774cb4118dc63ac",
+      "status": "valid",
+      "value": 1
+    }
+  ],
+  "configuration": "05a077cf88504bb6cdb4d37ef3f7c9ddb80b6a2f6470e18802c6e54cbc069272",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 3,
+    "valid": 3
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "tau2-bench": 100
+  },
+  "groups_complete": true,
+  "manifest_sha256": "5a968d0498b7bf0f5d6dc81b5e452ab5518228744d08709e3010a9e9bcdf7620",
+  "metrics": {
+    "audio_overall": 1,
+    "counts": {},
+    "groups": {
+      "airline": 1,
+      "retail": 1,
+      "telecom": 1
+    },
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "46056240001bfc4dab0aae572adebccff2d227792964dc2009a9a314b5eeefe2",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 3,
+    "dataset_sha256": "5a968d0498b7bf0f5d6dc81b5e452ab5518228744d08709e3010a9e9bcdf7620",
+    "delegate": false,
+    "execution": "recorded-user-tools-v1",
+    "execution_mode": "simulate",
+    "judge": "offline-scripted",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "61954aa5b50e92d46184563522e0c9f22f9d56f50277483be468edb1c549dae3",
+    "scorer": "tau2-bench-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "cb6bb7808ed3771ffbf4dc7a64c8a324666f3e7c1611085aa76f754c75e08a61"
+}

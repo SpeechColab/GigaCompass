@@ -1,0 +1,53 @@
+{
+  "available": 2,
+  "benchmark": "duplex-mpe",
+  "collected": 2,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "duplex-mpe": 50.0
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 2,
+  "metrics": {
+    "complete_pairs": 1,
+    "counts": {
+      "conditional": {
+        "correct": 2,
+        "total": 4
+      },
+      "initiation": {
+        "correct": 2,
+        "total": 4
+      },
+      "silence": {
+        "correct": 2,
+        "total": 4
+      },
+      "yield": {
+        "correct": 2,
+        "total": 4
+      }
+    },
+    "groups": {},
+    "ratios": {
+      "conditional": 0.5,
+      "initiation": 0.5,
+      "silence": 0.5,
+      "yield": 0.5
+    }
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 2,
+  "run_id": "demo",
+  "scorer": "duplex-mpe-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 2
+  },
+  "valid": 2
+}

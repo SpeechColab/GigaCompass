@@ -1,0 +1,415 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "audio-mc",
+  "model": "seeduplex-1.2.6.1",
+  "model_id": "seeduplex",
+  "groups": {
+    "audio-mc": {
+      "score": "53.18078645788822",
+      "result_id": "2027-01-01-audio-mc-seeduplex",
+      "protocol_id": "audio-mc-27a0604aeb86",
+      "config_id": "seeduplex-6a596482da73",
+      "evaluation": {
+        "planned": 452,
+        "collected_valid": 452,
+        "scored": 452,
+        "unit": "questions",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "qwen3.8-flash",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "Inference Memory": {
+            "planned": 132,
+            "collected_valid": 132,
+            "scored": 132,
+            "unit": "questions",
+            "score_100": 52.86826599326599,
+            "diagnostic": false
+          },
+          "Instruction Retention": {
+            "planned": 120,
+            "collected_valid": 120,
+            "scored": 120,
+            "unit": "questions",
+            "score_100": 55.57175925925926,
+            "diagnostic": false
+          },
+          "Self-Coherence": {
+            "planned": 83,
+            "collected_valid": 83,
+            "scored": 83,
+            "unit": "questions",
+            "score_100": 42.25729090186922,
+            "diagnostic": false
+          },
+          "Voice Editing": {
+            "planned": 117,
+            "collected_valid": 117,
+            "scored": 117,
+            "unit": "questions",
+            "score_100": 58.83024027254797,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "conversations",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Average overall APR and ARS. Retain scored failures. Use each measure's eligible conversations or turns. Diagnostic axes overlap and cannot be added.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 452,
+        "scored": 452,
+        "planned": 452,
+        "unscored": 0,
+        "coverage_percent": 100.0
+      }
+    }
+  },
+  "notes": [
+    "SeedDuplex received the reference history as text and answered the final spoken turn directly. All 452 conversations contribute to APR and ARS. Audio Cue Inference Memory and Complete History are overlapping diagnostics."
+  ],
+  "components": [
+    {
+      "inputs": [
+        18,
+        19
+      ],
+      "protocol_id": "audio-mc-27a0604aeb86",
+      "config_id": "seeduplex-6a596482da73",
+      "configuration": {
+        "model_id": "seeduplex",
+        "label": "seeduplex-1.2.6.1",
+        "settings": {
+          "model": "seeduplex",
+          "requested_model": "1.2.6.1",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server VAD, commit after 2 s silence",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.2.6.1",
+          "mode": "Native front end",
+          "input_audio": {
+            "rate": 16000,
+            "type": "pcm"
+          },
+          "output_audio": {
+            "rate": 24000,
+            "type": "pcm_s16le"
+          },
+          "request_scope": "Scored conversations",
+          "history_mode": "Reference transcripts in session instructions, final user turn as audio",
+          "frame_ms": 20
+        }
+      },
+      "collection": {
+        "planned": 452,
+        "valid": 452,
+        "recorded_mode": "S2S"
+      },
+      "requests": {
+        "scope": "Scored conversations",
+        "records": 452,
+        "variants": [
+          {
+            "count": 452,
+            "settings": {
+              "session_model": "1.2.6.1",
+              "voice": "zh_female_vv_jupiter_bigtts",
+              "mode": "Native front end",
+              "delegation": false,
+              "history_mode": "Reference transcripts in session instructions, final user turn as audio",
+              "turn_detection": "Server VAD with a 2 s silence tail, followed by explicit commit and mute",
+              "input_audio": {
+                "rate": 16000,
+                "type": "pcm"
+              },
+              "output_audio": {
+                "rate": 24000,
+                "type": "pcm_s16le"
+              },
+              "frame_ms": 20
+            }
+          }
+        ],
+        "delegated_flags": 0
+      },
+      "statistics": {
+        "scored": 452,
+        "judge": "qwen3.8-flash",
+        "delegated": 0
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "audio-mc",
+    "metric_rule": "Equal weights for overall APR and ARS.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Audio MultiChallenge",
+        "count": 452,
+        "sha256": "1e820e76a503b7a05f351ff3ebbc8f1e848d56d7b89baeb41d31cef954ba2154"
+      }
+    ]
+  },
+  "inference": {
+    "model": "seeduplex",
+    "requested_model": "1.2.6.1",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server VAD, commit after 2 s silence",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.2.6.1",
+    "mode": "Native front end",
+    "input_audio": {
+      "rate": 16000,
+      "type": "pcm"
+    },
+    "output_audio": {
+      "rate": 24000,
+      "type": "pcm_s16le"
+    },
+    "request_scope": "Scored conversations",
+    "history_mode": "Reference transcripts in session instructions, final user turn as audio",
+    "frame_ms": 20
+  },
+  "scoring": {
+    "rule": "Equal weights for overall APR and ARS.",
+    "judge_model": "qwen3.8-flash",
+    "asr": "No external ASR",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "seed": 42,
+    "max_tokens": 8192,
+    "rubrics_scored": 1712,
+    "scoring_unit": "One verdict per rubric",
+    "method": "qwen3.8-flash",
+    "answer_source": "Native text"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        18,
+        19
+      ],
+      "planned": 452,
+      "scored": 452,
+      "coverage_percent": 100.0
+    },
+    "Inference Memory": {
+      "rows": [
+        20,
+        21
+      ],
+      "planned": 132,
+      "scored": 132,
+      "coverage_percent": 100.0
+    },
+    "Instruction Retention": {
+      "rows": [
+        22,
+        23
+      ],
+      "planned": 120,
+      "scored": 120,
+      "coverage_percent": 100.0
+    },
+    "Self-Coherence": {
+      "rows": [
+        24,
+        25
+      ],
+      "planned": 83,
+      "scored": 83,
+      "coverage_percent": 100.0
+    },
+    "Voice Editing": {
+      "rows": [
+        26,
+        27
+      ],
+      "planned": 117,
+      "scored": 117,
+      "coverage_percent": 100.0
+    },
+    "Audio Cue Inference Memory": {
+      "rows": [
+        28,
+        29
+      ],
+      "planned": 42,
+      "scored": 42,
+      "coverage_percent": 100.0
+    },
+    "Complete History": {
+      "rows": [
+        30,
+        31
+      ],
+      "planned": 451,
+      "scored": 451,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "18": {
+      "subset": "Overall",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "41.1504424778761",
+      "component": 1,
+      "section": "Metric 18"
+    },
+    "19": {
+      "subset": "Overall",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "65.21113043790035",
+      "component": 1,
+      "section": "Metric 19"
+    },
+    "20": {
+      "subset": "Inference Memory",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "47.72727272727273",
+      "component": null,
+      "section": "Metric 20"
+    },
+    "21": {
+      "subset": "Inference Memory",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "58.00925925925926",
+      "component": null,
+      "section": "Metric 21"
+    },
+    "22": {
+      "subset": "Instruction Retention",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "45",
+      "component": null,
+      "section": "Metric 22"
+    },
+    "23": {
+      "subset": "Instruction Retention",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "66.14351851851852",
+      "component": null,
+      "section": "Metric 23"
+    },
+    "24": {
+      "subset": "Self-Coherence",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "30.12048192771085",
+      "component": null,
+      "section": "Metric 24"
+    },
+    "25": {
+      "subset": "Self-Coherence",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "54.39409987602759",
+      "component": null,
+      "section": "Metric 25"
+    },
+    "26": {
+      "subset": "Voice Editing",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "37.60683760683762",
+      "component": null,
+      "section": "Metric 26"
+    },
+    "27": {
+      "subset": "Voice Editing",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "80.05364293825832",
+      "component": null,
+      "section": "Metric 27"
+    },
+    "28": {
+      "subset": "Audio Cue Inference Memory",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "28.57142857142857",
+      "component": null,
+      "section": "Metric 28"
+    },
+    "29": {
+      "subset": "Audio Cue Inference Memory",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "32.53968253968254",
+      "component": null,
+      "section": "Metric 29"
+    },
+    "30": {
+      "subset": "Complete History",
+      "metric": "APR",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "41.24168514412417",
+      "component": null,
+      "section": "Metric 30"
+    },
+    "31": {
+      "subset": "Complete History",
+      "metric": "ARS",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "65.28181291485062",
+      "component": null,
+      "section": "Metric 31"
+    }
+  },
+  "record_bundle": "audio-mc/v5.json"
+}

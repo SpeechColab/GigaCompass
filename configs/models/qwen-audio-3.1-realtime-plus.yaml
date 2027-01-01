@@ -1,0 +1,13 @@
+{
+  "id": "qwen-audio-3.1-realtime-plus",
+  "model": "qwen-audio-3.1-realtime-plus",
+  "provider": "qwen-realtime",
+  "provider_version": "1",
+  "revision": "duplex-probe-v1",
+  "capabilities": {
+    "audio_input": true,
+    "duplex": true,
+    "tool_calling": true,
+    "mock_tool_reply": true
+  }
+}

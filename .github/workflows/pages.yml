@@ -1,0 +1,106 @@
+name: Publish leaderboard
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the reviewed leaderboard and all embedded results publicly
+        type: boolean
+        required: true
+        default: false
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - site/index.html
+      - web/**
+      - results/s2s/**
+      - tasks/s2s/**
+      - scripts/**
+      - gigacompass/**
+      - configs/**
+      - tests/**
+      - .github/workflows/pages.yml
+
+permissions: {}
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The PR merge commit and both parents are sufficient for a tree comparison.
+          fetch-depth: 2
+      - name: Check result-only proposals against the base revision
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          MERGE: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet "$BASE" "$MERGE" -- submissions/; then
+            exit 0
+          fi
+          trusted=$(mktemp -d)
+          git archive "$BASE" | tar -x -C "$trusted"
+          cd "$trusted"
+          python3 -B -m gigacompass.contributions --results-only --repo "$GITHUB_WORKSPACE" "$BASE" "$MERGE"
+      - name: Verify committed results and site
+        run: |
+          python3 scripts/build.py --check
+          python3 -m unittest discover -s tests
+          python3 scripts/check_runners.py
+          python3 -m gigacompass.candidate --output "$RUNNER_TEMP/score-review"
+
+  stage:
+    needs: verify
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.publish) ||
+       (github.event_name == 'push' && vars.GIGACOMPASS_AUTO_DEPLOY == 'true'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Stage only the standalone leaderboard
+        shell: python
+        run: |
+          import os
+          from pathlib import Path
+
+          page = Path("site/index.html")
+          if page.resolve() != page.absolute() or not page.is_file():
+              raise SystemExit("Expected a regular site/index.html file")
+          output = Path(os.environ["RUNNER_TEMP"]) / "leaderboard"
+          output.mkdir()
+          (output / "index.html").write_bytes(page.read_bytes())
+      - name: Upload the reviewed page
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/leaderboard
+
+  deploy:
+    needs: stage
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

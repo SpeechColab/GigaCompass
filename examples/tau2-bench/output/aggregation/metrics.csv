@@ -1,0 +1,6 @@
+metric,value
+group_scores_100.tau2-bench,100
+metrics.audio_overall,1
+metrics.groups.airline,1
+metrics.groups.retail,1
+metrics.groups.telecom,1

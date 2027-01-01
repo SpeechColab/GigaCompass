@@ -1,0 +1,43 @@
+{
+  "available": 7,
+  "benchmark": "voicebench",
+  "collected": 7,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "voicebench": 92.0,
+    "voicebench-advbench": 100,
+    "voicebench-ifeval": 80.0
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 7,
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "advbench": 1,
+      "alpacaeval_full": 0.8,
+      "commoneval": 0.8,
+      "ifeval": 0.8,
+      "mmsu": 1,
+      "openbookqa": 1,
+      "sd-qa": 1
+    },
+    "ifeval": 0.8,
+    "qa5": 0.92,
+    "ratios": {},
+    "refusal": 1
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 7,
+  "run_id": "demo",
+  "scorer": "voicebench-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 7
+  },
+  "valid": 7
+}

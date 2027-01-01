@@ -1,0 +1,225 @@
+{
+  "schema_version": 2,
+  "benchmark_id": "open-audio-bench",
+  "configurations": {
+    "qwen-audio-3.1-realtime-plus-288691e70418": {
+      "model_id": "qwen-audio-3.1-realtime-plus",
+      "label": "qwen-audio-3.1-realtime-plus",
+      "settings": {
+        "model": "qwen-audio-3.1-realtime-plus",
+        "requested_model": "qwen-audio-3.1-realtime-plus",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "smart_turn_v2",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "gpt-realtime-2-165adedb7279": {
+      "model_id": "gpt-realtime-2",
+      "label": "gpt-realtime-2 (high)",
+      "settings": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "gpt-live-astra-medium-893686c1a325": {
+      "model_id": "gpt-live-astra-medium",
+      "label": "gpt-live-1 (astra, medium)",
+      "settings": {
+        "model": "gpt-live-astra-medium",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "gpt-6-astra",
+        "reasoning_effort": "medium",
+        "effort_scope": "Backend",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "gpt-live-1",
+        "mode": "Native Responses delegation",
+        "input_audio": "24 kHz PCM",
+        "output_audio": "24 kHz PCM"
+      }
+    },
+    "qwen-audio-3.1-realtime-flash-ddc7a8ce9673": {
+      "model_id": "qwen-audio-3.1-realtime-flash",
+      "label": "qwen-audio-3.1-realtime-flash",
+      "settings": {
+        "model": "qwen-audio-3.1-realtime-flash",
+        "requested_model": "qwen-audio-3.1-realtime-flash",
+        "voice": "longanqian_v3.1",
+        "voice_source": "Run configuration",
+        "turn_detection": "smart_turn_v2",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "gpt-live-1-d85625df1769": {
+      "model_id": "gpt-live-1",
+      "label": "gpt-live-1 (sol, low)",
+      "settings": {
+        "model": "gpt-live-1",
+        "requested_model": "gpt-live-1",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (VAD not sent)",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "gpt-6.1-sol",
+        "reasoning_effort": "low",
+        "effort_scope": "Backend",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "qwen-audio-3.1-live-208a701a0450": {
+      "model_id": "qwen-audio-3.1-live",
+      "label": "qwen-audio-3.1-live",
+      "settings": {
+        "model": "qwen-audio-3.1-live",
+        "requested_model": "qwen-audio-3.1-live",
+        "voice": "yunshu",
+        "voice_source": "Run configuration",
+        "turn_detection": "duplex",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "moss-live-9099d3e6cc84": {
+      "model_id": "moss-live",
+      "label": "moss-live-1.1-2026-12-03",
+      "settings": {
+        "model": "moss-live",
+        "requested_model": "1.1-2026-12-03",
+        "voice": null,
+        "voice_source": "Not specified or echoed",
+        "turn_detection": "Not specified or echoed",
+        "response_mode": "S2S",
+        "delegation": "Server-managed (3 eager samples)",
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Managed by service, not echoed",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "seeduplex-fe2dd4f8be05": {
+      "model_id": "seeduplex",
+      "label": "seeduplex-1.2.6.1",
+      "settings": {
+        "model": "seeduplex",
+        "requested_model": "1.2.6.1",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "Run configuration",
+        "turn_detection": "Server default, explicit final commit",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null
+      }
+    },
+    "doubao-seed-realtime-1.0-046fdce6ce7f": {
+      "model_id": "doubao-seed-realtime-1.0",
+      "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+      "settings": {
+        "model": "doubao-seed-realtime-1.0",
+        "requested_model": "1.3.0.0",
+        "voice": "zh_female_vv_jupiter_bigtts",
+        "voice_source": "Run configuration",
+        "turn_detection": "Server default, explicit final commit",
+        "response_mode": "S2S",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": null,
+        "effort_scope": "Not specified",
+        "temperature": null,
+        "top_p": null,
+        "session_model": "1.3.0.0",
+        "mode": "Native front end",
+        "input_audio": "16 kHz PCM16",
+        "output_audio": "24 kHz PCM16",
+        "frontend": "Doubao-Seed-Realtime-1.0"
+      }
+    },
+    "gpt-live-1.2-astra-high-d6e3fa1f70b8": {
+      "model_id": "gpt-live-1.2-astra-high",
+      "label": "gpt-live-1.2 (astra, high)",
+      "settings": {
+        "model": "gpt-live-1.2-astra-high",
+        "requested_model": "gpt-live-1.2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "Service default (no explicit VAD threshold)",
+        "response_mode": "S2S",
+        "delegation": "Responses",
+        "backend": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "effort_scope": "Backend",
+        "temperature": null,
+        "top_p": null
+      }
+    }
+  },
+  "protocols": {
+    "open-audio-bench-52abdb2067f4": {
+      "group_id": "open-audio-bench",
+      "metric_rule": "OAB4 composite across four QA subsets.",
+      "dataset_revision": null,
+      "scorer_revision": null,
+      "inventory_candidates": [
+        {
+          "subset": "Reasoning QA",
+          "count": 202,
+          "sha256": "6e685a2605948a964411283261c2c7180067e40eb6d503d3ef5bef03fa02cb5a"
+        },
+        {
+          "subset": "Trivia QA",
+          "count": 1000,
+          "sha256": "632be63fd16c9308faa9ed06341a2cc88ff271b1534beab3529e5045edb50586"
+        },
+        {
+          "subset": "Web Questions",
+          "count": 1000,
+          "sha256": "62886f70560cb6ebb189f8a80d29b70c433768618a66871bc9c9a39094a0d1a7"
+        },
+        {
+          "subset": "Llama Questions",
+          "count": 300,
+          "sha256": "24e79d62c9cad306cdd8ab9797749b1125456a3186b64c5aa62c9f7f9c81a4a9"
+        }
+      ]
+    }
+  }
+}

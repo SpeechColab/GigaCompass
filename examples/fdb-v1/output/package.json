@@ -1,0 +1,103 @@
+{
+  "adjustments": {},
+  "benchmark": "fdb-v1",
+  "cases": [
+    {
+      "group": "candor_pause_handling",
+      "id": "e9a998292b556a26834cd9a0f0258abb36b4045d2a5000a8c290c94d600bf249",
+      "input_sha256": "221b646f6b82367755de7034c54442b2873569f001e4e0efcd7bf1320a29190d",
+      "status": "valid",
+      "value": 0
+    },
+    {
+      "group": "candor_turn_taking",
+      "id": "847c3e06e1c3eed83eef34d2cec910a270a7cf19485c09e25797353e5a82d0d3",
+      "input_sha256": "b5e0ecee28a62d0990605374414989900f16820d6d32f05c39e93dd7e57edd6c",
+      "status": "valid",
+      "value": 0
+    },
+    {
+      "group": "synthetic_user_interruption",
+      "id": "d665f32a0a697facb160ecf97369b19ecbaa1030d178f8539ec5832a87b0e63c",
+      "input_sha256": "35d85a6528bbe786d7d94b037282a22f93ad75606c73dfdca694b8975771933a",
+      "status": "valid",
+      "value": 0
+    },
+    {
+      "group": "icc_backchannel",
+      "id": "b73295dd07517b1f734813122b522df9ef1f6ab0c09c2ca8a06d9b729967d21c",
+      "input_sha256": "f290f373ed99ea116df8d5c32217a1ab91bd244886adc0d81fd7c114a1fac28c",
+      "status": "valid",
+      "value": 0
+    }
+  ],
+  "configuration": "0f9b0f36f905e3a192e8fe3b5aacabb72905461cfd0b8300e7d495685c42fc31",
+  "coverage": {
+    "errors": 0,
+    "excluded": 0,
+    "missing": 0,
+    "planned": 4,
+    "valid": 4
+  },
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "fdb-v1": 33.33333333333333
+  },
+  "groups_complete": true,
+  "manifest_sha256": "028e8457481bc65784b7615c0e8dce4cc8a7e601150c842ac2c2fa64a19f9822",
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "candor_pause_handling": 0,
+      "candor_turn_taking": 0,
+      "icc_backchannel": 0,
+      "synthetic_user_interruption": 0
+    },
+    "ratios": {},
+    "tor": 0.3333333333333333
+  },
+  "missing_groups": {},
+  "mode": "native",
+  "model": "gpt-live-1",
+  "origin": "simulation",
+  "package_id": "3f53282915d761d03a3a60d86f4061e42fbba9438ca80d270d0aef27c7c5c3fd",
+  "protocol": "s2s-local-run-v1",
+  "review_status": "pending",
+  "revision": "duplex-probe-v1",
+  "schema": "s2s-run-2",
+  "settings": {
+    "asr": null,
+    "available": 4,
+    "dataset_sha256": "028e8457481bc65784b7615c0e8dce4cc8a7e601150c842ac2c2fa64a19f9822",
+    "delegate": false,
+    "execution": "wav-session-v1",
+    "execution_mode": "simulate",
+    "judge": "local-rules",
+    "judge_max_tokens": null,
+    "judge_temperature": null,
+    "judge_version": "1",
+    "profile": {
+      "effective": {
+        "adapter_revision": "duplex-probe-v1",
+        "model": "gpt-live-1",
+        "parameters": {
+          "delegation": {
+            "backend": "gpt-6.1-sol",
+            "reasoning_effort": "low",
+            "type": "responses"
+          },
+          "voice": "marin"
+        },
+        "provider": "openai-live",
+        "provider_version": "1",
+        "schema_version": 2
+      },
+      "profile_sha256": "f647ad2de14b3d7a99aea008f2827c5a63fb8a33f1dde4928b27135d8fe83ecc"
+    },
+    "provider": "openai-live",
+    "rubric_sha256": "831b38f2f0f178f39d0173a53bd5cf415742107bcc1e76893529c45f922dfea7",
+    "scorer": "fdb-v1-observations-v1",
+    "simulated": true
+  },
+  "source_sha256": "cc5b7067174bf0df6e433602e038a92a35826927ebb5cda43885f157bd827c85"
+}

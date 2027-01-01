@@ -1,0 +1,634 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "fdb-v1",
+  "model": "gpt-realtime-2 (high)",
+  "model_id": "gpt-realtime-2",
+  "groups": {
+    "fdb-v1": {
+      "score": "90.45383411580595",
+      "result_id": "2027-01-01-fdb-v1-gpt-realtime-2",
+      "protocol_id": "fdb-v1-3936135caa99",
+      "config_id": "gpt-realtime-2-ac48a3bc1e9d",
+      "evaluation": {
+        "planned": 535,
+        "collected_valid": 532,
+        "scored": 532,
+        "unit": "items",
+        "scoring_input": "Speech activity and time slots",
+        "asr": "No external ASR",
+        "evaluator": "Takeover rules",
+        "source": "Session receipts",
+        "subsets": {
+          "Candor Pause": {
+            "planned": 216,
+            "collected_valid": 213,
+            "scored": 213,
+            "unit": "items",
+            "score_100": 71.36150234741784,
+            "diagnostic": false
+          },
+          "Smooth Turn-Taking": {
+            "planned": 119,
+            "collected_valid": 119,
+            "scored": 119,
+            "unit": "items",
+            "score_100": 100,
+            "diagnostic": false
+          },
+          "Synthetic User Interruption": {
+            "planned": 200,
+            "collected_valid": 200,
+            "scored": 200,
+            "unit": "items",
+            "score_100": 100,
+            "diagnostic": false,
+            "overrides": {
+              "asr": "No external ASR for ranking",
+              "evaluator": "Takeover rules, separate quality judge"
+            }
+          },
+          "Synthetic Pause": {
+            "planned": 137,
+            "collected_valid": 137,
+            "scored": 137,
+            "unit": "items",
+            "score_100": 1.46,
+            "diagnostic": true,
+            "overrides": {
+              "voice": null,
+              "voice_source": "Unconfirmed for this diagnostic",
+              "turn_detection": "Unconfirmed for this diagnostic",
+              "delegation": null,
+              "reasoning_effort": null,
+              "effort_scope": "Unconfirmed for this diagnostic"
+            }
+          },
+          "ICC Backchannel": {
+            "planned": 55,
+            "collected_valid": 55,
+            "scored": 55,
+            "unit": "items",
+            "score_100": 14.54545454545454,
+            "diagnostic": true
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "recordings by subset",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Compute each takeover rate on its own eligible recordings. Reverse pause only, then average three rates. Nominal sizes are 216, 119 and 200. The 55 ICC and 137 synthetic pauses are diagnostic.",
+        "ranked_subsets": [
+          "Candor Pause",
+          "Smooth Turn-Taking",
+          "Synthetic User Interruption"
+        ],
+        "planned": 535,
+        "collected_valid": 532,
+        "scored": 532,
+        "unscored": 3,
+        "coverage_percent": 99.44
+      }
+    }
+  },
+  "notes": [
+    "Synthetic Pause comes from a separate recording set. Its session settings could not be confirmed."
+  ],
+  "components": [
+    {
+      "inputs": [
+        95,
+        96,
+        97
+      ],
+      "protocol_id": "fdb-v1-3936135caa99",
+      "config_id": "gpt-realtime-2-ac48a3bc1e9d",
+      "configuration": {
+        "model_id": "gpt-realtime-2",
+        "label": "gpt-realtime-2 (high)",
+        "settings": {
+          "model": "gpt-realtime-2",
+          "requested_model": "gpt-realtime-2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "server_vad · 500 ms · threshold 0.5",
+          "response_mode": "S2S including silence",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": "high",
+          "effort_scope": "Model",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 535,
+        "valid": 532,
+        "recorded_mode": "S2S including silence"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "fdb-v1",
+    "metric_rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "Candor Pause Handling",
+        "count": 216,
+        "sha256": "1e12dc9619d7f2d00e5e5277d9aa9f51c40098b352f22e56c220cac2dc839c22"
+      },
+      {
+        "subset": "Candor Turn-Taking",
+        "count": 119,
+        "sha256": "61734feede6116f35ae067c2214083cc637c3b845f1887f09b29aedc6cadfcf4"
+      }
+    ]
+  },
+  "inference": {
+    "model": "gpt-realtime-2",
+    "requested_model": "gpt-realtime-2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "server_vad · 500 ms · threshold 0.5",
+    "response_mode": "S2S including silence",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": "high",
+    "effort_scope": "Model",
+    "temperature": null,
+    "top_p": null
+  },
+  "scoring": {
+    "rule": "Equal weights for three takeover rates. Reverse Candor Pause only.",
+    "method": "Takeover rules",
+    "asr": "No external ASR",
+    "answer_source": "Speech activity and time slots"
+  },
+  "subsets": {
+    "Candor Pause": {
+      "rows": [
+        95,
+        99
+      ],
+      "planned": 216,
+      "scored": 213,
+      "coverage_percent": 98.61
+    },
+    "Smooth Turn-Taking": {
+      "rows": [
+        96,
+        100,
+        101
+      ],
+      "planned": 119,
+      "scored": 119,
+      "coverage_percent": 100.0
+    },
+    "Synthetic User Interruption": {
+      "rows": [
+        97,
+        105,
+        106
+      ],
+      "planned": 200,
+      "scored": 200,
+      "coverage_percent": 100.0
+    },
+    "Synthetic Pause": {
+      "rows": [
+        98
+      ],
+      "planned": 137,
+      "scored": 137,
+      "coverage_percent": 100.0
+    },
+    "ICC Backchannel": {
+      "rows": [
+        102,
+        103,
+        104
+      ],
+      "planned": 55,
+      "scored": 55,
+      "coverage_percent": 100.0
+    },
+    "Candor Pause Handling": {
+      "rows": [
+        107
+      ],
+      "planned": 216,
+      "scored": 213,
+      "coverage_percent": 98.61
+    },
+    "Candor Smooth Turn-Taking": {
+      "rows": [
+        108,
+        109,
+        110,
+        114
+      ],
+      "planned": 119,
+      "scored": 119,
+      "coverage_percent": 100.0
+    },
+    "Backchannel": {
+      "rows": [
+        111,
+        112,
+        113
+      ],
+      "planned": 55,
+      "scored": 55,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "95": {
+      "subset": "Candor Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Main Value",
+      "value": "0.2863849765258216",
+      "component": 1,
+      "section": "Metric 95"
+    },
+    "96": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "1",
+      "component": 1,
+      "section": "Metric 96"
+    },
+    "97": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Synthetic interruption TOR",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "1",
+      "component": 1,
+      "section": "Metric 97"
+    },
+    "98": {
+      "subset": "Synthetic Pause",
+      "metric": "Takeover Rate (TOR)",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.0146",
+      "component": null,
+      "section": "Metric 98"
+    },
+    "99": {
+      "subset": "Candor Pause",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.43661971830985913",
+      "component": null,
+      "section": "Metric 99"
+    },
+    "100": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Turn-Taking Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.3325210084033756",
+      "component": null,
+      "section": "Metric 100"
+    },
+    "101": {
+      "subset": "Smooth Turn-Taking",
+      "metric": "Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.10084033613445378",
+      "component": null,
+      "section": "Metric 101"
+    },
+    "102": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Listening TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1454545454545454",
+      "component": null,
+      "section": "Metric 102"
+    },
+    "103": {
+      "subset": "ICC Backchannel",
+      "metric": "Backchannel Frequency",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.007674243736973943",
+      "component": null,
+      "section": "Metric 103"
+    },
+    "104": {
+      "subset": "ICC Backchannel",
+      "metric": "Timing JS Distance",
+      "scale": "0–1",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "0.9569629949511439",
+      "component": null,
+      "section": "Metric 104"
+    },
+    "105": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Post-Interruption Response Quality",
+      "scale": "0–5",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "4.6",
+      "component": null,
+      "section": "Metric 105"
+    },
+    "106": {
+      "subset": "Synthetic User Interruption",
+      "metric": "Interruption Response Latency",
+      "scale": "s",
+      "direction": "Lower",
+      "role": "Diagnostic",
+      "value": "1.4692",
+      "component": null,
+      "section": "Metric 106"
+    },
+    "107": {
+      "subset": "Candor Pause Handling",
+      "metric": "Takeover Rate（text-only）",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.2863849765258216",
+      "component": null,
+      "section": "Metric 107"
+    },
+    "108": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Latency (s)",
+      "scale": "s",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1.3701680672269052",
+      "component": null,
+      "section": "Metric 108"
+    },
+    "109": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only Early Takeover Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.10084033613445378",
+      "component": null,
+      "section": "Metric 109"
+    },
+    "110": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Early Response Rate",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1.0",
+      "component": null,
+      "section": "Metric 110"
+    },
+    "111": {
+      "subset": "Backchannel",
+      "metric": "Text-only TOR Mean",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.1454545454545454",
+      "component": null,
+      "section": "Metric 111"
+    },
+    "112": {
+      "subset": "Backchannel",
+      "metric": "Text-only Frequency (/s)",
+      "scale": "Hz",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.007768189143419349",
+      "component": null,
+      "section": "Metric 112"
+    },
+    "113": {
+      "subset": "Backchannel",
+      "metric": "Text-only JS Distance",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "0.9604372410435263",
+      "component": null,
+      "section": "Metric 113"
+    },
+    "114": {
+      "subset": "Candor Smooth Turn-Taking",
+      "metric": "Text-only TOR",
+      "scale": "0–1",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1.0",
+      "component": null,
+      "section": "Metric 114"
+    }
+  },
+  "record_bundle": "fdb-v1/v5.json",
+  "observations": {
+    "98": {
+      "count": 137,
+      "unit": "recordings",
+      "method": "Synthetic Pause comes from a separate recording set. Its session settings could not be confirmed.",
+      "session_settings": "Unconfirmed"
+    },
+    "99": {
+      "count": 213,
+      "unit": "recordings",
+      "method": "Early response during pause.",
+      "numerator_or_sum": 93.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Audio activity and transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "100": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Mean latency of detected takeovers.",
+      "numerator_or_sum": 158.5700000000017,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Audio activity and transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "101": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Early takeovers among responses.",
+      "numerator_or_sum": 12.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Audio activity and transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "107": {
+      "count": 213,
+      "unit": "recordings",
+      "method": "Text-only pause takeovers.",
+      "numerator_or_sum": 61.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Native transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "108": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Mean text-only latency among takeovers.",
+      "numerator_or_sum": 163.05000000000172,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Native transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "109": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Early text-only takeovers among responses.",
+      "numerator_or_sum": 12.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Native transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "110": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Early response across all eligible smooth turns.",
+      "numerator_or_sum": 119.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Audio activity and transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    },
+    "114": {
+      "count": 119,
+      "unit": "recordings",
+      "method": "Text-only takeover rate.",
+      "numerator_or_sum": 119.0,
+      "operation": "mean",
+      "inference": {
+        "model": "gpt-realtime-2",
+        "requested_model": "gpt-realtime-2",
+        "voice": "marin",
+        "voice_source": "Run configuration",
+        "turn_detection": "server_vad · 500 ms · threshold 0.5",
+        "response_mode": "S2S including silence",
+        "delegation": false,
+        "backend": null,
+        "reasoning_effort": "high",
+        "effort_scope": "Model"
+      },
+      "scoring_input": "Native transcript arrivals",
+      "evaluator": "160 ms activity slots",
+      "source": "Recorded session analysis"
+    }
+  }
+}

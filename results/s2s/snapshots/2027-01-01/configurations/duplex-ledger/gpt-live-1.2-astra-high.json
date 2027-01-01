@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "duplex-ledger",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "duplex-ledger": {
+      "score": "46.3905325443787",
+      "result_id": "2027-01-01-duplex-ledger-gpt-live-1.2-astra-high",
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "evaluation": {
+        "planned": 857,
+        "collected_valid": 845,
+        "scored": 845,
+        "unit": "sessions",
+        "scoring_input": "ASR with native text fallback",
+        "asr": "Whisper small",
+        "evaluator": "exact-first-v1",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {},
+        "routing": {
+          "basis": "collected",
+          "delegated": 558,
+          "not_delegated": 287,
+          "confirmed_by_receipt": 558
+        }
+      },
+      "sample_accounting": {
+        "unit": "sessions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Divide correct latest values by latest-value questions in the final window. Session coverage and original-window diagnostics have separate counts.",
+        "ranked_subsets": [
+          "Scored scope"
+        ],
+        "collected_valid": 845,
+        "scored": 845,
+        "planned": 857,
+        "unscored": 12,
+        "coverage_percent": 98.6
+      }
+    }
+  },
+  "notes": [
+    "845 complete sessions. Nineteen questions used a native-text fallback and 22 had no answer.",
+    "Excluded at collection: 12. Excluded after collection: 0."
+  ],
+  "subsets": {
+    "Scored scope": {
+      "rows": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "planned": 857,
+      "scored": 845,
+      "coverage_percent": 98.6
+    },
+    "Original window and rule (reference)": {
+      "rows": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "planned": 857,
+      "scored": 845,
+      "coverage_percent": 98.6
+    }
+  },
+  "metrics": {
+    "37": {
+      "subset": "Scored scope",
+      "metric": "Latest Value Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "0.463905325443787",
+      "component": 1,
+      "section": "Metric 37"
+    },
+    "38": {
+      "subset": "Scored scope",
+      "metric": "Response Rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9956607495069033",
+      "component": null,
+      "section": "Metric 38"
+    },
+    "39": {
+      "subset": "Scored scope",
+      "metric": "Distractor Rejection Accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9822485207100592",
+      "component": null,
+      "section": "Metric 39"
+    },
+    "40": {
+      "subset": "Scored scope",
+      "metric": "Summary Fact Coverage",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.1277777777777778",
+      "component": null,
+      "section": "Metric 40"
+    },
+    "41": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value accuracy",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.4325443786982249",
+      "component": null,
+      "section": "Metric 41"
+    },
+    "42": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Answer rate",
+      "scale": "0–1",
+      "direction": "Higher",
+      "role": "Diagnostic",
+      "value": "0.9956607495069033",
+      "component": null,
+      "section": "Metric 42"
+    },
+    "43": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Memory questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "5070",
+      "component": null,
+      "section": "Metric 43"
+    },
+    "44": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Latest-value questions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "1690",
+      "component": null,
+      "section": "Metric 44"
+    },
+    "45": {
+      "subset": "Original window and rule (reference)",
+      "metric": "Scored sessions",
+      "scale": "Count",
+      "direction": "Ref.",
+      "role": "Diagnostic",
+      "value": "845",
+      "component": null,
+      "section": "Metric 45"
+    }
+  },
+  "record_bundle": "duplex-ledger/v5.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "duplex-ledger",
+    "metric_rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "v3.0.0 · all（dev + test）",
+        "count": 1094,
+        "sha256": "1eec5df8923eb28778dd268668321eb9d73133b9550c5db5af50dd80d33d33b9"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Latest-value accuracy × 100 with exact match preferred in the final window.",
+    "method": "exact-first-v1",
+    "asr": "Whisper small",
+    "answer_source": "ASR with native text fallback"
+  },
+  "components": [
+    {
+      "inputs": [
+        37
+      ],
+      "protocol_id": "duplex-ledger-a88dc7d15a94",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 857,
+        "valid": 845,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "observations": {
+    "42": {
+      "count": 5070,
+      "unit": "questions",
+      "method": "Reference scope from the recorded dialogue sessions."
+    },
+    "43": {
+      "count": 5070,
+      "unit": "questions",
+      "method": "Reference scope from the recorded dialogue sessions."
+    },
+    "44": {
+      "count": 1690,
+      "unit": "questions",
+      "method": "Reference scope from the recorded dialogue sessions."
+    },
+    "45": {
+      "count": 845,
+      "unit": "sessions",
+      "method": "Reference scope from the recorded dialogue sessions."
+    }
+  }
+}

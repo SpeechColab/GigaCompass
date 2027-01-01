@@ -1,0 +1,3 @@
+{"id":"ExampleParallel###two","calls":[{"name":"clock","arguments":{"city":"Paris"}},{"name":"weather","arguments":{"city":"Oslo"}}]}
+{"id":"ExampleSingle###one","calls":[{"name":"clock","arguments":{"city":"Tokyo"}}]}
+{"id":"ExampleSingle###three","calls":[]}

@@ -1,0 +1,36 @@
+{
+  "available": 4,
+  "benchmark": "fdb-v1",
+  "collected": 4,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "fdb-v1": 33.33333333333333
+  },
+  "groups_complete": true,
+  "judge": "local-rules",
+  "judged": 4,
+  "metrics": {
+    "counts": {},
+    "groups": {
+      "candor_pause_handling": 0,
+      "candor_turn_taking": 0,
+      "icc_backchannel": 0,
+      "synthetic_user_interruption": 0
+    },
+    "ratios": {},
+    "tor": 0.3333333333333333
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 4,
+  "run_id": "demo",
+  "scorer": "fdb-v1-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 4
+  },
+  "valid": 4
+}

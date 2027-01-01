@@ -1,0 +1,26 @@
+{
+  "available": 2,
+  "benchmark": "fdb-v3",
+  "collected": 2,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "first_call_ms": 0.4625,
+  "judge": "offline-exact",
+  "judged": 2,
+  "model": "gpt-live-1",
+  "passed": 1,
+  "planned": 2,
+  "reference_alerts": 0,
+  "run_id": "demo",
+  "scorer": "fdb-pass-callback-v1",
+  "semantic_pass_at_1": null,
+  "simulated": true,
+  "simulated_pass_at_1": 0.5,
+  "statuses": {
+    "valid": 2
+  },
+  "strict_accuracy": 0.5,
+  "timed": 2,
+  "tool_selection_f1": 0.8333333333333333
+}

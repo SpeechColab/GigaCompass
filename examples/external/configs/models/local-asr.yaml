@@ -1,0 +1,5 @@
+{
+  "id": "local-asr", "model": "energy-gate", "revision": "1",
+  "provider": "local-energy", "provider_version": "1",
+  "capabilities": {"audio_input": true, "text_output": true, "streaming": true}
+}

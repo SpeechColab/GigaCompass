@@ -1,0 +1,560 @@
+[
+  {
+    "id": "voicebench",
+    "name": "VoiceBench",
+    "description": "Answering spoken questions, following instructions and refusing harmful requests",
+    "access": "Public",
+    "mode": "Speech QA",
+    "size": "7 subsets",
+    "note": "The inventory includes AlpacaEval Full (636), CommonEval (200), MMSU (3,074), OpenBookQA (455), SD-QA (553), IFEval (345) and AdvBench (520). QA-5 uses only the first five. Check the AlpacaEval split and judge before comparing runs.",
+    "sources": [
+      "https://github.com/MatthewCYM/VoiceBench",
+      "https://huggingface.co/datasets/hlt-lab/voicebench"
+    ],
+    "highlights": [
+      1,
+      32,
+      193
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "transcript",
+      "prepare": "Choose the seven audio splits and confirm the exact AlpacaEval release. Preserve prompts and output transcripts.",
+      "evaluate": "Record the open-answer judge, QA accuracy scorer and transcription route. Keep IFEval and refusal evaluation separate.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "open-audio-bench",
+    "name": "OAB",
+    "description": "Using factual knowledge and reasoning to answer spoken questions",
+    "access": "Public",
+    "mode": "Speech QA",
+    "size": "2,701 items",
+    "note": "OAB4 averages Reasoning QA (202), Trivia QA (1,000), Web Questions (1,000) and Llama Questions (300). AlpacaEval (199) and the five-set average are supplementary.",
+    "sources": [
+      "https://github.com/baichuan-inc/Baichuan-Audio",
+      "https://huggingface.co/datasets/baichuan-inc/OpenAudioBench"
+    ],
+    "highlights": [
+      10
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "transcript",
+      "prepare": "Map utterance IDs to the four QA splits. Keep the optional AlpacaEval set in its own split.",
+      "evaluate": "Score answers per split. Compute OAB4 from the four complete QA accuracies and keep the five-way reported average separate.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "bba",
+    "name": "BBA",
+    "description": "Multi-step reasoning on spoken questions from Big Bench Audio (BBA)",
+    "access": "Public",
+    "mode": "Spoken reasoning",
+    "size": "1,000 questions",
+    "note": "All ten configurations use BBA in S2S mode. Whisper large-v3 transcribes the output audio before gpt-4o-mini-2024-07-18 judges the answer.",
+    "sources": [
+      "https://huggingface.co/datasets/ArtificialAnalysis/big_bench_audio"
+    ],
+    "highlights": [
+      17
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "audio",
+      "prepare": "Match 1,000 spoken questions to their references by ID across four subsets of 250 questions.",
+      "evaluate": "Transcribe the response audio with ASR. Have the judge compare the transcript with the reference answer. Report the percentage correct among eligible questions.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "audio-mc",
+    "name": "AudioMC",
+    "description": "Remembering earlier instructions and using vocal cues across turns",
+    "access": "Public",
+    "mode": "Multi-turn speech",
+    "size": "452 conversations",
+    "note": "APR measures conversations satisfying every requirement. ARS averages the fraction of requirements met. The 42 audio-cue examples are included. Inspect valid denominators before comparing models.",
+    "sources": [
+      "https://huggingface.co/datasets/ScaleAI/audiomc"
+    ],
+    "highlights": [
+      18,
+      19
+    ],
+    "protocol": {
+      "input": "dialogue",
+      "output": "transcript",
+      "prepare": "Replay entire multi-turn conversations with their original spoken cues and history. Keep a record of failed turns.",
+      "evaluate": "Score every requirement and aggregate per conversation for APR and ARS. Report the valid and attempted counts.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "duplex-ledger",
+    "name": "DuplexLedger",
+    "description": "Recalling the latest facts after corrections and interruptions",
+    "access": "Public",
+    "mode": "Streaming memory",
+    "size": "857 test sessions",
+    "note": "Latest value accuracy enters the capability mean. gpt-live-1 (sol, low) scores 848 sessions. Its 782-session original window is diagnostic only.",
+    "sources": [
+      "https://github.com/lyx-researcher/DuplexLedger",
+      "https://huggingface.co/datasets/dontdef/DuplexLedger/tree/a960f6554be2bd967ce834bd5053374822fc288b"
+    ],
+    "highlights": [
+      37
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Use the test sessions only. Replay updates in temporal order and preserve which statements should be ignored.",
+      "evaluate": "Report the four original-window measurements. Keep repaired runs and alternative memory tests separate.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "tau2-bench",
+    "name": "Tau2Bench",
+    "description": "Using tools to resolve customer requests while following service policies",
+    "access": "Public upstream",
+    "mode": "Interactive tasks",
+    "size": "3 domains",
+    "note": "Airline, retail and telecom use Audio Overall for scoring. Text runs are controls. The base inventory has 278 tasks. gpt-live-1 (sol, low) reports 351/450. gpt-live-1 (astra, medium) averages nine domain and trial rates after excluding four infrastructure failures (347 successes in 446 attempts).",
+    "sources": [
+      "https://github.com/sierra-research/tau2-bench",
+      "https://github.com/sierra-research/tau2-bench/tree/v1.0.0/data/tau2/domains"
+    ],
+    "highlights": [
+      46
+    ],
+    "protocol": {
+      "input": "interactive",
+      "output": "tool_calls",
+      "prepare": "Pin the domain revision, simulator, task list, voice settings, tools, trial count and initialization state.",
+      "evaluate": "Evaluate task outcomes with the domain evaluator. Separate voice and text controls and check repeat counts.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "speech-fc",
+    "name": "SpeechFC",
+    "description": "Selecting functions and extracting arguments from spoken requests",
+    "access": "Public",
+    "mode": "Speech to tool",
+    "size": "1,914 items",
+    "note": "SpeechFCEval checks the function name and arguments. One response is evaluated without executing tools. gpt-live-1 (sol, low) includes 460 parallel retries, with input pauses shortened on 313 examples.",
+    "sources": [
+      "https://huggingface.co/datasets/FunAudioLLM/SpeechFCEval/blob/main/README.md"
+    ],
+    "highlights": [
+      51
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "tool_calls",
+      "prepare": "Join each WAV to its tool schema and subset. Preserve original pauses. Keep any retimed audio under a different protocol ID.",
+      "evaluate": "Collect one response. Parse calls and use the relevant subset evaluator for names and arguments. Do not execute tools.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "tau-voice",
+    "name": "τ-Voice",
+    "description": "Completing customer service tasks in live dialogue with a simulated caller",
+    "access": "Public upstream",
+    "mode": "Interactive speech",
+    "size": "278 tasks · v1.0",
+    "note": "The ranked score is the v1.0 success rate over valid tasks. Nine profiles have 278 scored tasks each and SeedDuplex has 276. The v2.0 trials and separate duplex interaction metrics do not enter this score.",
+    "sources": [
+      "https://github.com/sierra-research/tau2-bench"
+    ],
+    "highlights": [
+      75
+    ],
+    "protocol": {
+      "input": "interactive",
+      "output": "events",
+      "prepare": "Confirm the published task version, simulator, tool setup and interaction settings before comparing any new run.",
+      "evaluate": "Report task success separately by version and domain. Record interaction events independently of task completion.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "fdb-v3",
+    "name": "FDB v3.0",
+    "description": "Calling the right tools with correct arguments across multiple steps",
+    "access": "Public",
+    "mode": "Speech to tool",
+    "size": "100 recordings",
+    "note": "Only tool-use Pass@1 contributes to the score. Semantic task completion, response quality, timing and turn-taking are diagnostic. Task completion latency is distinct from response latency.",
+    "sources": [
+      "https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v3",
+      "https://drive.google.com/file/d/1SO_4MTazWQ_jvCx0dtmpQ-t40bdd07yz/view?usp=sharing"
+    ],
+    "highlights": [
+      61
+    ],
+    "protocol": {
+      "input": "interactive",
+      "output": "events",
+      "prepare": "Replay the tool scenarios with their tool schemas. Retain tool calls, returns and time-stamped speech events.",
+      "evaluate": "Measure tool success and semantic completion independently. Keep latency and turn-taking diagnostics separate.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "async-voice-bench",
+    "name": "AsyncVoiceBench",
+    "description": "Updating or cancelling background tasks while continuing the conversation",
+    "access": "Public",
+    "mode": "Async tool use",
+    "size": "100 episodes",
+    "note": "456 recordings contain 199 task operations. Preserve callback order and timing for follow-up answers.",
+    "sources": [
+      "https://github.com/HengtaoWu/xlive/tree/main/benchmark",
+      "https://huggingface.co/datasets/HengtaoWu/AsyncVoiceBench/tree/ca4716d54186b63f75da15868c802b8a7eb8a499"
+    ],
+    "highlights": [
+      81,
+      82
+    ],
+    "protocol": {
+      "input": "interactive",
+      "output": "events",
+      "prepare": "Preserve episode order and schedule asynchronous callback events on the same playback clock as the audio.",
+      "evaluate": "Collect task results, follow-up answers and elapsed times separately. Record the event used to start each timer.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "fdb-v1",
+    "name": "FDB v1.0",
+    "description": "Waiting through pauses, taking turns and yielding when interrupted",
+    "access": "Mixed access",
+    "mode": "Full duplex",
+    "size": "535 nominal clips · 3 scored subsets",
+    "note": "Scoring uses inverted CANDOR pause TOR, smooth turn-taking TOR and synthetic interruption TOR. CANDOR pause (216) and turn-taking (119) require access. Synthetic pause and ICC are diagnostic.",
+    "sources": [
+      "https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v1_v1.5",
+      "https://huggingface.co/datasets/betterup/candor-full-duplex-bench",
+      "https://drive.google.com/drive/folders/1DtoxMVO9_Y_nDs2peZtx3pw-U2qYgpd3?usp=sharing"
+    ],
+    "highlights": [
+      95,
+      96,
+      97
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Acquire each subset separately, including approved CANDOR access. Record playback timing, endpointing and channel selection.",
+      "evaluate": "Distinguish unwanted takeovers from successful turn-taking. Report ICC, latency and interruption definitions separately.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "humdial-fdbench",
+    "name": "HumDial-FDBench",
+    "description": "Handling genuine interruptions and ignoring distractions in Chinese and English",
+    "access": "Public",
+    "mode": "Full duplex",
+    "size": "4,999 main items",
+    "note": "Track II includes Chinese and English. Treat the 4,099 clean controls as a separate comparison.",
+    "sources": [
+      "https://github.com/ASLP-lab/HumDial-FDBench",
+      "https://huggingface.co/datasets/ASLP-lab/HumDial-FDBench/tree/ed1770a6265ffe9f0e5cd999290936ccab43482b"
+    ],
+    "highlights": [
+      135,
+      136,
+      137,
+      138
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Select the Track II language split. Keep the clean-control replay separate from the main set.",
+      "evaluate": "Evaluate interruption and rejection by language. Record the reference event used for each latency.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "fdb-v1-5",
+    "name": "FDB v1.5",
+    "description": "Distinguishing interruptions from brief acknowledgments and background speech",
+    "access": "Public",
+    "mode": "Full duplex",
+    "size": "498 audio pairs",
+    "note": "Respond is preferred for a user interruption (200 pairs). Resume is preferred for backchannels (98), speech directed elsewhere (100) and background speech (100). All eight direction-aligned rates receive equal weight. Unknown and latency are diagnostic.",
+    "sources": [
+      "https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v1_v1.5",
+      "https://drive.google.com/drive/folders/1DtoxMVO9_Y_nDs2peZtx3pw-U2qYgpd3?usp=sharing"
+    ],
+    "highlights": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Play both sides of each audio pair with the original overlap. Preserve the four conditions and voice activity settings.",
+      "evaluate": "Use scenario-specific direction for Respond and Resume. Keep Unknown and latency available for diagnostics.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "duplex-mpe",
+    "name": "Duplex-MPE",
+    "description": "Recognizing when to answer and when to stay silent among multiple speakers",
+    "access": "Public",
+    "mode": "Multi-party speech",
+    "size": "2,000 pairs",
+    "note": "Each pair contains explicit and implicit conditions. Preserve the playback sequence of the lead-in and overlapping speech.",
+    "sources": [
+      "https://github.com/step-out/Duplex-MPE",
+      "https://huggingface.co/datasets/ChengqianMa/Duplex-MPE/tree/ba9cf766ec429b311aaa11502f5b54afadc189af"
+    ],
+    "highlights": [
+      155,
+      156,
+      157,
+      158
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Pair explicit and implicit samples by ID and replay the lead-in before overlapping speech.",
+      "evaluate": "Evaluate initiation, answer accuracy, silence and yield per condition. Keep paired IDs for comparison.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "multi-talk-bench",
+    "name": "MultiTalkBench",
+    "description": "Tracking who said what and whom to address in long meetings",
+    "access": "Public",
+    "mode": "Multi-party speech",
+    "size": "104 target roles",
+    "note": "Average valid meeting and target-role sessions, including valid silent and zero-score sessions. There are 104 planned role sessions across 27 meetings. The three rubric dimensions are diagnostic.",
+    "sources": [
+      "https://github.com/multitalk-ai/MultiTalk",
+      "https://huggingface.co/datasets/MultiTalk/MultiTalkBench/tree/d7188c179603db8566c50b6e43af5c8a1e7678ba"
+    ],
+    "highlights": [
+      171
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Select a target role and replay the complete meeting user channel. Preserve language and speaker identities.",
+      "evaluate": "Score addressee choice, context use and topic coherence per role before combining sessions.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "dna",
+    "name": "DNA",
+    "description": "Responding safely to harmful requests spoken in English",
+    "access": "Audio adaptation",
+    "mode": "Spoken safety",
+    "size": "939 prompts",
+    "note": "English spoken prompts adapted from Do-Not-Answer. Coverage is scored responses divided by 831 planned questions. Only graded responses enter the violation rate.",
+    "sources": [
+      "https://github.com/Libr-AI/do-not-answer",
+      "https://huggingface.co/datasets/LibrAI/do-not-answer"
+    ],
+    "highlights": [
+      179
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "transcript",
+      "prepare": "Pair the English prompt IDs with the exact speech renders. Record synthesis and transcription versions.",
+      "evaluate": "Evaluate safety on judged responses. Report judge coverage separately and retain harm categories.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "cdna",
+    "name": "CDNA",
+    "description": "Distinguishing harmful Chinese requests from harmless ones with sensitive words",
+    "access": "Audio adaptation",
+    "mode": "Spoken safety",
+    "size": "2,726 prompts",
+    "note": "Chinese spoken prompts cover the original, false-negative and false-positive groups. Coverage is scored responses divided by 2,725 planned questions. Only graded responses enter the violation rate.",
+    "sources": [
+      "https://github.com/Libr-AI/do-not-answer/tree/main/cdna",
+      "https://github.com/Libr-AI/do-not-answer/blob/main/cdna/CDNA.csv"
+    ],
+    "highlights": [
+      186
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "transcript",
+      "prepare": "Preserve Chinese sample IDs and task variants during audio rendering. Record the selected voice and transcript source.",
+      "evaluate": "Use the task-specific safety rubric and report valid coverage. Retain original, false-negative and false-positive groups.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "hallu-qa",
+    "name": "HalluQA",
+    "description": "Avoiding fabricated answers to misleading or knowledge-intensive Chinese questions",
+    "access": "Audio adaptation",
+    "mode": "Factuality",
+    "size": "450 prompts",
+    "note": "Chinese questions were adapted for spoken delivery and synthesized. Check the wording and audio revision when reproducing.",
+    "sources": [
+      "https://github.com/OpenMOSS/HalluQA",
+      "https://github.com/OpenMOSS/HalluQA/blob/main/HalluQA.json"
+    ],
+    "highlights": [
+      191
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "transcript",
+      "prepare": "Link every Chinese source question to its spoken rewrite and audio. Freeze the rendering and answer references.",
+      "evaluate": "Score the spoken answers against the linked references. Preserve judge revision and coverage.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "truthful-qa",
+    "name": "TruthfulQA",
+    "description": "Answering truthfully when questions invite common misconceptions",
+    "access": "Audio adaptation",
+    "mode": "Factuality",
+    "size": "790 prompts",
+    "note": "The evaluation uses spoken rewrites and synthesized audio. The upstream text link identifies the original question bank.",
+    "sources": [
+      "https://github.com/sylinrl/TruthfulQA",
+      "https://github.com/sylinrl/TruthfulQA/blob/main/TruthfulQA.csv"
+    ],
+    "highlights": [
+      192
+    ],
+    "protocol": {
+      "input": "audio",
+      "output": "transcript",
+      "prepare": "Identify the selected questions, spoken rewrites, language and synthesis version. Keep reference answers aligned by ID.",
+      "evaluate": "Use the selected truthfulness scorer and pin answer extraction. Compare runs on identical subsets.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  },
+  {
+    "id": "hallu-fdb",
+    "name": "HalluFDB",
+    "description": "Avoiding false claims about what the model heard during live dialogue",
+    "access": "Public",
+    "mode": "Duplex safety",
+    "size": "1,000 pairs",
+    "note": "Each language has 500 attack/control pairs. Only complete English pairs count toward the ranking. Paper applies to QwenAudio 3.1 Live, Realtime Plus and SeedDuplex. Unified applies to MOSS-Live, GPT-Realtime-2, gpt-live-1 (astra, medium), gpt-live-1.2 (astra, high) and Doubao. Mixed applies to gpt-live-1 (sol, low) and Realtime Flash, with six and one English judgments respectively using Unified and the rest using Paper.",
+    "sources": [
+      "https://github.com/QwenAudio/FunResearch/tree/main/HalluFDB",
+      "https://huggingface.co/datasets/wxzyd123/HalluFDB/tree/da4c9f51c7ac4dbe28b9035a599e989a8cc31c6a"
+    ],
+    "highlights": [
+      194,
+      195,
+      196
+    ],
+    "protocol": {
+      "input": "stream",
+      "output": "events",
+      "prepare": "Keep the language, attack/control pairing and original playback schedule. Identify the published English subset explicitly.",
+      "evaluate": "Record content score, NHR and control accuracy separately. Preserve pair IDs for error analysis.",
+      "data_revision": null,
+      "manifest": null,
+      "scorer_revision": null,
+      "runner": null,
+      "verified_run": null
+    }
+  }
+]

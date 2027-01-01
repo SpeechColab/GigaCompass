@@ -1,0 +1,183 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "bba",
+  "model": "doubao-seed-realtime-1.0 (1.3.0.0)",
+  "model_id": "doubao-seed-realtime-1.0",
+  "groups": {
+    "bba": {
+      "score": "86.7",
+      "result_id": "2027-01-01-bba-doubao-seed-realtime-1.0",
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f",
+      "evaluation": {
+        "planned": 1000,
+        "collected_valid": 1000,
+        "scored": 1000,
+        "unit": "questions",
+        "scoring_input": "Speech transcript",
+        "asr": "Whisper large-v3",
+        "evaluator": "gpt-4o-mini-2024-07-18",
+        "source": "Collection code, Request settings",
+        "subsets": {
+          "formal_fallacies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 83.6,
+            "diagnostic": false
+          },
+          "navigate": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 92,
+            "diagnostic": false
+          },
+          "object_counting": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 86.4,
+            "diagnostic": false
+          },
+          "web_of_lies": {
+            "planned": 250,
+            "collected_valid": 250,
+            "scored": 250,
+            "unit": "questions",
+            "score_100": 84.8,
+            "diagnostic": false
+          }
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Correct answers out of eligible BBA speech questions. Each profile starts with 1,000. GPT Live 1.2 scored 999 after one filtered response. All profiles use Whisper large-v3 transcripts.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 1000,
+        "scored": 1000,
+        "planned": 1000,
+        "unscored": 0,
+        "coverage_percent": 100.0,
+        "judged": 1000,
+        "numerator": 867,
+        "denominator": 1000,
+        "denominator_unit": "questions"
+      }
+    }
+  },
+  "notes": [
+    "Spoken input and output. The judge uses Whisper large-v3 transcripts of speech."
+  ],
+  "inference": {
+    "model": "doubao-seed-realtime-1.0",
+    "requested_model": "1.3.0.0",
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "voice_source": "Run configuration",
+    "turn_detection": "Server default, explicit final commit",
+    "response_mode": "S2S",
+    "delegation": false,
+    "backend": null,
+    "reasoning_effort": null,
+    "effort_scope": "Not specified",
+    "temperature": null,
+    "top_p": null,
+    "session_model": "1.3.0.0",
+    "mode": "Native front end",
+    "input_audio": "16 kHz PCM16",
+    "output_audio": "24 kHz PCM16",
+    "frontend": "Doubao-Seed-Realtime-1.0"
+  },
+  "subsets": {
+    "Overall": {
+      "rows": [
+        17
+      ],
+      "scored": 1000,
+      "planned": 1000,
+      "coverage_percent": 100.0
+    }
+  },
+  "metrics": {
+    "17": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "86.7",
+      "component": 1,
+      "section": "Metric 17"
+    }
+  },
+  "components": [
+    {
+      "inputs": [
+        17
+      ],
+      "protocol_id": "bba-3515b8ae23f9",
+      "config_id": "doubao-seed-realtime-1.0-046fdce6ce7f",
+      "configuration": {
+        "model_id": "doubao-seed-realtime-1.0",
+        "label": "doubao-seed-realtime-1.0 (1.3.0.0)",
+        "settings": {
+          "model": "doubao-seed-realtime-1.0",
+          "requested_model": "1.3.0.0",
+          "voice": "zh_female_vv_jupiter_bigtts",
+          "voice_source": "Run configuration",
+          "turn_detection": "Server default, explicit final commit",
+          "response_mode": "S2S",
+          "delegation": false,
+          "backend": null,
+          "reasoning_effort": null,
+          "effort_scope": "Not specified",
+          "temperature": null,
+          "top_p": null,
+          "session_model": "1.3.0.0",
+          "mode": "Native front end",
+          "input_audio": "16 kHz PCM16",
+          "output_audio": "24 kHz PCM16",
+          "frontend": "Doubao-Seed-Realtime-1.0"
+        }
+      },
+      "collection": {
+        "planned": 1000,
+        "valid": 1000,
+        "recorded_mode": "S2S"
+      }
+    }
+  ],
+  "protocol": {
+    "group_id": "bba",
+    "metric_rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "BigBenchAudio-AA",
+        "count": 1000,
+        "sha256": "f663714af1eafcf319abae349aa0688f230c56ad73e0fcbabaeeaa540afed679"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "Big Bench Audio (BBA) in S2S mode. Whisper large-v3 (ASR) transcribes the spoken response. The judge (gpt-4o-mini-2024-07-18) compares the transcript with the reference answer.",
+    "method": "gpt-4o-mini-2024-07-18",
+    "asr": "Whisper large-v3",
+    "answer_source": "Speech transcript",
+    "judge_model": "gpt-4o-mini-2024-07-18",
+    "judged": 1000,
+    "numerator": 867,
+    "denominator": 1000,
+    "denominator_unit": "questions",
+    "judge_revision": "gpt-4o-mini-2024-07-18"
+  },
+  "record_bundle": "bba/v6.json"
+}

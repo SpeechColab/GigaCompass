@@ -1,0 +1,3 @@
+group,subset,planned,valid,coverage,metric,value
+selection,all,1,1,1.0,groups.all,1
+selection,all,1,1,1.0,mean,1

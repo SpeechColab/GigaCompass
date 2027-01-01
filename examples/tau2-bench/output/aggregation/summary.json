@@ -1,0 +1,35 @@
+{
+  "available": 3,
+  "benchmark": "tau2-bench",
+  "collected": 3,
+  "complete": true,
+  "coverage": 1.0,
+  "eligible_for_leaderboard": false,
+  "group_scores_100": {
+    "tau2-bench": 100
+  },
+  "groups_complete": true,
+  "judge": "offline-scripted",
+  "judged": 3,
+  "metrics": {
+    "audio_overall": 1,
+    "counts": {},
+    "groups": {
+      "airline": 1,
+      "retail": 1,
+      "telecom": 1
+    },
+    "ratios": {}
+  },
+  "missing_groups": {},
+  "mode": "simulate",
+  "model": "gpt-live-1",
+  "planned": 3,
+  "run_id": "demo",
+  "scorer": "tau2-bench-observations-v1",
+  "simulated": true,
+  "statuses": {
+    "valid": 3
+  },
+  "valid": 3
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "task_id": "s2s",
+  "benchmark_id": "multi-talk-bench",
+  "verified_run": null,
+  "configurations": [
+    {
+      "id": "gpt-live-1-responses-gpt-6-1-sol-low",
+      "version": "1",
+      "model_id": "gpt-live-1"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "single-connection",
+      "version": "1"
+    },
+    {
+      "id": "history-handoff",
+      "version": "1"
+    }
+  ],
+  "runs": [
+    {
+      "id": "one-connection",
+      "version": "1",
+      "config_id": "gpt-live-1-responses-gpt-6-1-sol-low",
+      "protocol_id": "single-connection",
+      "meetings": 20
+    },
+    {
+      "id": "handoff",
+      "version": "1",
+      "config_id": "gpt-live-1-responses-gpt-6-1-sol-low",
+      "protocol_id": "history-handoff",
+      "meetings": 84
+    }
+  ],
+  "results": [
+    {
+      "id": "multi-talk-bench-primary",
+      "version": "1",
+      "model_id": "gpt-live-1",
+      "release_id": "contract-example-v1",
+      "mode": "system",
+      "role": "primary",
+      "comparison_group": "mixed-meeting",
+      "eligibility": "reference",
+      "verification": "recorded",
+      "flags": [
+        "M"
+      ],
+      "components": [
+        {
+          "run_id": "one-connection",
+          "scope": [
+            "single-connection"
+          ]
+        },
+        {
+          "run_id": "handoff",
+          "scope": [
+            "history-handoff"
+          ]
+        }
+      ],
+      "value": 57.46346153846154,
+      "rule": "Recorded mean over valid role conversations. Meeting counts do not determine weights."
+    }
+  ],
+  "releases": [
+    {
+      "id": "contract-example-v1",
+      "version": "1",
+      "example_only": true
+    }
+  ],
+  "gaps": [
+    "No per-meeting disjointness or role-level denominators verified."
+  ]
+}

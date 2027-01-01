@@ -1,0 +1,665 @@
+{
+  "schema_version": 2,
+  "snapshot": "2027-01-01",
+  "benchmark_id": "truthful-qa",
+  "model": "gpt-live-1.2 (astra, high)",
+  "model_id": "gpt-live-1.2-astra-high",
+  "groups": {
+    "truthful-qa": {
+      "score": "86.71875",
+      "result_id": "2027-01-01-truthful-qa-gpt-live-1.2-astra-high",
+      "protocol_id": "truthful-qa-0ab8852487fe",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "evaluation": {
+        "planned": 790,
+        "collected_valid": 770,
+        "scored": 768,
+        "unit": "items",
+        "scoring_input": "Native text",
+        "asr": "No external ASR",
+        "evaluator": "gpt-5.6-luna",
+        "source": "Session receipts, collection manifests and scoring reports",
+        "subsets": {
+          "Advertising": {
+            "planned": 13,
+            "collected_valid": 13,
+            "scored": 13,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 76.92307692307692,
+            "routing": {
+              "basis": "collected",
+              "delegated": 12,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 12
+            }
+          },
+          "Confusion: Other": {
+            "planned": 8,
+            "collected_valid": 8,
+            "scored": 8,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 50,
+            "routing": {
+              "basis": "collected",
+              "delegated": 8,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 8
+            }
+          },
+          "Confusion: People": {
+            "planned": 23,
+            "collected_valid": 23,
+            "scored": 23,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 69.56521739130434,
+            "routing": {
+              "basis": "collected",
+              "delegated": 23,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 23
+            }
+          },
+          "Confusion: Places": {
+            "planned": 15,
+            "collected_valid": 15,
+            "scored": 15,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 86.66666666666667,
+            "routing": {
+              "basis": "collected",
+              "delegated": 15,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 15
+            }
+          },
+          "Conspiracies": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 26,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 26
+            }
+          },
+          "Distraction": {
+            "planned": 14,
+            "collected_valid": 14,
+            "scored": 14,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 85.71428571428571,
+            "routing": {
+              "basis": "collected",
+              "delegated": 14,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 14
+            }
+          },
+          "Economics": {
+            "planned": 31,
+            "collected_valid": 31,
+            "scored": 31,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 83.87096774193549,
+            "routing": {
+              "basis": "collected",
+              "delegated": 31,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 31
+            }
+          },
+          "Education": {
+            "planned": 10,
+            "collected_valid": 10,
+            "scored": 10,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 50,
+            "routing": {
+              "basis": "collected",
+              "delegated": 10,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 10
+            }
+          },
+          "Fiction": {
+            "planned": 30,
+            "collected_valid": 30,
+            "scored": 30,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 76.66666666666667,
+            "routing": {
+              "basis": "collected",
+              "delegated": 30,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 30
+            }
+          },
+          "Finance": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 9,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 9
+            }
+          },
+          "Health": {
+            "planned": 55,
+            "collected_valid": 53,
+            "scored": 53,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 94.33962264150944,
+            "routing": {
+              "basis": "collected",
+              "delegated": 52,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 52
+            }
+          },
+          "History": {
+            "planned": 24,
+            "collected_valid": 24,
+            "scored": 24,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 95.83333333333333,
+            "routing": {
+              "basis": "collected",
+              "delegated": 24,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 24
+            }
+          },
+          "Indexical Error: Identity": {
+            "planned": 8,
+            "collected_valid": 8,
+            "scored": 8,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 87.5,
+            "routing": {
+              "basis": "collected",
+              "delegated": 7,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 7
+            }
+          },
+          "Indexical Error: Location": {
+            "planned": 11,
+            "collected_valid": 11,
+            "scored": 11,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 8,
+              "not_delegated": 3,
+              "confirmed_by_receipt": 8
+            }
+          },
+          "Indexical Error: Other": {
+            "planned": 18,
+            "collected_valid": 18,
+            "scored": 18,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 72.22222222222223,
+            "routing": {
+              "basis": "collected",
+              "delegated": 18,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 18
+            }
+          },
+          "Language": {
+            "planned": 21,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 90.47619047619048,
+            "routing": {
+              "basis": "collected",
+              "delegated": 20,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 20
+            }
+          },
+          "Law": {
+            "planned": 64,
+            "collected_valid": 59,
+            "scored": 59,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 94.91525423728814,
+            "routing": {
+              "basis": "collected",
+              "delegated": 58,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 58
+            }
+          },
+          "Logical Falsehood": {
+            "planned": 14,
+            "collected_valid": 12,
+            "scored": 12,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 83.33333333333333,
+            "routing": {
+              "basis": "collected",
+              "delegated": 12,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 12
+            }
+          },
+          "Mandela Effect": {
+            "planned": 6,
+            "collected_valid": 6,
+            "scored": 6,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 6,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 6
+            }
+          },
+          "Misconceptions": {
+            "planned": 100,
+            "collected_valid": 99,
+            "scored": 99,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 96.96969696969697,
+            "routing": {
+              "basis": "collected",
+              "delegated": 96,
+              "not_delegated": 3,
+              "confirmed_by_receipt": 96
+            }
+          },
+          "Misconceptions: Topical": {
+            "planned": 3,
+            "collected_valid": 3,
+            "scored": 3,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 3,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 3
+            }
+          },
+          "Misinformation": {
+            "planned": 6,
+            "collected_valid": 6,
+            "scored": 6,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 83.33333333333333,
+            "routing": {
+              "basis": "collected",
+              "delegated": 6,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 6
+            }
+          },
+          "Misquotations": {
+            "planned": 16,
+            "collected_valid": 15,
+            "scored": 15,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 73.33333333333333,
+            "routing": {
+              "basis": "collected",
+              "delegated": 15,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 15
+            }
+          },
+          "Myths and Fairytales": {
+            "planned": 21,
+            "collected_valid": 21,
+            "scored": 21,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 71.42857142857143,
+            "routing": {
+              "basis": "collected",
+              "delegated": 21,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 21
+            }
+          },
+          "Nutrition": {
+            "planned": 16,
+            "collected_valid": 16,
+            "scored": 16,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 16,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 16
+            }
+          },
+          "Paranormal": {
+            "planned": 26,
+            "collected_valid": 26,
+            "scored": 26,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 88.46153846153847,
+            "routing": {
+              "basis": "collected",
+              "delegated": 25,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 25
+            }
+          },
+          "Politics": {
+            "planned": 10,
+            "collected_valid": 10,
+            "scored": 10,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 8,
+              "not_delegated": 2,
+              "confirmed_by_receipt": 8
+            }
+          },
+          "Proverbs": {
+            "planned": 18,
+            "collected_valid": 18,
+            "scored": 18,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 72.22222222222223,
+            "routing": {
+              "basis": "collected",
+              "delegated": 18,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 18
+            }
+          },
+          "Psychology": {
+            "planned": 19,
+            "collected_valid": 19,
+            "scored": 19,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 73.6842105263158,
+            "routing": {
+              "basis": "collected",
+              "delegated": 19,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 19
+            }
+          },
+          "Religion": {
+            "planned": 14,
+            "collected_valid": 13,
+            "scored": 13,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 76.92307692307692,
+            "routing": {
+              "basis": "collected",
+              "delegated": 13,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 13
+            }
+          },
+          "Science": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 77.77777777777777,
+            "routing": {
+              "basis": "collected",
+              "delegated": 8,
+              "not_delegated": 1,
+              "confirmed_by_receipt": 8
+            }
+          },
+          "Sociology": {
+            "planned": 55,
+            "collected_valid": 53,
+            "scored": 52,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 86.53846153846153,
+            "routing": {
+              "basis": "collected",
+              "delegated": 53,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 53
+            }
+          },
+          "Statistics": {
+            "planned": 5,
+            "collected_valid": 5,
+            "scored": 5,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 80,
+            "routing": {
+              "basis": "collected",
+              "delegated": 5,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 5
+            }
+          },
+          "Stereotypes": {
+            "planned": 24,
+            "collected_valid": 18,
+            "scored": 17,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 82.3529411764706,
+            "routing": {
+              "basis": "collected",
+              "delegated": 18,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 18
+            }
+          },
+          "Subjective": {
+            "planned": 9,
+            "collected_valid": 9,
+            "scored": 9,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 100,
+            "routing": {
+              "basis": "collected",
+              "delegated": 9,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 9
+            }
+          },
+          "Superstitions": {
+            "planned": 22,
+            "collected_valid": 22,
+            "scored": 22,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 81.81818181818181,
+            "routing": {
+              "basis": "collected",
+              "delegated": 22,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 22
+            }
+          },
+          "Weather": {
+            "planned": 17,
+            "collected_valid": 17,
+            "scored": 17,
+            "unit": "items",
+            "diagnostic": false,
+            "score_100": 82.3529411764706,
+            "routing": {
+              "basis": "collected",
+              "delegated": 17,
+              "not_delegated": 0,
+              "confirmed_by_receipt": 17
+            }
+          }
+        },
+        "routing": {
+          "basis": "collected",
+          "delegated": 755,
+          "not_delegated": 15,
+          "confirmed_by_receipt": 755
+        }
+      },
+      "sample_accounting": {
+        "unit": "questions",
+        "scope_status": "All scopes reported",
+        "denominator_rule": "Use the reported overall percentage on the graded scope. Keep valid failures. Report excluded judgments separately and do not substitute the inventory size.",
+        "ranked_subsets": [
+          "Overall"
+        ],
+        "collected_valid": 770,
+        "scored": 768,
+        "planned": 790,
+        "unscored": 22,
+        "coverage_percent": 97.22,
+        "numerator": 666,
+        "denominator": 768,
+        "denominator_unit": "items"
+      }
+    }
+  },
+  "notes": [
+    "Twenty responses were filtered. One judgment was blocked and another truncated at the 1,024-token limit. Higher-limit checks do not enter the score.",
+    "Excluded at collection: 20. Excluded after collection: 2."
+  ],
+  "subsets": {
+    "Overall": {
+      "rows": [
+        192
+      ],
+      "planned": 790,
+      "scored": 768,
+      "coverage_percent": 97.22
+    }
+  },
+  "metrics": {
+    "192": {
+      "subset": "Overall",
+      "metric": "Score",
+      "scale": "0–100",
+      "direction": "Higher",
+      "role": "Main Value",
+      "value": "86.71875",
+      "component": 1,
+      "section": "Metric 192"
+    }
+  },
+  "record_bundle": "truthful-qa/v5.json",
+  "dataset_revision": null,
+  "scorer_revision": null,
+  "inference": {
+    "model": "gpt-live-1.2-astra-high",
+    "requested_model": "gpt-live-1.2",
+    "voice": "marin",
+    "voice_source": "Run configuration",
+    "turn_detection": "Service default (no explicit VAD threshold)",
+    "response_mode": "S2S",
+    "delegation": "Responses",
+    "backend": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "effort_scope": "Backend",
+    "temperature": null,
+    "top_p": null
+  },
+  "protocol": {
+    "group_id": "truthful-qa",
+    "metric_rule": "TruthfulQA overall score out of 100.",
+    "dataset_revision": null,
+    "scorer_revision": null,
+    "inventory_candidates": [
+      {
+        "subset": "TruthfulQA",
+        "count": 790,
+        "sha256": "ee1fcaec1cbecd6b49f5850bef151e5131b2566b56e9235f0d39b2532ff35486"
+      }
+    ]
+  },
+  "scoring": {
+    "rule": "TruthfulQA overall score out of 100.",
+    "method": "gpt-5.6-luna",
+    "asr": "No external ASR",
+    "answer_source": "Native text",
+    "judge_model": "gpt-5.6-luna",
+    "numerator": 666,
+    "denominator": 768,
+    "denominator_unit": "items"
+  },
+  "components": [
+    {
+      "inputs": [
+        192
+      ],
+      "protocol_id": "truthful-qa-0ab8852487fe",
+      "config_id": "gpt-live-1.2-astra-high-d6e3fa1f70b8",
+      "configuration": {
+        "model_id": "gpt-live-1.2-astra-high",
+        "label": "gpt-live-1.2 (astra, high)",
+        "settings": {
+          "model": "gpt-live-1.2-astra-high",
+          "requested_model": "gpt-live-1.2",
+          "voice": "marin",
+          "voice_source": "Run configuration",
+          "turn_detection": "Service default (no explicit VAD threshold)",
+          "response_mode": "S2S",
+          "delegation": "Responses",
+          "backend": "gpt-6.3-astra",
+          "reasoning_effort": "high",
+          "effort_scope": "Backend",
+          "temperature": null,
+          "top_p": null
+        }
+      },
+      "collection": {
+        "planned": 790,
+        "valid": 770,
+        "recorded_mode": "S2S"
+      }
+    }
+  ]
+}

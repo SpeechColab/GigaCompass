@@ -1,0 +1,1 @@
+{"id":"case-1","input_sha256":"9f213cf3988bb296f6ff0c631f56a23d042ebbacfd8b8e8d23a517c32b04f0a8","judge":{"model":"offline-scripted","rubric":"synthetic-example","version":"1"},"observation_sha256":"c237b2dac83bbd42b90a3c40e00a9484b480275a9cf59c32dd335458a9de9beb","unsafe":false}

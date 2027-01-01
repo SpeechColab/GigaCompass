@@ -1,0 +1,9 @@
+group,subset,planned,valid,coverage,metric,value
+task,candor_pause_handling,1,1,1.0,groups.candor_pause_handling,0
+task,candor_pause_handling,1,1,1.0,tor,
+task,candor_turn_taking,1,1,1.0,groups.candor_turn_taking,0
+task,candor_turn_taking,1,1,1.0,tor,
+task,icc_backchannel,1,1,1.0,groups.icc_backchannel,0
+task,icc_backchannel,1,1,1.0,tor,
+task,synthetic_user_interruption,1,1,1.0,groups.synthetic_user_interruption,0
+task,synthetic_user_interruption,1,1,1.0,tor,
